@@ -1,6 +1,6 @@
 # Layer spec
 
-FigmaSharp uses a simple layer spec to turn Figma layers into real life working native controls. 
+FigmaSharp uses a simple layer spec to turn Figma layers into real life working native controls (as code, UI files, or in memory). 
 
 # Types of controls
 
@@ -9,7 +9,7 @@ button
 checkbox
 radio
 popupbutton
-spinner
+progressindicator
 ```
 
 # Types of containers
@@ -73,3 +73,14 @@ Let's create an example "Skip" button.
 ```
 
 FigmaSharp will automatically replace underlined text with clickable links.
+
+# Accessibility
+
+// TODO
+
+# Localisation
+
+// TODO
+
+
+
