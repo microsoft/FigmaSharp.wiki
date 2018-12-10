@@ -11,11 +11,29 @@ spinner
 # Types of containers
 
 ```
+view
 window
 dialog
 sheet
 popover
 ```
+
+Containers can have extra properties set:
+
+```
+- view scroll-x scroll-y
+    button
+    label
+```
+
+This creates a view that will show scrollbars when it overflows vertically or horizontally.
+
+```
+- window close min max scroll-y
+    button
+    label
+```
+
 
 # Custom drawing
 
