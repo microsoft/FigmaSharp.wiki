@@ -1,3 +1,7 @@
+# Layer spec
+
+FigmaSharp uses a simple layer spec to turn Figma layers into real life working native controls. 
+
 # Types of controls
 
 ```
@@ -18,7 +22,8 @@ sheet
 popover
 ```
 
-Containers can have extra properties set:
+As much as possible, FigmaSharp uses and infers properties from layers as they are Figma. There are also extra properties you can set within the layer names.
+
 
 ```
 - view scroll-x scroll-y
@@ -29,9 +34,15 @@ Containers can have extra properties set:
 This creates a view that will show scrollbars when it overflows vertically or horizontally.
 
 ```
-- window close min max scroll-y
+- window close min max
     button
     label
+```
+
+This creates a window with desired window buttons.
+
+```
+- img alt:"This is an alternative text or tooltip!"
 ```
 
 
