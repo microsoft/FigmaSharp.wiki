@@ -1,4 +1,3 @@
-# Layer spec
 
 FigmaSharp uses a simple layer spec to turn Figma layers into real life working native controls (as code, UI files, or in memory). 
 
