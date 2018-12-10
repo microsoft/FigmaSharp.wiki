@@ -10,6 +10,7 @@ checkbox
 radio
 popupbutton
 progressindicator
+separator
 ```
 
 # Types of containers
@@ -73,6 +74,13 @@ Let's create an example "Skip" button.
 ```
 
 FigmaSharp will automatically replace underlined text with clickable links.
+
+// Colours
+
+FigmaSharp prefers named colours as much as possible. Use the system colour style library if you can, so your design always looks right in light, dark and high contrast modes. 
+
+For example, `SecondaryLabel` is turned into `NSColor.NSSecondaryLabelColor`, and `Green` becomes `NSColor.SystemGreen`.
+
 
 # Accessibility
 
