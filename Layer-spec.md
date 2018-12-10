@@ -6,6 +6,7 @@ FigmaSharp uses a simple layer spec to turn Figma layers into real life working 
 
 ```
 button
+textfield
 checkbox
 radio
 popupbutton
