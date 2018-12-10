@@ -45,6 +45,8 @@ This creates a window with desired window buttons.
 - img alt:"This is an alternative text or tooltip!"
 ```
 
+The alt property can be used on most controls to set the tooltip on hover.
+
 
 # Custom drawing
 
@@ -59,4 +61,15 @@ Let's create an example "Skip" button.
     - state:hover
         label
         bg
+    - state:active
+        label
+        bg
 ```
+
+# Text decoration
+
+```
+- label 0:https://www.microsoft.com/ 1:https://www.figma.com/
+```
+
+FigmaSharp will automatically replace underlined text with clickable links.
