@@ -42,11 +42,11 @@ A view can be left empty or its contents ignored. It is a way for designers to r
 ```
 
 ```
-- view placeholder:MyView
+- view "MyView"
     label
 ```
 
-This names a view "MyView" and can be referred to from code.
+This names a view `MyView` and can be referred to from code.
 
 
 ```
