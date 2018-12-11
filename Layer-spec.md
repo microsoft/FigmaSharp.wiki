@@ -15,6 +15,10 @@ separator-h
 separator-y
 ```
 
+Layers with these names will be converted to a control native to the OS.
+Text objects are converted to labels (see Text Decoration and Links).
+
+
 # Types of containers
 
 ```
@@ -25,7 +29,16 @@ sheet
 popover
 ```
 
-As much as possible, FigmaSharp uses and infers properties from layers as they are Figma. There are also extra properties you can set within the layer names.
+As much as possible, FigmaSharp uses and infers properties from layers as they are Figma (like styles, sizes, constraints). There are also extra properties you can set within the layer names.
+
+A view can be left empty or its contents ignored. It is a way for designers to reserve space for developers to place whatever they want in code.
+
+```
+- view placeholder:MyView
+    label
+```
+
+This names a view "MyView" and can be referred to from code.
 
 
 ```
@@ -69,7 +82,7 @@ Let's create an example "Skip" button.
         bg
 ```
 
-# Text decoration
+# Text decoration and links
 
 ```
 - label 0:https://www.microsoft.com/ 1:https://www.figma.com/
