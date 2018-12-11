@@ -55,7 +55,7 @@ This names a view `MyView` and can be referred to from code.
     label
 ```
 
-This creates a view that will show scrollbars when it overflows vertically or horizontally (shortcut for `scroll-x scroll-y`).
+This creates a view that will show scrollbars when it overflows vertically or horizontally (shortcut for `scroll-x|scroll-y`).
 
 ```
 - window close|min|max|resize
