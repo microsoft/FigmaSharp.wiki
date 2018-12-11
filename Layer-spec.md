@@ -11,7 +11,8 @@ radio
 popupbutton
 spinner
 progressbar
-separator
+separator-h
+separator-y
 ```
 
 # Types of containers
