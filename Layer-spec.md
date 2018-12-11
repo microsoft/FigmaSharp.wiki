@@ -9,7 +9,8 @@ textfield
 checkbox
 radio
 popupbutton
-progressindicator
+spinner
+progressbar
 separator
 ```
 
