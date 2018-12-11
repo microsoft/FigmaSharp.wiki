@@ -37,7 +37,7 @@ As much as possible, FigmaSharp uses and infers properties from layers as they a
 This creates a view that will show scrollbars when it overflows vertically or horizontally.
 
 ```
-- window close min max
+- window close|min|max|resize
     button
     label
 ```
