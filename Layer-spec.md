@@ -117,4 +117,7 @@ For example, `SecondaryLabel` is turned into `NSColor.NSSecondaryLabelColor`, an
 
 // TODO
 
+# Composite controls
+
+// TODO. stuff only available in VSmac etc.
 
