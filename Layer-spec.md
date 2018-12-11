@@ -37,6 +37,11 @@ As much as possible, FigmaSharp uses and infers properties from layers as they a
 A view can be left empty or its contents ignored. It is a way for designers to reserve space for developers to place whatever they want in code.
 
 ```
+- view ignore
+    label
+```
+
+```
 - view placeholder:MyView
     label
 ```
@@ -111,6 +116,5 @@ For example, `SecondaryLabel` is turned into `NSColor.NSSecondaryLabelColor`, an
 # Localisation
 
 // TODO
-
 
 
