@@ -17,7 +17,7 @@ separator-h
 separator-y
 ```
 
-Add ` compact` to use the smaller version of a control.
+Add ` mini` to use the smaller version of a control.
 Layers with these names will be converted to a control native to the OS.
 Text objects are converted to labels (see Text Decoration and Links).
 
