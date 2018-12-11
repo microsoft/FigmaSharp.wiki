@@ -83,6 +83,10 @@ FigmaSharp prefers named colours as much as possible. Use the system colour styl
 For example, `SecondaryLabel` is turned into `NSColor.NSSecondaryLabelColor`, and `Green` becomes `NSColor.SystemGreen`.
 
 
+# Fonts
+
+// TODO
+
 # Accessibility
 
 // TODO
