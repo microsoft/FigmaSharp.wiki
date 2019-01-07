@@ -122,6 +122,12 @@ FigmaSharp will use the name of image layers as an ID to look up to correct imag
 
 // TODO
 
+# Decorations
+
+```
+>
+```
+
 # Composite controls
 
 // TODO. stuff only available in VSmac etc.
