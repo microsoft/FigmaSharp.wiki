@@ -93,7 +93,7 @@ Let's create an example "Skip" button.
 # Text decoration and links
 
 ```
-- label 0:https://www.microsoft.com/ 1:https://www.figma.com/
+- label 1:https://www.microsoft.com/ 2:https://www.figma.com/
 ```
 
 FigmaSharp will automatically replace underlined text with clickable links.
