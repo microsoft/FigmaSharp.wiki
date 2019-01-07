@@ -105,6 +105,11 @@ FigmaSharp prefers named colours as much as possible. Use the system colour styl
 For example, `SecondaryLabel` is turned into `NSColor.NSSecondaryLabelColor`, and `Green` becomes `NSColor.SystemGreen`.
 
 
+# Images
+
+FigmaSharp will use the name of image layers as an ID to look up to correct image resource when running as native UI.
+
+
 # Fonts
 
 // TODO
