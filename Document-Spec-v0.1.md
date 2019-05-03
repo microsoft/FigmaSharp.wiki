@@ -13,7 +13,7 @@ pulldownbutton
 combobox
 spinner
 progressbar
-separator-h
+separator-x
 separator-y
 ```
 
