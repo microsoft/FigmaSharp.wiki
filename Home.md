@@ -1,11 +1,12 @@
-## How to
-* [Turn layers into views]()
-* [Turn layers into native controls…]()
-  * […using Cocoa]()
-  * […using WPF]()
-* [Add a Figma document to your project]()
+## Introduction
 
-Goals:
-- Simplify designer/developer handoff
-- Make UI implementation closer to design
+We made FigmaSharp to simplify designer/developer handoff. We found ourselves creating [redlines]() endlessly, or redrawing the UI in Xcode. There had to be a better way to make UI implementation closer to the design.
+
 - Make accessibility and localisation closely knit into the process
+
+## How do I
+* [turn Figma layers into views?]()
+* [turn Figma layers into native controls?]()
+  * […using Cocoa?]()
+  * […using WPF?]()
+* [add a Figma document to my project?]()
