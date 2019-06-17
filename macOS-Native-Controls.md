@@ -27,7 +27,7 @@ Figma doesn't allow other controls to be placed inside instances of components, 
     🔹 Window
 ```
 
-A `Properties` group inside a component shows customization options that can be set or toggled. Hide/show layers to disable/enable options. Here's an example for a `🔹 Window`:
+A `Properties` group inside a component shows customization options that can be set or toggled. Hide/show layers to disable/enable these properties an example for a `🔹 Window`:
 
 ```
 🔹 Window
