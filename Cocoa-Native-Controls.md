@@ -1,10 +1,8 @@
+*Make sure to read [how to turn Figma layers into views]() first to get a basic understanding about how FigmaSharp renders views. This page will build on top of that.*
+
 | Document  | Version | Specification |
 |:----------|:--------|:--------------|
 | [FigmaSharp macOS components](https://www.figma.com/file/QzEgq2772k2eeMF2sVNc3kEY/macOS-Components) | 0.1 | [Spec]() |
-
-
-*Make sure to read [how to turn Figma layers into views]() first to get a basic understanding about how FigmaSharp renders views. This page will build on top of that.*
-
 
 Components from the [macOS components]() document will be automatically translated to their native control. You can import this document to your organisation by adding [this .fig file]().
 
