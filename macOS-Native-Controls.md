@@ -1,4 +1,7 @@
-Figma Document: [FigmaSharp macOS Components](https://www.figma.com/file/QzEgq2772k2eeMF2sVNc3kEY/macOS-Components)
+|   |  |
+|---|---|
+| Document: | [FigmaSharp macOS Components](https://www.figma.com/file/QzEgq2772k2eeMF2sVNc3kEY/macOS-Components) |
+| Version:  | 0.1 |
 
 Unless dark theme components are explicitly used, the light theme will be assumed.
 FigmaSharp will retain constraints, sizing, and positions.
@@ -7,7 +10,7 @@ FigmaSharp will retain constraints, sizing, and positions.
 
 # Windows, Dialogs and Views
 
-These are the fundamental controls that can contain other controls. Anything inside a Figma group or frame will be contained in its own view. There are also special kinds of containers:
+These are the fundamental container views that can contain other controls. Anything inside a Figma **group** or **frame** will be contained in its own view. There are also special kinds of container views:
 
 ```
 🔹 Window
@@ -52,12 +55,9 @@ Some controls have `Small` and `Large` variations. These work exactly the same a
 🔹 Button
 ```
 
-## Selections
-
 ```
 🔹 Pop Up Button
 🔹 Pull Down Button
-🔹 Combo Box
 ```
 
 ```
@@ -70,14 +70,15 @@ Some controls have `Small` and `Large` variations. These work exactly the same a
 `🔹 Radio` components placed in the same group will be treated as a group.
 
 
-## Text entries
+## Fields
 
 ```
 🔹 Textfield
 🔹 Multiline Textfield
+🔹 Combo Box
 ```
 
-## Progress indicators
+## Indicators
 
 ```
 🔹 Progress Bar
