@@ -7,7 +7,7 @@ We made FigmaSharp to simplify designer/developer handoff. We found ourselves cr
 ## How do I
 * [turn Figma layers into views?](Figma-layers-to-views)
 * [[turn Figma layers into native controls?]]
-  * […using Cocoa?]()
+  * […using Cocoa?](Cocoa-Native-Controls)
   * […using WPF?]()
 * [add a Figma document to my project?]()
 * preview a Figma document?
