@@ -1,40 +1,15 @@
 
 FigmaSharp uses a simple layer spec to turn Figma layers into real life working native controls (as code, UI files, or in memory). 
 
-# Types of controls
-
-```
-button
-textfield
-checkbox
-radio
-popupbutton
-pulldownbutton
-combobox
-spinner
-progressbar
-separator-x
-separator-y
-```
-
-Add ` mini` to use the smaller version of a control.
-Layers with these names will be converted to a control native to the OS.
+FigmaSharp will retain constraints, sizing, and positions.
 Text objects are converted to labels (see Text Decoration and Links).
 
 
 # Types of containers
+Anything inside a Figma **group** or **frame** will be contained in its own view.
 
-```
-view
-window
-dialog
-sheet
-popover
-```
 
 As much as possible, FigmaSharp uses and infers properties from layers as they are Figma (like styles, sizes, constraints). There are also extra properties you can set within the layer names.
-
-Anything inside a Figma **group** or **frame** will be contained in its own view.
 
 A view can be left empty or its contents ignored. It is a way for designers to reserve space for developers to place whatever they want in code.
 
@@ -103,8 +78,6 @@ FigmaSharp will automatically replace underlined text with clickable links.
 # Colours
 
 FigmaSharp prefers named colours as much as possible. Use the system colour style library if you can, so your design always looks right in light, dark and high contrast modes. 
-
-For example, `SecondaryLabel` is turned into `NSColor.NSSecondaryLabelColor`, and `Green` becomes `NSColor.SystemGreen`.
 
 
 # Images
