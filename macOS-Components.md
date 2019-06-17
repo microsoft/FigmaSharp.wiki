@@ -9,7 +9,7 @@ Unless dark theme components are explicitly used, the light theme will be assume
 🔹 Popover
 ```
 
-These are the fundamental container controls that can hold other controls. Since Figma doesn't allow for other controls to be placed inside instances, FigmaSharp will look for any of these components to be placed last in as group or frame. In that case the group above it will be treated as the contents. Like so:
+These are the fundamental container controls that can hold other controls. Since Figma doesn't allow for other controls to be placed inside instances, FigmaSharp will look for any of these components to be placed last in a group or frame. In that case the group above it will be treated as the contents. Like so:
 
 ```
 - MyDesign
