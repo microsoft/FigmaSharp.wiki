@@ -5,8 +5,8 @@ We made FigmaSharp to simplify designer/developer handoff. We found ourselves cr
 - Make accessibility and localisation closely knit into the process
 
 ## How do I
-* [turn Figma layers into views?]()
-* [turn Figma layers into native controls?]()
+* [[turn Figma layers into views?]]
+* [[turn Figma layers into native controls?]]
   * […using Cocoa?]()
   * […using WPF?]()
 * [add a Figma document to my project?]()
