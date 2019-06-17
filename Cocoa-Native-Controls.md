@@ -42,7 +42,7 @@ A `Properties` group inside a component shows customization options that can be 
 `🔹 Popover` has different component variations depending on the orientation of the balloon. Use the one you want depending on which side of the balloon you'd like to be anchored.
 
 
-# System Controls
+# Controls
 
 Some controls have `Small` and `Large` variations. These work exactly the same as their standard counterparts.
 
