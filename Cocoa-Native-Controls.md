@@ -2,14 +2,13 @@
 
 | Document  | Version | Specification |
 |:----------|:--------|:--------------|
-| [FigmaSharp macOS components](https://www.figma.com/file/QzEgq2772k2eeMF2sVNc3kEY/macOS-Components) | 0.1 | [Spec]() |
+| [FigmaSharp macOS Components](https://www.figma.com/file/QzEgq2772k2eeMF2sVNc3kEY/macOS-Components) | 0.1 | [Spec]() |
 
 Components from the [macOS components]() document will be automatically translated to their native control. You can import this document to your organisation by adding [this .fig file]().
 
 Then enable the library in your document to use its components:
 
-[]()
-
+<img src="https://github.com/netonjm/FigmaSharp/blob/master/docs/wiki/img/enable-library.png" width=511 />
 
 # Windows, Dialogs and Views
 
