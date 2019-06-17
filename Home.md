@@ -10,4 +10,4 @@ We made FigmaSharp to simplify designer/developer handoff. We found ourselves cr
   * […using Cocoa?](Cocoa-Native-Controls)
   * […using WPF?](WPF-Native-Controls)
 * [add a Figma document to my project?]()
-* preview a Figma document?
+* [preview a Figma document?](Preview-Figma-document)
