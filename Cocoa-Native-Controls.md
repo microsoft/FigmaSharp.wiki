@@ -6,7 +6,7 @@
 
 Components from the [macOS components]() document will be automatically translated to their native control. You can import this document to your organisation by adding [this .fig file]().
 
-Then enable the library in your document to use its components.
+Then enable the library in your document to use its components:
 
 []()
 
