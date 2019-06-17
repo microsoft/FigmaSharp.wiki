@@ -56,8 +56,8 @@ Some controls have `Small` and `Large` variations. These work exactly the same a
 ```
 
 ```
-🔹 Pop Up
-🔹 Pull Down
+🔹 Pop Up Button
+🔹 Pull Down Button
 ```
 
 ```
