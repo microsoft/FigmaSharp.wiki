@@ -2,7 +2,9 @@ https://www.figma.com/file/QzEgq2772k2eeMF2sVNc3kEY/macOS-Components
 Unless dark theme components are explicitly used, the light theme will be assumed.
 FigmaSharp will retain constraints, sizing, and positions.
 
-# Windows and Dialogs
+# Windows, Dialogs and Views
+
+These are the fundamental controls that can contain other controls. Anything inside a Figma group or frame will be contained in its own view. There are also special kinds of containers:
 
 ```
 🔹 Window
@@ -10,7 +12,7 @@ FigmaSharp will retain constraints, sizing, and positions.
 🔹 Popover
 ```
 
-These are the fundamental container controls that can hold other controls. Since Figma doesn't allow for other controls to be placed inside instances, FigmaSharp will look for any of these components to be placed last in a group or frame. In that case anything above it will be treated as the contents. Like so:
+Figma doesn't allow other controls to be placed inside instances of components, so FigmaSharp will look for any of these components to be placed last in a group or frame. In that case anything above it will be treated as the contents. Like so:
 
 ```
 - MyDesign
@@ -18,6 +20,8 @@ These are the fundamental container controls that can hold other controls. Since
     - Layer 2
     🔹 Window
 ```
+
+A `Properties` group inside a component shows customization options that can be se or toggled. Here's an example for a `🔹 Window`:
 
 ```
 🔹 Window
