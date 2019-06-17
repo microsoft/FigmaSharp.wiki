@@ -1,11 +1,8 @@
-
-Native Controls
-
-* [macOS Components]()
-* [WPF Components]()
-
-
-
+* Turn layers into views
+* Turn layers into native controls
+  * [macOS Components]()
+  * [WPF Components]()
+* Add Figma documents to your project
 
 Goals:
 - Simplify designer/developer handoff
