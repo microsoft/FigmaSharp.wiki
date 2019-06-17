@@ -1,7 +1,6 @@
-|           |   |
-|-----------|---|
-| Document: | [FigmaSharp macOS Components](https://www.figma.com/file/QzEgq2772k2eeMF2sVNc3kEY/macOS-Components) |
-| Version:  | 0.1 |
+| Document  | Version | Specification |
+|:----------|:--------|:--------------|
+| [FigmaSharp macOS Components](https://www.figma.com/file/QzEgq2772k2eeMF2sVNc3kEY/macOS-Components) | 0.1 | [Spec]() |
 
 Unless dark theme components are explicitly used, the light theme will be assumed.
 FigmaSharp will retain constraints, sizing, and positions.
