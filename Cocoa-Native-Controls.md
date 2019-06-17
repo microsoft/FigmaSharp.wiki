@@ -9,7 +9,7 @@ FigmaSharp will retain constraints, sizing, and positions.
 
 # Windows, Dialogs and Views
 
-These are the fundamental container views that can contain other controls. Anything inside a Figma **group** or **frame** will be contained in its own view. There are also special kinds of container views:
+Cocoa has these special kinds of container views:
 
 ```
 🔹 Window
