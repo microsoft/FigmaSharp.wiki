@@ -10,3 +10,4 @@ We made FigmaSharp to simplify designer/developer handoff. We found ourselves cr
   * […using Cocoa?]()
   * […using WPF?]()
 * [add a Figma document to my project?]()
+* preview my Figma document?
