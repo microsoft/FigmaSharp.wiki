@@ -2,10 +2,8 @@
 |:----------|:--------|:--------------|
 | [FigmaSharp macOS Components](https://www.figma.com/file/QzEgq2772k2eeMF2sVNc3kEY/macOS-Components) | 0.1 | [Spec]() |
 
-Unless dark theme components are explicitly used, the light theme will be assumed.
-FigmaSharp will retain constraints, sizing, and positions.
 
-
+*Make sure to read [how to turn Figma layers into views]() first to get a basic understanding about how FigmaSharp renders views. This page will build on top of that.*
 
 # Windows, Dialogs and Views
 
