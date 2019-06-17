@@ -14,8 +14,8 @@ These are the fundamental container controls that can hold other controls. Since
 
 ```
 - MyDesign
-    - Content
-    - More content
+    - Layer 1
+    - Layer 2
     🔹 Window
 ```
 
@@ -25,14 +25,12 @@ These are the fundamental container controls that can hold other controls. Since
         👁 close
         👁 min
         👁 max
-        - title
+        🏷 title
         👁 modal
         👁 resizable
         👁 centered
         👁 transparent
 ```
-
-
 
 `🔹 Popover` has different component variations depending on the orientation of the balloon. Use the one you want depending on which side of the balloon you'd like to be anchored.
 
