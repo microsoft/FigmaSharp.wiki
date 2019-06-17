@@ -1,5 +1,5 @@
-|   |  |
-|---|---|
+|           |   |
+|-----------|---|
 | Document: | [FigmaSharp macOS Components](https://www.figma.com/file/QzEgq2772k2eeMF2sVNc3kEY/macOS-Components) |
 | Version:  | 0.1 |
 
