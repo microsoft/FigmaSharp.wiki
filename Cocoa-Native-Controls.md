@@ -10,7 +10,7 @@ Then enable the library in your document to use its components:
 
 <img src="https://github.com/netonjm/FigmaSharp/blob/master/docs/wiki/img/enable-library.png" width=511 />
 
-# Windows, Dialogs and Views
+## Windows, Dialogs and Views
 
 Cocoa has these special kinds of container views:
 
@@ -47,11 +47,11 @@ A `Properties` group inside a component shows customization options that can be 
 `🔹 Popover` has different component variations depending on the orientation of the balloon. Use the one you want depending on which side of the balloon you'd like to be anchored.
 
 
-# Controls
+## Controls
 
 Some controls have `Small` and `Large` variations. These work exactly the same as their standard counterparts.
 
-## Buttons
+### Buttons
 
 ```
 🔹 Button
@@ -72,7 +72,7 @@ Some controls have `Small` and `Large` variations. These work exactly the same a
 `🔹 Radio` components placed in the same group will be treated as a group.
 
 
-## Fields
+### Fields
 
 ```
 🔹 Textfield
@@ -80,7 +80,7 @@ Some controls have `Small` and `Large` variations. These work exactly the same a
 🔹 Combo Box
 ```
 
-## Indicators
+### Indicators
 
 ```
 🔹 Progress Bar
@@ -90,6 +90,6 @@ Some controls have `Small` and `Large` variations. These work exactly the same a
 `🔹 Progress Bar` has a `👁 Indeterminate` layer to reflect that state.
 
 
-# Colors and fonts
+## Colors and fonts
 
 For example, `SecondaryLabel` is turned into `NSColor.NSSecondaryLabelColor`, and `Green` becomes `NSColor.SystemGreen`.
