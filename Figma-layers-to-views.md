@@ -3,7 +3,7 @@
 When converting layers to views, FigmaSharp will…
 
 1. retain all positions, sizes, and constraints
-1. convert groups and frames into container views
+1. convert groups, frames, and artboards into container views
 1. convert text objects into labels
 1. convert images into image views
 
