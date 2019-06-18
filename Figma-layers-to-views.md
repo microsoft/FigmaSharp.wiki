@@ -39,15 +39,15 @@ By default view don't scroll. Here's how to create a views with different scroll
 
 ```
 |
-+---+ group scroll-x
++---+ group !scroll-x
 |   |- rectangle
 |   |- text
 |
-+---+ group scroll-y
++---+ group !scroll-y
 |   |- rectangle
 |   |- text
 |
-+---+ group scroll-xy
++---+ group !scroll-xy
 |   |- rectangle
 |   |- text
 |
