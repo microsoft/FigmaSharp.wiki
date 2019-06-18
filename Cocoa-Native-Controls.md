@@ -6,12 +6,12 @@
 
 Components from the [macOS components]() document will be automatically translated to their native control. You can import this document to your organisation by adding [this .fig file]().
 
-Then enable the library in your document to use its components:
+Enable the library in your document to use its components by going to the **Layers panel  →  Assets tab  →  📖 Team Library**:
 
-<img src="https://github.com/netonjm/FigmaSharp/blob/master/docs/wiki/img/enable-library.png" width="511" />
+<img src="https://github.com/netonjm/FigmaSharp/blob/master/docs/wiki/img/enable-library.png" width="511" /><br>
+<img src="https://github.com/netonjm/FigmaSharp/blob/master/docs/wiki/img/library.png" width="426" /><br>
 
-<img src="https://github.com/netonjm/FigmaSharp/blob/master/docs/wiki/img/library.png" width="426" />
-Now you can drag and drop components from the Assets sidebar tab into your document.
+Now you can drag and drop components from the **Assets tab** into your document.
 
 
 ## Windows, Dialogs and Views
