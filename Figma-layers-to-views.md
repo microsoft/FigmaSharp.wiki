@@ -14,7 +14,7 @@ As much as possible, FigmaSharp uses and infers properties from layers as they a
 A view can be left empty or its contents ignored. It is a way for designers to reserve space for developers to place whatever they want in code.
 
 ```
-- view (ignore)
+- view !ignore
     label
 ```
 
