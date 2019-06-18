@@ -60,11 +60,11 @@ FigmaSharp will use the name of image layers as an ID to look up to correct imag
 
 ```
 | 
-+- image "MyImage" alt:"This is an alternative text or tooltip"
++- image "MyImage" desc:"This is an alternative text or tooltip"
 |
 ```
 
-The alt property can be used on most views to set the tooltip on hover.
+The `desc` keyword can be used on most views to provide more information. These can later be used as tooltips or accessibility descriptions depending on the converter.
 
 
 ## Custom drawing
