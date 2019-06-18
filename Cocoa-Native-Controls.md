@@ -93,9 +93,11 @@ Some controls have `Small` and `Large` variations. These work exactly the same a
 
 `🔹 Progress Bar` has a `👁 Indeterminate` layer to reflect that state.
 
+## Styles
 
-## Colors and fonts
+### Fonts
 
+### Colours
 For example, `SecondaryLabel` is turned into `NSColor.NSSecondaryLabelColor`, and `Green` becomes `NSColor.SystemGreen`.
 
 ## Text decoration and links
