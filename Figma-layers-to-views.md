@@ -61,7 +61,7 @@ FigmaSharp will use the name of image layers as an ID to look up to correct imag
 ### Accessibility
 
 ```
-+---+ group "MyImage" a11y-label:"Play" a11y-help:"Here's what this does"
++---+ group a11y-label:"Play" a11y-help:"Here's what this does"
 |   |- rectangle
 |   |- text
 |
