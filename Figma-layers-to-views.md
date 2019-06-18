@@ -1,3 +1,5 @@
+*This page explains shared behavior of FigmaSharp converters.*
+
 When converting layers to views, FigmaSharp…
 
 1. will retain all positions, sizes, and constraints
