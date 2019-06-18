@@ -1,18 +1,5 @@
 *Make sure to read [how to turn Figma layers into views]() first to get a basic understanding about how FigmaSharp renders views. This page will build on top of that.*
 
-| Document  | Version | Specification |
-|:----------|:--------|:--------------|
-| [FigmaSharp macOS Components](https://www.figma.com/file/QzEgq2772k2eeMF2sVNc3kEY/macOS-Components) | 0.1 | [Spec]() |
-
-Components from the [macOS components]() document will be automatically translated to their native control. You can import this document to your organisation by adding [this .fig file]().
-
-Enable the library in your document to use its components by going to the **Layers panel  →  Assets tab  →  📖 Team Library**:
-
-<img src="https://github.com/netonjm/FigmaSharp/blob/master/docs/wiki/img/enable-library.png" width="511" /><br>
-<img src="https://github.com/netonjm/FigmaSharp/blob/master/docs/wiki/img/library.png" width="426" /><br>
-
-Now you can drag and drop components from the **Assets tab** into your document.
-
 
 ## Windows, Dialogs and Views
 
