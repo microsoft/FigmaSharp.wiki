@@ -1,10 +1,12 @@
-FigmaSharp will retain constraints, sizing, and positions.
-Text objects are converted to labels (see Text Decoration and Links).
-Anything inside a Figma **group** or **frame** will be contained in its own view.
+When converting layers to views, FigmaSharp…
 
-As much as possible, FigmaSharp uses and infers properties from layers as they are Figma (like styles, sizes, constraints). There are also extra properties you can set within the layer names.
+1. will retain all positions, sizes, and constraints
+1. will turn text objects into labels
+1. will turn groups and frames into container views
 
-A view can be left empty or its contents ignored. It is a way for designers to reserve space for developers to place whatever they want in code.
+## Keywords and syntax
+
+You can tell FigmaSharp to ignore certain layers or groups. Add the `!ignore` keyword like this:
 
 ```
 |
@@ -14,16 +16,19 @@ A view can be left empty or its contents ignored. It is a way for designers to r
 |
 ```
 
+This will convert to a container view without content. This is useful for designers to reserve space for developers to place more complex views, because the empty container view will still have a size, position, and constraints. You can also give it a name:
+
 ```
 |
-+---+ view "MyView"
++---+ view !empty "MyView"
 |   |- rectangle
 |   |- text
 |
 ```
 
-This names a view "MyView" so it can be referred from code by that name. This can be handy to make sure designers and developers are talking about the same thing.
+This names a view "MyView" so it can be referenced from code by that name. This can be handy to make sure designers and developers are always talking about the same thing.
 
+### Scrolling
 
 ```
 - view scroll-xy
@@ -32,6 +37,10 @@ This names a view "MyView" so it can be referred from code by that name. This ca
 ```
 
 This creates a view that will show scrollbars when it overflows vertically or horizontally (shortcut for `scroll-x|scroll-y`).
+
+### Images
+
+FigmaSharp will use the name of image layers as an ID to look up to correct image resource when running as native UI.
 
 ```
 - img alt:"This is an alternative text or tooltip!"
@@ -68,5 +77,3 @@ FigmaSharp prefers named colours as much as possible. Use the system colour styl
 
 
 ## Images
-
-FigmaSharp will use the name of image layers as an ID to look up to correct image resource when running as native UI.
