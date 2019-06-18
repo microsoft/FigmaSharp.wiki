@@ -5,15 +5,15 @@ We made FigmaSharp to simplify designer/developer handoff. We found ourselves cr
 - Make accessibility and localisation closely knit into the process
 
 ## As a designer, how do I…
-* [turn Figma layers into views?](Figma-layers-to-views)
-* [turn Figma layers into native controls?](Figma-layers-to-native-controls)
+* [convert Figma layers into views?](Figma-layers-to-views)
+* [convert Figma layers into native controls?](Figma-layers-to-native-controls)
   * […using Cocoa?](Cocoa-Native-Controls)
   * […using WPF?](WPF-Native-Controls)
 * [preview a Figma document?](Preview-Figma-document)
 
 ## As a developer, how do I…
 * [add a Figma document to my C# project?]()
-* [implement native view/control support for a toolkit?]()
+* [implement native view/control converter for a toolkit?]()
 
 ## Useful links
 
