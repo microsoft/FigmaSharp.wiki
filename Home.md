@@ -21,3 +21,4 @@ We made FigmaSharp to simplify designer/developer handoff. We found ourselves cr
 
 * [API Documentation]()
 * [README](https://github.com/netonjm/FigmaSharp/blob/master/README.md)
+* [Figma Help: Components](https://help.figma.com/category/107-components)
