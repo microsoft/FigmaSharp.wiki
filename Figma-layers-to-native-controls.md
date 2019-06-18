@@ -11,7 +11,7 @@ Converter | Component Library  | Version | Specification |
 Components used from these libraries will be automatically translated to their native control.
 *TODO: note about .fig file to import*
 
-## Enable Component Libraries
+## Enable component libraries
 
 In **Layers panel  →  Assets tab  →  📖 Team Library** enable the library you want to use.
 
