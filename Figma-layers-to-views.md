@@ -1,11 +1,11 @@
-*This page explains shared behavior of FigmaSharp converters.*
+*This page explains common behavior of all FigmaSharp converters.*
 
-When converting layers to views, FigmaSharp…
+When converting layers to views, FigmaSharp will…
 
-1. will retain all positions, sizes, and constraints
-1. will turn groups and frames into container views
-1. will turn text objects into labels
-1. will turn images into image views
+1. retain all positions, sizes, and constraints
+1. convert groups and frames into container views
+1. convert text objects into labels
+1. convert images into image views
 
 
 ## Keywords and syntax
@@ -14,7 +14,7 @@ You can tell FigmaSharp to ignore certain layers or groups. Add the `!ignore` ke
 
 ```
 |
-+---+ view !ignore
++---+ group !ignore
 |   |- rectangle
 |   |- text
 |
@@ -24,7 +24,7 @@ This will convert to a container view without content. This is useful for design
 
 ```
 |
-+---+ view !empty "MyView"
++---+ group !empty "MyView"
 |   |- rectangle
 |   |- text
 |
@@ -35,25 +35,36 @@ This names a view "MyView" so it can be referenced from code by that name. This 
 
 ### Scrolling
 
-```
-- view scroll-xy
-    - rectangle
-    - text
-```
+By default view don't scroll. Here's how to create a views with different scroll directions enabled:
 
-This creates a view that will show scrollbars when it overflows vertically or horizontally (shortcut for `scroll-x|scroll-y`).
-
+```
+|
++---+ group scroll-x
+|   |- rectangle
+|   |- text
+|
++---+ group scroll-y
+|   |- rectangle
+|   |- text
+|
++---+ group scroll-xy
+|   |- rectangle
+|   |- text
+|
+```
 
 
 ### Images
 
-FigmaSharp will use the name of image layers as an ID to look up to correct image resource when running as native UI.
+FigmaSharp will use the name of image layers as an ID to look up to correct image resource when running as native UI. It is up to the converter to decide how to look up the image.
 
 ```
-- img alt:"This is an alternative text or tooltip!"
+| 
++- image "MyImage" alt:"This is an alternative text or tooltip"
+|
 ```
 
-The alt property can be used on most controls to set the tooltip on hover.
+The alt property can be used on most views to set the tooltip on hover.
 
 
 ## Custom drawing
@@ -73,14 +84,3 @@ Let's create an example "Skip" button.
         label
         bg
 ```
-
-## Styles
-
-### Fonts
-
-### Colours
-
-FigmaSharp prefers named colours as much as possible. Use the system colour style library if you can, so your design always looks right in light, dark and high contrast modes. 
-
-
-## Images
