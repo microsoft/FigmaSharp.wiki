@@ -17,4 +17,5 @@ We made FigmaSharp to simplify designer/developer handoff. We found ourselves cr
 
 ## Useful links
 
-* 
+* [Figma Tutorial: Components - The Basics](https://www.youtube.com/watch?list=PLXDU_eVOJTx5LSjOmeBYMuvaa4UayfMe4&v=k74IrUNaJVk)
+* [Figma Help Center: Applying Styles](https://help.figma.com/article/188-styles-applying-styles)
