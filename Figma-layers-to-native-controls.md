@@ -1,5 +1,5 @@
-If your Figma design represents a User Interface, FigmaSharp provides converters to translate your UI into 
-real native controls. You can take advantage of this feature simply by using one of the standardised component libraries.
+If your Figma design represents a user interface, FigmaSharp provides converters to translate your UI into 
+real native controls. You can take advantage of this feature simply by using one of our standardised component libraries.
 
 ## Component libraries 
 
@@ -22,4 +22,3 @@ In **Layers panel  →  Assets tab  →  📖 Team Library** enable the library 
 Now you can drag and drop components from the **Assets tab** into your document:
 
 <img src="https://github.com/netonjm/FigmaSharp/blob/master/docs/wiki/img/library.png" width="426" /><br>
-
