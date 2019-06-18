@@ -94,3 +94,8 @@ For example, `SecondaryLabel` is turned into `NSColor.NSSecondaryLabelColor`, an
 ```
 
 FigmaSharp will automatically replace underlined text with clickable links.
+
+
+## Dark theme
+
+Dark variations of every control are available to experiment with a dark look. Remember that on macOS it is up to the user to specify which theme to use, even though you designed a layout with a specific set.
