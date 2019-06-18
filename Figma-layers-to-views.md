@@ -35,14 +35,6 @@ This names a view `MyView` so it can be referred from code by that name. This ca
 This creates a view that will show scrollbars when it overflows vertically or horizontally (shortcut for `scroll-x|scroll-y`).
 
 ```
-- window close|min|max|resize
-    button
-    label
-```
-
-This creates a window with desired window buttons.
-
-```
 - img alt:"This is an alternative text or tooltip!"
 ```
 
