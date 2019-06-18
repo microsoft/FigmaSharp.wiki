@@ -8,7 +8,7 @@ Toolkit | Library  | Version | Specification |
 | Cocoa | [macOS Components](https://www.figma.com/file/QzEgq2772k2eeMF2sVNc3kEY/macOS-Components) | 0.1 | [Spec](Cocoa-Native-Controls) |
 | WPF   | [WPF Components]() | 0.1 | [Spec]() |
 
-Components used from these libraries will be automatically translated to their native control. Follow the **Spec** links to read about the specific components and implementation details for each toolkit.
+When you use the components from these libraries, FigmaSharp will be automatically translate them to their native control equivalent. Follow the **Spec** links to read about the specific components and implementation details for each toolkit.
 
 
 ## Enabling a component library
