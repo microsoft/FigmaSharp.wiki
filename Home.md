@@ -16,3 +16,8 @@ We made FigmaSharp to simplify designer/developer handoff. We found ourselves cr
 * [implement native view/control converter for a toolkit?]()
 * [preview a Figma view?](Preview-Figma-document)
 
+
+## Useful links
+
+* [API Documentation]()
+* [README](https://github.com/netonjm/FigmaSharp/blob/master/README.md)
