@@ -1,8 +1,10 @@
 When converting layers to views, FigmaSharp…
 
 1. will retain all positions, sizes, and constraints
-1. will turn text objects into labels
 1. will turn groups and frames into container views
+1. will turn text objects into labels
+1. will turn images into image views
+
 
 ## Keywords and syntax
 
@@ -28,6 +30,7 @@ This will convert to a container view without content. This is useful for design
 
 This names a view "MyView" so it can be referenced from code by that name. This can be handy to make sure designers and developers are always talking about the same thing.
 
+
 ### Scrolling
 
 ```
@@ -37,6 +40,8 @@ This names a view "MyView" so it can be referenced from code by that name. This 
 ```
 
 This creates a view that will show scrollbars when it overflows vertically or horizontally (shortcut for `scroll-x|scroll-y`).
+
+
 
 ### Images
 
