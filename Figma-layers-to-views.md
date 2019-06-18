@@ -23,7 +23,7 @@ A view can be left empty or its contents ignored. It is a way for designers to r
     label
 ```
 
-This names a view `MyView` and can be referred to from code.
+This names a view `MyView` so it can be referred from code by that name. This can be handy to make sure designers and developers are talking about the same thing.
 
 
 ```
