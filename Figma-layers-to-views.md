@@ -8,12 +8,12 @@ A view can be left empty or its contents ignored. It is a way for designers to r
 
 ```
 - view !ignore
-    text
+    - text
 ```
 
 ```
 - view "MyView"
-    text
+    - text
 ```
 
 This names a view `MyView` so it can be referred from code by that name. This can be handy to make sure designers and developers are talking about the same thing.
@@ -21,8 +21,8 @@ This names a view `MyView` so it can be referred from code by that name. This ca
 
 ```
 - view scroll-xy
-    rectangle
-    text
+    - rectangle
+    - text
 ```
 
 This creates a view that will show scrollbars when it overflows vertically or horizontally (shortcut for `scroll-x|scroll-y`).
