@@ -37,6 +37,24 @@ A `Properties` group inside a component shows customization options that can be 
 
 `🔹 Popover` has different component variations depending on the orientation of the balloon. Use the one you want depending on which side of the balloon you'd like to be anchored.
 
+```
+🔹 Dialog
+    Icon
+    Title
+    Description
+```
+
+```
+|
++---+ MyDialog
+|   |---- image 
+|   |---+ group
+|   |   |- 🔹 Button
+|   |   |- 🔹 Button
+|   |
+|   |--- 🔹 Dialog
+|
+```
 
 ## Controls
 
