@@ -67,4 +67,4 @@ FigmaSharp will use the name of image layers as an ID to look up to correct imag
 |
 ```
 
-The `a11y-label` and `a11y-help` keyword can be used on most views to provide more information. These can later be used as tooltips or accessibility descriptions depending on the converter.
+The `a11y-label` and `a11y-help` keywords can be used on most views to provide more information. These can later be used as tooltips or accessibility descriptions depending on the converter.
