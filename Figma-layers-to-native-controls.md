@@ -1,5 +1,5 @@
-If your Figma document represents a User Interface, FigmaSharp provides converters to translate your UI into 
-real native controls.
+If your Figma design represents a User Interface, FigmaSharp provides converters to translate your UI into 
+real native controls. You can take advantage of this feature simply by using one of the standardised component libraries.
 
 ## Component libraries 
 
@@ -8,7 +8,8 @@ Toolkit | Component library  | Version | Specification |
 | Cocoa | [macOS Components](https://www.figma.com/file/QzEgq2772k2eeMF2sVNc3kEY/macOS-Components) | 0.1 | [Spec](Cocoa-Native-Controls) |
 | WPF   | [WPF Components]() | 0.1 | [Spec]() |
 
-Components used from these libraries will be automatically translated to their native control.
+Components used from these libraries will be automatically translated to their native control. Follow the **Spec** links to read about the specific components and implementation details for each toolkit.
+
 
 ## Enabling a component library
 
@@ -18,7 +19,7 @@ In **Layers panel  →  Assets tab  →  📖 Team Library** enable the library 
 
 <img src="https://github.com/netonjm/FigmaSharp/blob/master/docs/wiki/img/enable-library.png" width="511" /><br>
 
-Now you can drag and drop components from the **Assets tab** into your document.
+Now you can drag and drop components from the **Assets tab** into your document:
 
 <img src="https://github.com/netonjm/FigmaSharp/blob/master/docs/wiki/img/library.png" width="426" /><br>
 
