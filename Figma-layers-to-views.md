@@ -20,7 +20,7 @@ You can tell FigmaSharp to ignore certain layers or groups. Add the `!ignore` ke
 |
 ```
 
-This will convert to a container view without content. This is useful for designers to reserve space for developers to place more complex views, because the empty container view will still have a size, position, and constraints. You can also give it a name:
+This will convert to a container view without content. This is useful for designers to reserve space for developers to place more complex views, because the empty container view will still have a size, position, and constraints. You can also give layers a name:
 
 ```
 |
@@ -53,15 +53,18 @@ By default view don't scroll. Here's how to create a views with different scroll
 |
 ```
 
-
 ### Images
 
 FigmaSharp will use the name of image layers as an ID to look up to correct image resource when running as native UI. It is up to the converter to decide how to look up the image.
 
+
+### Accessibility
+
 ```
-| 
-+- image "MyImage" a11y-label:"Play" a11y-help:"Here's what this does"
++---+ group "MyImage" a11y-label:"Play" a11y-help:"Here's what this does"
+|   |- rectangle
+|   |- text
 |
 ```
 
-The `desc` keyword can be used on most views to provide more information. These can later be used as tooltips or accessibility descriptions depending on the converter.
+The `a11y-label` and `a11y-help` keyword can be used on most views to provide more information. These can later be used as tooltips or accessibility descriptions depending on the converter.
