@@ -97,3 +97,11 @@ Some controls have `Small` and `Large` variations. These work exactly the same a
 ## Colors and fonts
 
 For example, `SecondaryLabel` is turned into `NSColor.NSSecondaryLabelColor`, and `Green` becomes `NSColor.SystemGreen`.
+
+## Text decoration and links
+
+```
+- label 1:https://www.microsoft.com/ 2:https://www.figma.com/
+```
+
+FigmaSharp will automatically replace underlined text with clickable links.
