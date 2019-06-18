@@ -60,7 +60,7 @@ FigmaSharp will use the name of image layers as an ID to look up to correct imag
 
 ```
 | 
-+- image "MyImage" desc:"This is an alternative text or tooltip"
++- image "MyImage" a11y-label:"Play" a11y-help:"Here's what this does"
 |
 ```
 
