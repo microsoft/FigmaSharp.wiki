@@ -1,17 +1,18 @@
-If your Figma document represents a User Interface design FigmaSharp provides converters to translate your UI into 
-real controls.
+If your Figma document represents a User Interface, FigmaSharp provides converters to translate your UI into 
+real native controls.
 
-## Converters
+## Component libraries 
 
-Converter | Component Library  | Version | Specification |
-|:---|:----------|:--------|:--------------|
+Toolkit | Component library  | Version | Specification |
+|:------|:-------------------|:--------|:--------------|
 | Cocoa | [macOS Components](https://www.figma.com/file/QzEgq2772k2eeMF2sVNc3kEY/macOS-Components) | 0.1 | [Spec](Cocoa-Native-Controls) |
-| WPF | [WPF Components]() | 0.1 | [Spec]() |
+| WPF   | [WPF Components]() | 0.1 | [Spec]() |
 
 Components used from these libraries will be automatically translated to their native control.
-*TODO: note about .fig file to import*
 
-## Enable component libraries
+## Enabling a component library
+
+*TODO: note about .fig file to import*
 
 In **Layers panel  →  Assets tab  →  📖 Team Library** enable the library you want to use.
 
