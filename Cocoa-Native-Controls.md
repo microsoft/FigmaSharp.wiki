@@ -8,7 +8,10 @@ Components from the [macOS components]() document will be automatically translat
 
 Then enable the library in your document to use its components:
 
-<img src="https://github.com/netonjm/FigmaSharp/blob/master/docs/wiki/img/enable-library.png" width=511 />
+<img src="https://github.com/netonjm/FigmaSharp/blob/master/docs/wiki/img/enable-library.png" width="511" />
+<img src="https://github.com/netonjm/FigmaSharp/blob/master/docs/wiki/img/library.png" width="426" />
+
+Now you can drag and drop components from the Assets sidebar tab into your document.
 
 ## Windows, Dialogs and Views
 
