@@ -24,7 +24,7 @@ This will convert to a container view without content. This is useful for design
 
 ```
 |
-+---+ group !empty "MyView"
++---+ group !ignore "MyView"
 |   |- rectangle
 |   |- text
 |
@@ -65,22 +65,3 @@ FigmaSharp will use the name of image layers as an ID to look up to correct imag
 ```
 
 The `desc` keyword can be used on most views to provide more information. These can later be used as tooltips or accessibility descriptions depending on the converter.
-
-
-## Custom drawing
-
-FigmaSharp can also draw custom controls. This is specially handy when you'd like to create a custom button.
-Let's create an example "Skip" button.
-
-```
-- skip button
-    - state:normal
-        label
-        bg
-    - state:hover
-        label
-        bg
-    - state:active
-        label
-        bg
-```
