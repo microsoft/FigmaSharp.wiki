@@ -3,7 +3,7 @@ real native controls. You can take advantage of this feature simply by using one
 
 ## Component libraries 
 
-Toolkit | Component library  | Version | Specification |
+Toolkit | Library  | Version | Specification |
 |:------|:-------------------|:--------|:--------------|
 | Cocoa | [macOS Components](https://www.figma.com/file/QzEgq2772k2eeMF2sVNc3kEY/macOS-Components) | 0.1 | [Spec](Cocoa-Native-Controls) |
 | WPF   | [WPF Components]() | 0.1 | [Spec]() |
