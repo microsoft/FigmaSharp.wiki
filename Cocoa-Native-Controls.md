@@ -1,7 +1,7 @@
 *Make sure to read [how to turn Figma layers into views]() first to get a basic understanding about how FigmaSharp renders views. This page will build on top of that.*
 
 
-## Windows, Dialogs and Views
+## Container views
 
 Cocoa has these special kinds of container views:
 
@@ -12,6 +12,8 @@ Cocoa has these special kinds of container views:
 ```
 
 Figma doesn't allow other controls to be placed inside instances of components, so FigmaSharp will look for any of these components to be placed last in a group or frame. In that case anything above it will be treated as the contents. Like so:
+
+### Window
 
 ```
 - MyDesign
@@ -35,6 +37,8 @@ A `Properties` group inside a component shows customization options that can be 
         👁 transparent
 ```
 
+### Popover
+
 `🔹 Popover` has different component variations depending on the orientation of the balloon. Use the one you want depending on which side of the balloon you'd like to be anchored.
 
 ```
@@ -43,6 +47,8 @@ A `Properties` group inside a component shows customization options that can be 
     Title
     Description
 ```
+
+### Dialog
 
 ```
 |
@@ -55,6 +61,7 @@ A `Properties` group inside a component shows customization options that can be 
 |   |--- 🔹 Dialog
 |
 ```
+
 
 ## Controls
 
