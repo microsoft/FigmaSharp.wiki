@@ -37,17 +37,6 @@ A `Properties` group inside a component shows customization options that can be 
         👁 transparent
 ```
 
-### Popover
-
-`🔹 Popover` has different component variations depending on the orientation of the balloon. Use the one you want depending on which side of the balloon you'd like to be anchored.
-
-```
-🔹 Dialog
-    Icon
-    Title
-    Description
-```
-
 ### Dialog
 
 ```
@@ -59,6 +48,17 @@ A `Properties` group inside a component shows customization options that can be 
 |   |   |- 🔹 Button
 |   |--- 🔹 Dialog
 |
+```
+
+### Popover
+
+`🔹 Popover` has different component variations depending on the orientation of the balloon. Use the one you want depending on which side of the balloon you'd like to be anchored.
+
+```
+🔹 Dialog
+    Icon
+    Title
+    Description
 ```
 
 
@@ -84,7 +84,7 @@ Some controls have `Small` and `Large` variations. These work exactly the same a
 
 `🔹 Checkbox` and `🔹 Radio` have `👁 On` / `👁 Off` groups inside to set its default state.
 
-`🔹 Radio` components placed in the same group will be treated as a group.
+`🔹 Radio` components placed in the same group modify the same option.
 
 
 ### Fields
