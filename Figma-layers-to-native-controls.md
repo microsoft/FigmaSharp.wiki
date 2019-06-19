@@ -19,8 +19,9 @@ In **Layers panel  →  Assets tab  →  📖 Team Library** enable the library 
 
 <img src="https://github.com/netonjm/FigmaSharp/blob/master/docs/wiki/img/enable-library.png" width="511" /><br>
 
-Now you can drag and drop components from the **Assets tab** into your document:
+### Components
 
+Now you can drag and drop components from the **Assets tab** into your document:
 <img src="https://github.com/netonjm/FigmaSharp/blob/master/docs/wiki/img/library.png" width="426" /><br>
 
 
