@@ -125,7 +125,7 @@ The component library also contains a set of font and colour styles commonly use
 
 ### Colours
 
-Every colour you pick from the colour styles will be converted to a named colour value on macOS. For example, `Text/Label Secondary` is turned into `NSColor.NSSecondaryLabelColor`, and `Green` becomes `NSColor.SystemGreen`.
+Every colour you pick from the colour styles will be converted to a named colour value on macOS. For example, `Text/Label Secondary` is turned into `NSColor.NSSecondaryLabelColor`, and `System/Green` becomes `NSColor.SystemGreen`.
 
 
 ## Text decoration and links
