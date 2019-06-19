@@ -53,11 +53,10 @@ A `Properties` group inside a component shows customization options that can be 
 ```
 |
 +---+ MyDialog
-|   |---- image 
+|   |---- image
 |   |---+ group
 |   |   |- 🔹 Button
 |   |   |- 🔹 Button
-|   |
 |   |--- 🔹 Dialog
 |
 ```
@@ -96,6 +95,9 @@ Some controls have `Small` and `Large` variations. These work exactly the same a
 🔹 Combo Box
 ```
 
+`🏷 Placeholder`
+
+
 ### Indicators
 
 ```
@@ -105,12 +107,26 @@ Some controls have `Small` and `Large` variations. These work exactly the same a
 
 `🔹 Progress Bar` has a `👁 Indeterminate` layer to reflect that state.
 
+
 ## Styles
+
+The component library also contains a set of font and colour styles commonly used on macOS. It's recommended to use these as much as possible to benefit from automatic theming and accessibility features.
+
 
 ### Fonts
 
+```
+🏷 Interactive Label/Standard
+🏷 Interactive Label/Small
+🏷 Interactive Label/Large
+🏷 Non-interactive Label/Standard
+🏷 Non-interactive Label/Small
+```
+
 ### Colours
-For example, `SecondaryLabel` is turned into `NSColor.NSSecondaryLabelColor`, and `Green` becomes `NSColor.SystemGreen`.
+
+Every colour you pick from the colour styles will be converted to a named colour value on macOS. For example, `Text/Label Secondary` is turned into `NSColor.NSSecondaryLabelColor`, and `Green` becomes `NSColor.SystemGreen`.
+
 
 ## Text decoration and links
 
