@@ -110,9 +110,6 @@ Some controls have `Small` and `Large` variations. These work exactly the same a
 
 ## Styles
 
-The component library also contains a set of font and colour styles commonly used on macOS. It's recommended to use these as much as possible to benefit from automatic theming and accessibility features.
-
-
 ### Fonts
 
 ```
