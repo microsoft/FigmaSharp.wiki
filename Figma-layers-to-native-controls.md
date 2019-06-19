@@ -26,4 +26,6 @@ Now you can drag and drop components from the **Assets tab** into your document:
 
 ## Styles
 
+The component libraries also contain sets of commonly used font and colour styles. It's recommended to use these as much as possible to benefit from automatic theming and accessibility features.
+
 <img src="https://github.com/netonjm/FigmaSharp/blob/master/docs/wiki/img/styles.png" width="511" /><br>
