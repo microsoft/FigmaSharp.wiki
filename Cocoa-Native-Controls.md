@@ -37,11 +37,13 @@ A `Properties` group inside a component shows customization options that can be 
         👁 transparent
 ```
 
-### Dialog
+### Alert
+
+An `Alert` is a very common composition of controls.
 
 ```
 |
-+---+ MyDialog
++---+ Alert
 |   |---- image "Icon"
 |   |---- text "Message"
 |   |---- text "Information"
@@ -50,9 +52,12 @@ A `Properties` group inside a component shows customization options that can be 
 |   |---+ "Response Buttons"
 |   |   |-  🔹 Button
 |   |   |-  🔹 Button
-|   |---  🔹 Dialog
+|   |---  🔹 Window
 |
 ```
+
+This is convenience group that gets translated into an [`Alert`](https://developer.apple.com/design/human-interface-guidelines/macos/windows-and-views/alerts/) with all its properties. Use `"Accessories"` to add your custom controls.
+
 
 ### Popover
 
