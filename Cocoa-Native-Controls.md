@@ -42,11 +42,15 @@ A `Properties` group inside a component shows customization options that can be 
 ```
 |
 +---+ MyDialog
-|   |---- image
-|   |---+ group
-|   |   |- 🔹 Button
-|   |   |- 🔹 Button
-|   |--- 🔹 Dialog
+|   |---- image "Icon"
+|   |---- text "Message"
+|   |---- text "Information"
+|   |---+ "Accessory View"
+|   |---  🔹 Checkbox "Suppresion"
+|   |---+ "Response Buttons"
+|   |   |-  🔹 Button
+|   |   |-  🔹 Button
+|   |---  🔹 Dialog
 |
 ```
 
