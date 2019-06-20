@@ -45,8 +45,8 @@ A `Properties` group inside a component shows customization options that can be 
 |   |---- image "Icon"
 |   |---- text "Message"
 |   |---- text "Information"
-|   |---+ "Accessory View"
-|   |---  🔹 Checkbox "Suppresion"
+|   |---+ "Accessories"
+|   |---  🔹 Checkbox "Suppression"
 |   |---+ "Response Buttons"
 |   |   |-  🔹 Button
 |   |   |-  🔹 Button
