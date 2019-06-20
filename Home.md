@@ -15,7 +15,7 @@ We made FigmaSharp to simplify designer/developer handoff. We found ourselves cr
 * [add a Figma document to my C# project?]()
 * [reference and find objects in a Figma document?](Reference-Figma-objects)
 * [preview a Figma view?](Preview-Figma-document)
-* [implement a toolkit converter for a toolkit?]()
+* [implement a view/control converter for a toolkit?]()
 
 
 ## Useful links
