@@ -1,3 +1,15 @@
+## By name
+
+## By path
+
+## By ID
+
+## Find
+
+## Pages
+
+
+
 ```
 // This file was generated on on 17 May 2019 at 14:09 using
 // https://www.figma.com/file/QzEga2172k21eMF2s4Nc5keY 
