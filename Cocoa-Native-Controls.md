@@ -7,11 +7,11 @@ Cocoa has these special kinds of container views:
 
 ```
 🔹 Window
-🔹 Dialog
+🔹 Sheet
 🔹 Popover
 ```
 
-Figma doesn't allow other controls to be placed inside instances of components, so FigmaSharp will look for any of these components to be placed last in a group or frame. In that case anything above it will be treated as the contents. Like so:
+These can be used to create compositions. Figma doesn't allow other controls to be placed inside instances of components, so FigmaSharp will look for any of these components to be placed last in a group or frame. In that case anything above it will be treated as the contents. Like so:
 
 ### Window
 
@@ -62,13 +62,6 @@ This is convenience group that gets translated into an [`Alert`](https://develop
 ### Popover
 
 `🔹 Popover` has different component variations depending on the orientation of the balloon. Use the one you want depending on which side of the balloon you'd like to be anchored.
-
-```
-🔹 Dialog
-    Icon
-    Title
-    Description
-```
 
 
 ## Controls
@@ -141,8 +134,3 @@ Every colour you pick from the colour styles will be converted to a named colour
 ```
 
 FigmaSharp will automatically replace underlined text with clickable links.
-
-
-## Dark theme
-
-Dark variations of every control are available to experiment with a dark look. Remember that on macOS it is up to the user to specify which theme to use, even though you designed a layout with a specific set.
