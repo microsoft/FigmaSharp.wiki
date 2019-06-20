@@ -20,6 +20,8 @@ We made FigmaSharp to simplify designer/developer handoff. We found ourselves cr
 
 ## Useful links
 
-* [API Documentation]()
 * [README](https://github.com/netonjm/FigmaSharp/blob/master/README.md)
-* [Figma Help: Components](https://help.figma.com/category/107-components)
+* [API Documentation]()
+* [Figma Help: Using Instances of Components](https://help.figma.com/article/306-using-instances)
+* [Figma Help: Applying Styles](https://help.figma.com/article/188-styles-applying-styles)
+
