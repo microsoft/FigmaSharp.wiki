@@ -6,6 +6,7 @@ When converting layers to views, FigmaSharp will…
 1. convert groups, frames, and artboards into container views
 1. convert text objects into labels
 1. convert images into image views
+1. convert components into type classes
 
 
 ## Keywords and syntax
