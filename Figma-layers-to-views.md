@@ -36,13 +36,13 @@ This names a view "MyView" so it can be referenced from code by that name. This 
 
 #### Text
 
-Position where you'd like text to be truncated if it gets too long (start, end, or middle):
+Position where you'd like text to be truncated with "…" if it gets too long (start, end, or middle):
 
 ```
 |
-|- text …!
-|- text !…
-|- text !…!
+|- text …start
+|- text …end
+|- text …middle
 |
 ```
 
