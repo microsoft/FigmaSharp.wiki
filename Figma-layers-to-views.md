@@ -34,6 +34,19 @@ This will convert to a container view without content. This is useful for design
 This names a view "MyView" so it can be referenced from code by that name. This can be handy to make sure designers and developers are always talking about the same thing.
 
 
+#### Text
+
+Position where you'd like text to be truncated if it gets too long (start, end, or middle):
+
+```
+|
+|- text …!
+|- text !…
+|- text !…!
+|
+```
+
+
 ### Scrolling
 
 By default view don't scroll. Here's how to create a views with different scroll directions enabled:
@@ -53,6 +66,8 @@ By default view don't scroll. Here's how to create a views with different scroll
 |   |- text
 |
 ```
+
+
 
 ### Images
 
