@@ -1,1 +1,1 @@
-Check your implementation against https://www.figma.com/file/CobaSo7LmEYsuGZB0ED0ewSs/FigmaSharp-Gallery.
+Install the [Mukta font](https://fonts.google.com/specimen/Mukta?selection.family=Mukta:200,300,400,500,600,700,800) and check your implementation against the [FigmaSharp Gallery](https://www.figma.com/file/CobaSo7LmEYsuGZB0ED0ewSs/FigmaSharp-Gallery).
