@@ -127,6 +127,17 @@ Some controls have `Small` and `Large` variations. These work exactly the same a
 Every colour you pick from the colour styles will be converted to a named colour value on macOS. For example, `Text/Label Secondary` is turned into `NSColor.NSSecondaryLabelColor`, and `System/Green` becomes `NSColor.SystemGreen`.
 
 
+## Images and Icons
+
+This mainly specifies the geometry and constraints.
+A lookup is done for a matching NSImage on the system. This can also be overridden in code.
+
+```
+- image "NSComputer"
+```
+
+
+
 ## Text decoration and links
 
 ```
