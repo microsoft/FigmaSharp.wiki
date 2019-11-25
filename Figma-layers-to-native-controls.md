@@ -8,7 +8,7 @@ real native controls. You can take advantage of this feature simply by using one
 | Cocoa | [macOS Components](https://www.figma.com/file/QzEgq2772k2eeMF2sVNc3kEY/macOS-Components) | 0.1 | [⬇ Download]() | [Spec](Cocoa-Native-Controls) |
 | WPF   | [WPF Components]() | 0.1 | [⬇ Download]() | [Spec]() |
 
-When you use the components from these libraries, FigmaSharp will automatically translate them to their native control equivalent. Follow the **Spec** links to read about the specific components and implementation details for each toolkit.
+When you use the components from these libraries, FigmaSharp will automatically translate them to their native control equivalent (it will try to find the same version as its release). Follow the **Spec** links to read about the specific components and implementation details for each toolkit.
 
 
 ## Enabling a component library
