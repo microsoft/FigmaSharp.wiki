@@ -100,6 +100,12 @@ Some controls have `Small` and `Large` variations. These work exactly the same a
 
 The `🏷 Placeholder` layer contains the placeholder text shown when no text is in the field.
 
+### Tables
+
+```
+🔹 Table
+```
+
 
 ### Indicators
 
