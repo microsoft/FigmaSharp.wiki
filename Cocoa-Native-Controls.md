@@ -1,5 +1,6 @@
 *Make sure to read [how to turn Figma layers into views]() first to get a basic understanding about how FigmaSharp renders views. This page will build on top of that.*
 
+**Spec version: 0.1**
 
 ## Container views
 
