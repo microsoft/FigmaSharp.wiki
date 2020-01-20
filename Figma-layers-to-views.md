@@ -35,6 +35,8 @@ This will convert to a container view without content. This is useful for design
 
 This names a view "MyView" so it can be referenced from code by that name. This can be handy to make sure designers and developers are always talking about the same thing.
 
+When multiple groups have the same name FigmaSharp will assume that they are the same view with content that can be swapped out between them.
+
 
 #### Text
 
