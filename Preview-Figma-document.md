@@ -1,0 +1,1 @@
+Download the FigmaSharpApp from the Releases page. Enter a Figma URL and your Personal Access Token and see your design come alive.
