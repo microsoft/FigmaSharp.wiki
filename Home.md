@@ -17,6 +17,7 @@ We made FigmaSharp to simplify designer/developer handoff. We found ourselves cr
 * [preview a Figma view?](Preview-Figma-document)
 
 ## As a contributor, how do I…
+* [implement a component library for a toolkit?](Implement-component-library)
 * [implement a view/control converter for a toolkit?](Implement-toolkit-converter)
 
 
