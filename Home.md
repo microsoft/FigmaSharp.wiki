@@ -2,7 +2,7 @@
 
 We made FigmaSharp to simplify designer/developer handoff. We found ourselves creating [redlines]() endlessly and them being ignored by developers, or duplicating work by redrawing the design in Xcode. Reduce the possible points of failure. There had to be a better way to make UI implementation closer to the design.
 
-- Make accessibility and localisation closely knit into the process
+[Making an app with FigmaSharp](Making-an-app-with-FigmaSharp)
 
 ## As a designer, how do I…
 * [convert Figma layers into views?](Figma-layers-to-views)
