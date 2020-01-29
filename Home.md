@@ -12,7 +12,7 @@ It sounds obvious, but keep your documents tidy. Make sure the top level of each
 
 Now it's time to start designing. Get familiar with FigmaSharp's common [keywords and syntax](Keywords-and-syntax). There may also be some specific keywords and behaviours for the UI toolkit ([Cocoa](Cocoa-Native-Controls), [WPF]()) that you're using.
 
-When you're ready, [download the FigmaSharpApp](https://github.com/netonjm/FigmaSharp/releases). Open the app and enter the **Figma URL** and **Personal Access Token** and see your design come alive. Make sure everything everything works how you like it. Resize windows to make sure all layout constraints work properly. If you need to make some changes in Figma, just press the Refresh button to see the updates instantly.
+When you're ready, [download the FigmaSharpApp](https://github.com/netonjm/FigmaSharp/releases) for your OS. Open the app and enter the **Figma URL** and **Personal Access Token** and see your design come alive. Make sure everything everything works how you like it. Resize windows to make sure all layout constraints work properly. If you need to make some changes in Figma, just press the Refresh button to see the updates instantly.
 
 Once you're happy you should save a titled version in Figma's version history so the frontend developer has a stable base to work from. In the **Figma** app, go to **File → Save to Version History** and enter a name.
 
@@ -21,16 +21,17 @@ Now you can hand over the **Figma URL** as well as the **version name** to the f
 
 ## The implementation phase
 
-Install the **FigmaSharp Visual Studio extension** (.mpack) from the [Releases](https://github.com/netonjm/FigmaSharp/releases) page. Open it to install it.
+These steps can be done with any editor, but there's a Visual Studio extension that automates the process.
 
-Go to **Visual Studio → Preferences → Projects → Figma** and enter your **Personal Access Token**.
+Install [Visual Studio](https://visualstudio.microsoft.com/) and the [FigmaSharp extension](https://github.com/netonjm/FigmaSharp/releases) for your OS.
 
-You're all set now to work with Figma documents.
+Go to **Visual Studio → Preferences → Projects → Figma** and enter your **Personal Access Token**. Now you're all set to add Figma documents to your project.
 
+Create a new project or open an existing one. Go to **Project → Bundle Figma Document…** and enter the **Figma URL** and **version name** that you received from your designer. Press **Bundle**.
 
-- Project -> Add -> Figma Document
-- Enter URL and set output type
-- the Figma document will be bundled. UI files generated
+the Figma document will be bundled. UI files generated
+
+you'll see .designer files like most other ui projects
 - Start hooking up the UI using the code-behind files
 
 
