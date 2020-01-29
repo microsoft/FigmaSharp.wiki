@@ -23,20 +23,16 @@ Now you can hand over the **Figma URL** as well as the **version name** to the f
 
 ## The implementation phase
 
-These steps can be done with any editor, but there's a Visual Studio extension that automates the process.
-
 Install [Visual Studio](https://visualstudio.microsoft.com/) and the [FigmaSharp extension](https://github.com/netonjm/FigmaSharp/releases) for your OS.
 
-Go to **Visual Studio → Preferences → Projects → Figma** and enter your **Personal Access Token**. Now you're all set to add Figma documents to your project.
+Go to **Visual Studio → Preferences → Projects → Figma** and enter your **Personal Access Token**.
 
-Create a new project or open an existing one. Go to **Project → Bundle Figma Document…** and enter the **Figma URL** and **version name** that you received from your designer. Press **Bundle**.
+Create a new UI project or open an existing one. Go to **Project → Figma → Bundle Document…** and enter the **Figma URL** and **version name** that you received from your designer. Press **Bundle**.
 
-This does a few things:
-Required [dependencies]() will be installed from nuget.org.
-The Figma document along with its images will be downloaded and added to the project
-UI code is generated.
+The bundling tool downloads the Figma document with images, installs required dependencies, and generates UI code.
 
-Two files are added to the project, HelloXamlPage.xaml and the code-behind file HelloXamlPage.xaml.cs.
+For each layout two files are added to the project: HelloXamlPage.xaml and the code-behind file HelloXamlPage.xaml.cs.
+
 you'll see .designer files like most other ui projects These share the same partial class.
 The `.designer.cs` file holds all generated UI, and the `.cs` file hooks up your UI logic.
 
