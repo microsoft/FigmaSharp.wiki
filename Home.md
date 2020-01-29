@@ -13,9 +13,12 @@ Choose the component library for the UI toolkit you like to use. It's important 
 * [convert Figma layers into native controls?](Figma-layers-to-native-controls)
   * […using Cocoa?](Cocoa-Native-Controls)
   * […using WPF?](WPF-Native-Controls)
-* [preview a Figma document?](Preview-Figma-document)
 
-  Download the FigmaSharpApp from the Releases page. Enter the Figma URL and Personal Access Token and see your design come alive.
+Download the FigmaSharpApp from the Releases page. Enter the Figma URL and Personal Access Token and see your design come alive. Make sure everything everything works how you like it. Resize windows to make sure all layout constraints work properly. If you need to make some changes, just press the Refresh button to see the updates instantly.
+
+Once you're happy you should name a version in Figma's version history. Press `⌘ + ⌥ + S` and enter a name.
+Now you can hand over the Figma URL as well as the version name to the frontend developer.
+
 
 # The implementation phase
 
