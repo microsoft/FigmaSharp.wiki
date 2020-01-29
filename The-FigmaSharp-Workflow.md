@@ -2,6 +2,8 @@
 
 Choose the component library for the UI toolkit you like to use. It's important to stick to the same version number of the library for now, so ignore any updates.
 
+It sounds obvious, but keep your documents tidy. Make sure the top level of each page consists solely of groups or frames and avoid any loose objects. If you must have a place to experiment, create a separate page and prefix its name with `#` so FigmaSharp knows to ignore it.
+
 ## As a designer, how do I…
 * [convert Figma layers into views?](Figma-layers-to-views)
 * [convert Figma layers into native controls?](Figma-layers-to-native-controls)
