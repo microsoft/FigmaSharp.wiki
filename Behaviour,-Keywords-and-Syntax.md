@@ -105,6 +105,16 @@ Position where you'd like text to be truncated with `…` if it gets too long (s
 |
 ```
 
+# Tooltips
+
+The alt property can be used on most controls to set the tooltip on hover.
+
+```
+- img alt:"This is an alternative text or tooltip!"
+```
+
+
+
 
 ## Scrolling
 
