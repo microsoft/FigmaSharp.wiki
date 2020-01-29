@@ -1,4 +1,4 @@
-# The design phase
+# 1. The design phase
 
 Choose the component library for the UI toolkit you like to use. It's important to stick to the same version number of the library for now, so ignore any updates.
 
@@ -17,7 +17,7 @@ Once you're happy you should save a titled version in Figma's version history. I
 Now you can hand over the Figma URL as well as the version title to the frontend developer (don't forget to give them access!).
 
 
-# The implementation phase
+# 2. The implementation phase
 
 ## As a developer, how do I…
 * [use a Figma document in my .NET project?](use-a-Figma-document-in-my-.NET-project?)
@@ -28,7 +28,7 @@ Now you can hand over the Figma URL as well as the version title to the frontend
 * [implement a component library for a toolkit?](Implement-component-library)
 * [implement a view/control converter for a toolkit?](Implement-toolkit-converter)
 
-# The iteration phase
+# 3. The iteration phase
 
 In this phase the designer and developer need to work closely together.
 
