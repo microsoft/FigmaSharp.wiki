@@ -12,6 +12,16 @@ When converting layers to views, FigmaSharp will…
 1. convert images into image views
 1. convert components into type classes
 
+# 
+
+Special kinds of container views:
+
+🔹 Window
+🔹 Sheet
+🔹 Popover
+
+These can be used to create compositions. Figma doesn't allow other controls to be placed inside instances of components, so FigmaSharp will look for any of these components to be placed last in a group or frame. In that case anything above it will be treated as the contents.
+
 
 ## Ignoring layers
 
