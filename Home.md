@@ -15,8 +15,6 @@ In **Figma**, create a new document and choose the [component library](Component
 
 The libraries contain all the [components](https://help.figma.com/article/306-using-instances) that can be automatically translated to native UI controls by FigmaSharp. They also contain sets of commonly used font and colour [styles](https://help.figma.com/article/188-styles-applying-styles). It's recommended to use these as much as possible to benefit from automatic theming and accessibility features.
 
-It sounds obvious, but keep your documents tidy. Make sure the top level of each page consists solely of groups or frames and avoid any loose objects. If you need a place to experiment, create a separate page and prefix its name with `#` so FigmaSharp knows to ignore it.
-
 Now it's time to start designing. Get familiar with FigmaSharp's common [behaviours, keywords and syntax](Behaviour,-Keywords-and-Syntax). There may also be some specific keywords and behaviours for the UI toolkit ([Cocoa](Cocoa), [WPF]()) that you're using.
 
 When you're ready, [download the FigmaSharpApp](https://github.com/netonjm/FigmaSharp/releases) for your OS. Open the app and enter the **Figma URL** and **Personal Access Token** and see your design come alive. Make sure everything everything works how you like it. Resize windows to make sure all layout constraints work properly. If you need to make some changes in Figma, just press the Refresh button to see the updates instantly.
@@ -41,9 +39,9 @@ For each layout two files are added to the project: HelloXamlPage.xaml and the c
 you'll see .designer files like most other ui projects These share the same partial class.
 The `.designer.cs` file holds all generated UI, and the `.cs` file hooks up your UI logic.
 
-- Start hooking up the UI using the code-behind files
+Start hooking up the UI using the code-behind files
 
-Done. Review the results with your designer. :)
+Done. Time to review the results with your designer.
 
 
 ## The iteration phase
@@ -53,7 +51,7 @@ Since requirement always change, here's some things to keep in mind when making 
 It's fine to keep working in the same Figma file during the iteration phase, but when your software product makes a release it's a good idea to duplicate and archive the Figma document (and name it properly) so it can always be reproduced.
 
 
-### Helping the frontend developer
+### Helping your 👩🏽‍💻 frontend developer
 
 Move existing components around instead of deleting and creating new ones to preserve internal IDs. Keep variable names the same. If you can't, make sure to inform the developer of big changes.
 
@@ -61,9 +59,10 @@ Always mark important milestones in the Figma version history so the developer c
 
 Keep the document structure as simple as possible. Avoid double-nested groups where it's not needed.
 
+Make sure the top level of each page consists solely of groups or frames and avoid any loose objects. If you need a place to experiment, create a separate page and prefix its name with `#` so FigmaSharp knows to ignore it.
 
-### Helping the designer
+### Helping your 👨🏻‍🎨 designer
 
-Don't override big parts of the design in the UI logic. Ask the designer to make the needed changes in the Figma document first. Never change things in the generated UI files.
+Don't override big parts of the design in the UI logic. Ask the designer to make the needed changes in the Figma document first. You can leave comments on a design using Figma's comment feature. Never change things in the generated UI files.
 
 When there are updates to the design you can regenerate the UI files by right-clicking on a bundle in your project and selecting **Figma → Refresh and Bundle**.
