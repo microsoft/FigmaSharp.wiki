@@ -2,7 +2,7 @@
 
 Create a new Figma document and choose the [component library](Component-libraries) for the UI toolkit you want to use by going to **Layers panel → Assets tab → 📖 Team Library**. It's important to stick to the same version number of the library for now, so ignore any updates.
 
-The libraries contain all the components that can be automatically translated to native UI controls by FigmaSharp. They also contain sets of commonly used font and colour styles. It's recommended to use these as much as possible to benefit from automatic theming and accessibility features.
+The libraries contain all the [components](https://help.figma.com/article/306-using-instances) that can be automatically translated to native UI controls by FigmaSharp. They also contain sets of commonly used font and colour [styles](https://help.figma.com/article/188-styles-applying-styles). It's recommended to use these as much as possible to benefit from automatic theming and accessibility features.
 
 It sounds obvious, but keep your documents tidy. Make sure the top level of each page consists solely of groups or frames and avoid any loose objects. If you need a place to experiment, create a separate page and prefix its name with `#` so FigmaSharp knows to ignore it.
 
@@ -36,10 +36,3 @@ In this phase the designer and developer need to work closely together.
 - keep variable names
 
 - Keep marking important milestones in the Figma version history so the developer can work from a stable base. It's fine to keep working in the same Figma file during the iteration phase, but when your software product makes a release it's a good idea to duplicate and archive the Figma document (name it properly) so it can always be reproduced.
-
-## Useful links
-
-* [README](https://github.com/netonjm/FigmaSharp/blob/master/README.md)
-* [API Documentation](https://netonjm.github.io/FigmaSharp/api/)
-* [Figma Help: Using Instances of Components](https://help.figma.com/article/306-using-instances)
-* [Figma Help: Applying Styles](https://help.figma.com/article/188-styles-applying-styles)
