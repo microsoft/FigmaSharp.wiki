@@ -13,7 +13,15 @@ When converting layers to views, FigmaSharp will…
 
 ## Keywords and syntax
 
-You can tell FigmaSharp to ignore certain layers or groups. Add the `!ignore` keyword like this:
+You can tell FigmaSharp to leave out certain layers, groups, or pages. Comment out the layer by starting its name with `//` or `#` as if it were a line of code.
+
+```
+|
++---+ # group
+|   |- // rectangle
+|   |- text
+|
+```
 
 ```
 |
@@ -23,7 +31,7 @@ You can tell FigmaSharp to ignore certain layers or groups. Add the `!ignore` ke
 |
 ```
 
-This will convert to a container view without content. This is useful for designers to reserve space for developers to place more complex views, because the empty container view will still have a size, position, and constraints. You can also give layers a name:
+Appending `!ignore` will convert a container view without its content. This is useful for designers to reserve space for developers to place more complex views, because the empty container view will still have a size, position, and constraints. You can also give layers a name:
 
 ```
 |
