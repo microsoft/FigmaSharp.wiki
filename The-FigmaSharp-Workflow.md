@@ -1,15 +1,14 @@
 # The design phase
 
-Create a new Figma document and choose the [component library](Component-libraries) for the UI toolkit you want to use `HOW?`. It's important to stick to the same version number of the library for now, so ignore any updates.
+Create a new Figma document and choose the [component library](Component-libraries) for the UI toolkit you want to use by going to **Layers panel → Assets tab → 📖 Team Library**. It's important to stick to the same version number of the library for now, so ignore any updates.
 
-It sounds obvious, but keep your documents tidy. Make sure the top level of each page consists solely of groups or frames and avoid any loose objects. If you must have a place to experiment, create a separate page and prefix its name with `#` so FigmaSharp knows to ignore it.
+It sounds obvious, but keep your documents tidy. Make sure the top level of each page consists solely of groups or frames and avoid any loose objects. If you need a place to experiment, create a separate page and prefix its name with `#` so FigmaSharp knows to ignore it.
 
 Now it's time to start designing. Get familiar with FigmaSharp's basic [keywords and syntax](Keywords-and-syntax).
 
 ## As a designer, how do I…
 * [convert Figma layers into native controls?](Figma-layers-to-native-controls)
   * […using Cocoa?](Cocoa-Native-Controls)
-  * […using WPF?](WPF-Native-Controls)
 
 Download the FigmaSharpApp from the [Releases](https://github.com/netonjm/FigmaSharp/releases) page. Enter the Figma URL and Personal Access Token and see your design come alive. Make sure everything everything works how you like it. Resize windows to make sure all layout constraints work properly. If you need to make some changes in Figma, just press the Refresh button to see the updates instantly.
 
