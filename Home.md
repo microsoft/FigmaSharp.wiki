@@ -41,6 +41,8 @@ Done. Review with your designer. :)
 
 ## The iteration phase
 
+Since requirement always change, here's some things to keep in mind when making changes to the design and implementation.
+
 In this phase the designer and developer need to work closely together.
 
 - design updates
