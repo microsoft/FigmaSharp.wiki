@@ -1,11 +1,4 @@
 
-FigmaSharp uses a simple layer spec to turn Figma layers into real life working native controls (as code, UI files, or in memory). 
-
-```
-- img alt:"This is an alternative text or tooltip!"
-```
-
-The alt property can be used on most controls to set the tooltip on hover.
 
 
 # Custom drawing
