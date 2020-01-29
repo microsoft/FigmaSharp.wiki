@@ -2,16 +2,16 @@
 
 Create a new Figma document and choose the [component library](Component-libraries) for the UI toolkit you want to use by going to **Layers panel → Assets tab → 📖 Team Library**. It's important to stick to the same version number of the library for now, so ignore any updates.
 
+The libraries contain all the components that can be automatically translated to native UI controls by FigmaSharp. They also contain sets of commonly used font and colour styles. It's recommended to use these as much as possible to benefit from automatic theming and accessibility features.
+
 It sounds obvious, but keep your documents tidy. Make sure the top level of each page consists solely of groups or frames and avoid any loose objects. If you need a place to experiment, create a separate page and prefix its name with `#` so FigmaSharp knows to ignore it.
 
-Now it's time to start designing. Get familiar with FigmaSharp's basic [keywords and syntax](Keywords-and-syntax). There may also be some specific keywords for the UI toolkit that you're using.
-
-The component libraries also contain sets of commonly used font and colour styles. It's recommended to use these as much as possible to benefit from automatic theming and accessibility features.
+Now it's time to start designing. Get familiar with FigmaSharp's basic [keywords and syntax](Keywords-and-syntax). There may also be some specific keywords for the UI toolkit ([Cocoa](Cocoa-Native-Controls) | [WPF]()) that you're using.
 
 
 ## As a designer, how do I…
 * [convert Figma layers into native controls?](Figma-layers-to-native-controls)
-  * […using Cocoa?](Cocoa-Native-Controls)
+  * […using Cocoa?]()
 
 Download the FigmaSharpApp from the [Releases](https://github.com/netonjm/FigmaSharp/releases) page. Enter the Figma URL and Personal Access Token and see your design come alive. Make sure everything everything works how you like it. Resize windows to make sure all layout constraints work properly. If you need to make some changes in Figma, just press the Refresh button to see the updates instantly.
 
