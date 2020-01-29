@@ -45,7 +45,7 @@ Done. Review with your designer. :)
 
 Since requirement always change, here's some things to keep in mind when making changes to the design and implementation.
 
-In this phase the designer and developer need to work closely together.
+In this phase the designer and developer need to work closely together to keep the design and implementation in sync.
 
 ### Design updates
 
@@ -53,6 +53,7 @@ In this phase the designer and developer need to work closely together.
 Move existing components around instead of deleting and creating new ones.
 
 - keep variable names
+
 
 ### Implementation updates
 
