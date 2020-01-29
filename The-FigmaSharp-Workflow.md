@@ -28,6 +28,8 @@ Now you can hand over the Figma URL as well as the version title to the frontend
 
 # The iteration phase
 
+In this phase the designer and developer need to work closely together.
+
 - design updates
 - library updates
 - keep IDs
