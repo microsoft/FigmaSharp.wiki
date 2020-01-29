@@ -1,3 +1,5 @@
+> FigmaSharp – Create apps with Figma
+
 # The design phase
 
 Create a new Figma document and choose the [component library](Component-libraries) for the UI toolkit you want to use by going to **Layers panel → Assets tab → 📖 Team Library**. It's important to stick to the same version number of the library for now, so ignore any updates.
