@@ -20,8 +20,29 @@ Special kinds of container views:
 🔹 Sheet
 🔹 Popover
 
-These can be used to create compositions. Figma doesn't allow other controls to be placed inside instances of components, so FigmaSharp will look for any of these components to be placed last in a group or frame. In that case anything above it will be treated as the contents.
+These can be used to create compositions. Figma doesn't allow other controls to be placed inside instances of components, so FigmaSharp will look for any of these components to be placed last in a group or frame. In that case anything above it will be treated as the contents. Like so:
 
+```
+- MyDesign
+    - Layer 1
+    - Layer 2
+    🔹 Window
+```
+
+A `Properties` group inside a component shows customization options that can be set or toggled. Hide/show layers to disable/enable these properties an example for a `🔹 Window`:
+
+```
+🔹 Window
+    - Properties
+        👁 close
+        👁 min
+        👁 max
+        🏷 title
+        👁 modal
+        👁 resizable
+        👁 centered
+        👁 transparent
+```
 
 ## Ignoring layers
 
