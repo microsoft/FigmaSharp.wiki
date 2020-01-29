@@ -1,6 +1,8 @@
+# The FigmaSharp Workflow
+
 > FigmaSharp – Create apps with Figma
 
-# The design phase
+## The design phase
 
 Create a new Figma document and choose the [component library](Component-libraries) for the UI toolkit you want to use by going to **Layers panel → Assets tab → 📖 Team Library**. It's important to stick to the same version number of the library for now, so ignore any updates.
 
@@ -17,18 +19,18 @@ Once you're happy you should save a titled version in Figma's version history. I
 Now you can hand over the Figma URL as well as the version title to the frontend developer (don't forget to give them access!).
 
 
-# The implementation phase
+## The implementation phase
 
-## As a developer, how do I…
+### As a developer, how do I…
 * [use a Figma document in my .NET project?](use-a-Figma-document-in-my-.NET-project?)
 * [reference and find objects in a Figma document?](Reference-Figma-objects)
 * [preview a Figma view?](Preview-Figma-document)
 
-## As a contributor, how do I…
+### As a contributor, how do I…
 * [implement a component library for a toolkit?](Implement-component-library)
 * [implement a view/control converter for a toolkit?](Implement-toolkit-converter)
 
-# The iteration phase
+## The iteration phase
 
 In this phase the designer and developer need to work closely together.
 
