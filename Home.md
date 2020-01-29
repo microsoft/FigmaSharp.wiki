@@ -4,7 +4,7 @@
 
 To work with documents from [figma.com](https://www.figma.com/) you'll need to generate a **Personal Access Token**. Sign in to Figma and in the main menu, go to **Help and Account  →  Account Settings** and select **Create new token**. This will be your only chance to copy the token, so make sure you keep a copy in a secure place.
 
-## The design phase
+## 1. The design phase
 
 In **Figma**, create a new document and choose the [component library](Component-libraries) for the UI toolkit you want to use by going to **Layers panel → Assets tab → 📖 Team Library**. It's important to stick to the same version number of the library for now, so ignore any updates.
 
@@ -24,7 +24,7 @@ Once you're happy you should save a titled version in Figma's version history so
 Now you can hand over the **Figma URL** as well as the **version name** to the frontend developer (if that's not you, don't forget to give them access using the **Share** button).
 
 
-## The implementation phase
+## 2. The implementation phase
 
 Install [Visual Studio](https://visualstudio.microsoft.com/) and the [FigmaSharp extension](https://github.com/netonjm/FigmaSharp/releases) for your OS.
 
@@ -44,7 +44,7 @@ Start hooking up the UI using the code-behind files
 Done. Time to review the results with your designer.
 
 
-## The iteration phase
+## 3. The iteration phase
 
 Since requirement always change, here's some things to keep in mind when making changes to the design. In this phase the designer and developer need to work closely together to keep the design and implementation in sync. No tool can fully replace designer-developer communication.
 
