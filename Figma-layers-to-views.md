@@ -83,6 +83,18 @@ By default view don't scroll. Here's how to create a views with different scroll
 
 ### Images
 
+FigmaSharp will automatically download all images as resources.
+
+
+```
+|
+|- image
+|- image id:NSComputer
+|
+```
+
+It's possible to provide an identifier or name to an image or icon known to exist on a system (for example the standard icon theme). In this case the NSComputer icon is looked up for the same dimensions of the placeholder image.
+
 FigmaSharp will use the name of image layers as an ID to look up to correct image resource when running as native UI. It is up to the converter to decide how to look up the image.
 
 
