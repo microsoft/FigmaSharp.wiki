@@ -34,7 +34,7 @@ You can tell FigmaSharp to leave out certain layers, groups, or pages. Comment o
 Appending `!ignore` will convert a container view without its content. This is useful for designers to reserve space for developers to place more complex views, because the empty container view will still have a size, position, and constraints.
 
 
-# Variables
+## Variables
 
 You can also give layers a name:
 
@@ -51,7 +51,7 @@ This names a view "MyView" so it can be referenced from code by that name. This 
 When multiple groups have the same name FigmaSharp will assume that they are the same view with content that can be swapped out between them.
 
 
-#### Text
+## Text
 
 Position where you'd like text to be truncated with `…` if it gets too long (start, end, or middle):
 
@@ -64,7 +64,7 @@ Position where you'd like text to be truncated with `…` if it gets too long (s
 ```
 
 
-### Scrolling
+## Scrolling
 
 By default view don't scroll. Here's how to create a views with different scroll directions enabled:
 
@@ -84,9 +84,7 @@ By default view don't scroll. Here's how to create a views with different scroll
 |
 ```
 
-
-
-### Images
+## Images
 
 FigmaSharp will automatically download all images as resources.
 
@@ -103,7 +101,7 @@ It's possible to provide an identifier or name to an image or icon known to exis
 FigmaSharp will use the name of image layers as an ID to look up to correct image resource when running as native UI. It is up to the converter to decide how to look up the image.
 
 
-### Accessibility
+## Accessibility
 
 ```
 +---+ group !a11y-group a11y-label:"Play" a11y-help:"Here's what this does"
