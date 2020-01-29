@@ -1,9 +1,3 @@
-## Introduction
-
-We made FigmaSharp to simplify designer/developer handoff. We found ourselves creating [redlines]() endlessly and them being ignored by developers, or duplicating work by redrawing the design in Xcode. Reduce the possible points of failure. There had to be a better way to make UI implementation closer to the design.
-
-[Making an app with FigmaSharp](Making-an-app-with-FigmaSharp)
-
 # The design phase
 
 Choose the component library for the UI toolkit you like to use. It's important to stick to the same version of the library.
