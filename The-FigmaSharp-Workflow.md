@@ -1,6 +1,6 @@
 # The design phase
 
-Choose the component library for the UI toolkit you like to use. It's important to stick to the same version number of the library.
+Choose the component library for the UI toolkit you like to use. It's important to stick to the same version number of the library for now.
 
 ## As a designer, how do I…
 * [convert Figma layers into views?](Figma-layers-to-views)
