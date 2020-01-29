@@ -11,7 +11,7 @@ When converting layers to views, FigmaSharp will…
 1. convert components into type classes
 
 
-## Keywords and syntax
+## Ignoring layers
 
 You can tell FigmaSharp to leave out certain layers, groups, or pages. Comment out the layer by starting its name with `//` or `#` as if it were a line of code. This is useful when you have an "Experiments" or "Drafts" page in your document.
 
@@ -31,7 +31,12 @@ You can tell FigmaSharp to leave out certain layers, groups, or pages. Comment o
 |
 ```
 
-Appending `!ignore` will convert a container view without its content. This is useful for designers to reserve space for developers to place more complex views, because the empty container view will still have a size, position, and constraints. You can also give layers a name:
+Appending `!ignore` will convert a container view without its content. This is useful for designers to reserve space for developers to place more complex views, because the empty container view will still have a size, position, and constraints.
+
+
+# Variables
+
+You can also give layers a name:
 
 ```
 |
