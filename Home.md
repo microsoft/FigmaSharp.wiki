@@ -32,14 +32,14 @@ Go to **Visual Studio → Preferences → Projects → Figma** and enter your **
 
 Create a new UI project or open an existing one. Go to **Project → Figma → Bundle Document…** and enter the **Figma URL** and **version name** that you received from your designer. Press **Bundle**.
 
-The bundling tool downloads the Figma document with images, installs required dependencies, and generates UI code.
+_The bundling tool downloads the Figma document with images, installs required dependencies, and generates UI code._
 
-For each layout two files are added to the project: HelloXamlPage.xaml and the code-behind file HelloXamlPage.xaml.cs.
+_For each layout two files are added to the project: HelloXamlPage.xaml and the code-behind file HelloXamlPage.xaml.cs._
 
-you'll see .designer files like most other ui projects These share the same partial class.
-The `.designer.cs` file holds all generated UI, and the `.cs` file hooks up your UI logic.
+_you'll see .designer files like most other ui projects These share the same partial class._
+_The `.designer.cs` file holds all generated UI, and the `.cs` file hooks up your UI logic._
 
-Start hooking up the UI using the code-behind files
+_Start hooking up the UI using the code-behind files_
 
 Done. Time to review the results with your designer.
 
