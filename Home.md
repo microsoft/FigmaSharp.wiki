@@ -14,7 +14,7 @@ Choose the component library for the UI toolkit you like to use. It's important 
   * […using Cocoa?](Cocoa-Native-Controls)
   * […using WPF?](WPF-Native-Controls)
 
-Download the FigmaSharpApp from the [Releases](https://github.com/netonjm/FigmaSharp/releases) page. Enter the Figma URL and Personal Access Token and see your design come alive. Make sure everything everything works how you like it. Resize windows to make sure all layout constraints work properly. If you need to make some changes, just press the Refresh button to see the updates instantly.
+Download the FigmaSharpApp from the [Releases](https://github.com/netonjm/FigmaSharp/releases) page. Enter the Figma URL and Personal Access Token and see your design come alive. Make sure everything everything works how you like it. Resize windows to make sure all layout constraints work properly. If you need to make some changes in Figma, just press the Refresh button to see the updates instantly.
 
 Once you're happy you should save a titled version in Figma's version history. In the Figma app, go to *File → Save to Version History* and enter a name.
 
