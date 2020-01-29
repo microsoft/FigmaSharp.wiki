@@ -2,6 +2,8 @@
 
 > FigmaSharp – Create apps with Figma
 
+To work with documents from [figma.com](https://www.figma.com/) you'll need to generate a **Personal Access Token**. Sign in to Figma and in the main menu, go to **Help and Account  →  Account Settings** and select **Create new token**. This will be your only chance to copy the token, so make sure you keep a copy in a secure place.
+
 ## The design phase
 
 In **Figma**, create a new document and choose the [component library](Component-libraries) for the UI toolkit you want to use by going to **Layers panel → Assets tab → 📖 Team Library**. It's important to stick to the same version number of the library for now, so ignore any updates.
