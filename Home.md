@@ -10,6 +10,11 @@ In **Figma**, create a new document and choose the [component library](Component
 
 The libraries contain all the [components](https://help.figma.com/article/306-using-instances) that can be automatically translated to native UI controls by FigmaSharp. They also contain sets of commonly used font and colour [styles](https://help.figma.com/article/188-styles-applying-styles). It's recommended to use these as much as possible to benefit from automatic theming and accessibility features.
 
+| Toolkit | Component Library  | Version |
+|:--------|:---------|:--------|
+| Cocoa | [macOS Components](https://www.figma.com/file/QzEgq2772k2eeMF2sVNc3kEY/macOS-Components) | 0.1 – [Spec](Cocoa-Native-Controls) |
+| WPF   | [Windows Components]() | 0.1 – [Spec]() |
+
 It sounds obvious, but keep your documents tidy. Make sure the top level of each page consists solely of groups or frames and avoid any loose objects. If you need a place to experiment, create a separate page and prefix its name with `#` so FigmaSharp knows to ignore it.
 
 Now it's time to start designing. Get familiar with FigmaSharp's common [behaviours, keywords and syntax](Behaviour,-Keywords-and-Syntax). There may also be some specific keywords and behaviours for the UI toolkit ([Cocoa](Cocoa), [WPF]()) that you're using.
@@ -53,6 +58,8 @@ It's fine to keep working in the same Figma file during the iteration phase, but
 Move existing components around instead of deleting and creating new ones to preserve internal IDs. Keep variable names the same. If you can't, make sure to inform the developer of big changes.
 
 Keep marking important milestones in the Figma version history so the developer can work from a stable base. This way you can keep iterating without disrupting the developer.
+
+Keep the document structure as simple as possible. Avoid double-nested groups where it's not needed.
 
 
 ### Helping the designer
