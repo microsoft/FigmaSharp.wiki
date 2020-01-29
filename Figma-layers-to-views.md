@@ -13,7 +13,7 @@ When converting layers to views, FigmaSharp will…
 
 ## Keywords and syntax
 
-You can tell FigmaSharp to leave out certain layers, groups, or pages. Comment out the layer by starting its name with `//` or `#` as if it were a line of code.
+You can tell FigmaSharp to leave out certain layers, groups, or pages. Comment out the layer by starting its name with `//` or `#` as if it were a line of code. This is useful when you have an "Experiments" or "Drafts" page in your document.
 
 ```
 |
