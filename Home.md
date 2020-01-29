@@ -57,7 +57,7 @@ It's fine to keep working in the same Figma file during the iteration phase, but
 
 Move existing components around instead of deleting and creating new ones to preserve internal IDs. Keep variable names the same. If you can't, make sure to inform the developer of big changes.
 
-Keep marking important milestones in the Figma version history so the developer can work from a stable base. This way you can keep iterating without disrupting the developer.
+Always mark important milestones in the Figma version history so the developer can work from a stable base. This way you can keep iterating without disrupting the developer.
 
 Keep the document structure as simple as possible. Avoid double-nested groups where it's not needed.
 
