@@ -1,6 +1,6 @@
 # The design phase
 
-Choose the component library for the UI toolkit you like to use. It's important to stick to the same version of the library.
+Choose the component library for the UI toolkit you like to use. It's important to stick to the same version number of the library.
 
 ## As a designer, how do I…
 * [convert Figma layers into views?](Figma-layers-to-views)
@@ -28,7 +28,11 @@ Now you can hand over the Figma URL as well as the version title to the frontend
 
 # The iteration phase
 
-updates…
+- design updates
+- library updates
+- keep IDs
+- keep variable names
+
 
 ## Useful links
 
