@@ -33,8 +33,7 @@ Now you can hand over the Figma URL as well as the version title to the frontend
 - keep IDs
 - keep variable names
 
-- Keep marking important milestones on the Figma version history. It's fine to keep working in the same Figma file during the iteration phase, but when your software product makes a release it's a good idea to duplicate and archive the Figma document (name it properly) and continue as a branch.
-
+- Keep marking important milestones in the Figma version history so the developer can work from a stable base. It's fine to keep working in the same Figma file during the iteration phase, but when your software product makes a release it's a good idea to duplicate and archive the Figma document (name it properly) so it can always be reproduced.
 
 ## Useful links
 
