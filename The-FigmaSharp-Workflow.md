@@ -4,7 +4,10 @@ Create a new Figma document and choose the [component library](Component-librari
 
 It sounds obvious, but keep your documents tidy. Make sure the top level of each page consists solely of groups or frames and avoid any loose objects. If you need a place to experiment, create a separate page and prefix its name with `#` so FigmaSharp knows to ignore it.
 
-Now it's time to start designing. Get familiar with FigmaSharp's basic [keywords and syntax](Keywords-and-syntax).
+Now it's time to start designing. Get familiar with FigmaSharp's basic [keywords and syntax](Keywords-and-syntax). There may also be some specific keywords for the UI toolkit that you're using.
+
+The component libraries also contain sets of commonly used font and colour styles. It's recommended to use these as much as possible to benefit from automatic theming and accessibility features.
+
 
 ## As a designer, how do I…
 * [convert Figma layers into native controls?](Figma-layers-to-native-controls)
