@@ -8,7 +8,7 @@ The libraries contain all the [components](https://help.figma.com/article/306-us
 
 It sounds obvious, but keep your documents tidy. Make sure the top level of each page consists solely of groups or frames and avoid any loose objects. If you need a place to experiment, create a separate page and prefix its name with `#` so FigmaSharp knows to ignore it.
 
-Now it's time to start designing. Get familiar with FigmaSharp's common [keywords and syntax](Keywords-and-syntax). There may also be some specific keywords and behaviours for the UI toolkit ([Cocoa](Cocoa-Native-Controls) | [WPF]()) that you're using.
+Now it's time to start designing. Get familiar with FigmaSharp's common [keywords and syntax](Keywords-and-syntax). There may also be some specific keywords and behaviours for the UI toolkit ([Cocoa](Cocoa-Native-Controls), [WPF]()) that you're using.
 
 Download the FigmaSharpApp from the [Releases](https://github.com/netonjm/FigmaSharp/releases) page. Enter the Figma URL and Personal Access Token and see your design come alive. Make sure everything everything works how you like it. Resize windows to make sure all layout constraints work properly. If you need to make some changes in Figma, just press the Refresh button to see the updates instantly.
 
