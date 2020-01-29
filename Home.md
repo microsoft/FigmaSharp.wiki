@@ -6,6 +6,8 @@ We made FigmaSharp to simplify designer/developer handoff. We found ourselves cr
 
 # The design phase
 
+Choose the component library for the UI toolkit you like to use. It's important to stick to the same version of the library.
+
 ## As a designer, how do I…
 * [convert Figma layers into views?](Figma-layers-to-views)
 * [convert Figma layers into native controls?](Figma-layers-to-native-controls)
