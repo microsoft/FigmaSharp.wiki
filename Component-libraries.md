@@ -10,23 +10,5 @@ real native controls. You can take advantage of this feature simply by using one
 
 When you use the components from these libraries, FigmaSharp will automatically translate them to their native control equivalent (it will try to find the same version as its release). Follow the **Spec** links to read about the specific components and implementation details for each toolkit.
 
-
-## Enabling a component library
-
 *TODO: note about .fig file to import*
 
-In **Layers panel  →  Assets tab  →  📖 Team Library** enable the library you want to use.
-
-<img src="https://github.com/netonjm/FigmaSharp/blob/master/docs/wiki/img/enable-library.png" width="511" /><br>
-
-### Components
-
-Now you can drag and drop components from the **Assets tab** into your document:
-<img src="https://github.com/netonjm/FigmaSharp/blob/master/docs/wiki/img/library.png" width="426" /><br>
-
-
-## Styles
-
-The component libraries also contain sets of commonly used font and colour styles. It's recommended to use these as much as possible to benefit from automatic theming and accessibility features.
-
-<img src="https://github.com/netonjm/FigmaSharp/blob/master/docs/wiki/img/styles.png" width="511" /><br>
