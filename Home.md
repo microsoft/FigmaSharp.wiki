@@ -21,14 +21,13 @@ Now you can hand over the Figma URL as well as the version title to the frontend
 
 ## The implementation phase
 
-### As a developer, how do I…
-* [use a Figma document in my .NET project?](use-a-Figma-document-in-my-.NET-project?)
-* [reference and find objects in a Figma document?](Reference-Figma-objects)
-* [preview a Figma view?](Preview-Figma-document)
+- Install FigmaSharp extension for Visual Studio for Mac from the [Releases](https://github.com/netonjm/FigmaSharp/releases) page.
+- Go to Visual Studio -> Preferences -> Projects -> Figma and enter API Key
+- Project -> Add -> Figma Document
+- Enter URL and set output type
+- the Figma document will be bundled. UI files generated
+- Start hooking up the UI using the code-behind files
 
-### As a contributor, how do I…
-* [implement a component library for a toolkit?](Implement-component-library)
-* [implement a view/control converter for a toolkit?](Implement-toolkit-converter)
 
 ## The iteration phase
 
@@ -40,3 +39,5 @@ In this phase the designer and developer need to work closely together.
 - keep variable names
 
 - Keep marking important milestones in the Figma version history so the developer can work from a stable base. It's fine to keep working in the same Figma file during the iteration phase, but when your software product makes a release it's a good idea to duplicate and archive the Figma document (name it properly) so it can always be reproduced.
+
+- Project -> Regenerate
