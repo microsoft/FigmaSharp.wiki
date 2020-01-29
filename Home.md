@@ -16,7 +16,7 @@ Download the FigmaSharpApp from the [Releases](https://github.com/netonjm/FigmaS
 
 Once you're happy you should save a titled version in Figma's version history. In the Figma app, go to **File → Save to Version History** and enter a name.
 
-Now you can hand over the Figma URL as well as the version title to the frontend developer (don't forget to give them access!).
+Now you can hand over the Figma URL as well as the version title to the frontend developer (if that's not you, don't forget to give them access!).
 
 
 ## The implementation phase
