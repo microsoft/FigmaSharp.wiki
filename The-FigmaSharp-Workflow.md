@@ -8,11 +8,6 @@ It sounds obvious, but keep your documents tidy. Make sure the top level of each
 
 Now it's time to start designing. Get familiar with FigmaSharp's basic [keywords and syntax](Keywords-and-syntax). There may also be some specific keywords for the UI toolkit ([Cocoa](Cocoa-Native-Controls) | [WPF]()) that you're using.
 
-
-## As a designer, how do I…
-* [convert Figma layers into native controls?](Figma-layers-to-native-controls)
-  * […using Cocoa?]()
-
 Download the FigmaSharpApp from the [Releases](https://github.com/netonjm/FigmaSharp/releases) page. Enter the Figma URL and Personal Access Token and see your design come alive. Make sure everything everything works how you like it. Resize windows to make sure all layout constraints work properly. If you need to make some changes in Figma, just press the Refresh button to see the updates instantly.
 
 Once you're happy you should save a titled version in Figma's version history. In the Figma app, go to **File → Save to Version History** and enter a name.
