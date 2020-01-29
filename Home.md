@@ -4,12 +4,18 @@ We made FigmaSharp to simplify designer/developer handoff. We found ourselves cr
 
 [Making an app with FigmaSharp](Making-an-app-with-FigmaSharp)
 
+# The design phase
+
 ## As a designer, how do I…
 * [convert Figma layers into views?](Figma-layers-to-views)
 * [convert Figma layers into native controls?](Figma-layers-to-native-controls)
   * […using Cocoa?](Cocoa-Native-Controls)
   * […using WPF?](WPF-Native-Controls)
 * [preview a Figma document?](Preview-Figma-document)
+
+  Download the FigmaSharpApp from the Releases page. Enter the Figma URL and Personal Access Token and see your design come alive.
+
+# The implementation phase
 
 ## As a developer, how do I…
 * [use a Figma document in my .NET project?](use-a-Figma-document-in-my-.NET-project?)
@@ -20,6 +26,9 @@ We made FigmaSharp to simplify designer/developer handoff. We found ourselves cr
 * [implement a component library for a toolkit?](Implement-component-library)
 * [implement a view/control converter for a toolkit?](Implement-toolkit-converter)
 
+# The iteration phase
+
+updates…
 
 ## Useful links
 
