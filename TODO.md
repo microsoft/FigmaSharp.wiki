@@ -33,26 +33,3 @@ Let's create an example "Skip" button.
 ```
 
 FigmaSharp will automatically replace underlined text with clickable links.
-
-# Colours
-
-FigmaSharp prefers named colours as much as possible. Use the system colour style library if you can, so your design always looks right in light, dark and high contrast modes. 
-
-
-# Images
-
-FigmaSharp will use the name of image layers as an ID to look up to correct image resource when running as native UI.
-
-
-# Fonts
-
-// TODO
-
-# Accessibility
-
-// TODO
-
-# Localisation
-
-// TODO
-
