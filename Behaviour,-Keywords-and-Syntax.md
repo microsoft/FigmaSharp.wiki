@@ -44,6 +44,15 @@ A `Properties` group inside a component shows customization options that can be 
         👁 transparent
 ```
 
+## States
+
+You'll find some components have groups inside them representing different states of a control. Hide all except the one you want the control to represent. For example, here's how to show a button in the Default state:
+
+```
+TODO
+```
+
+
 ## Ignoring layers
 
 You can tell FigmaSharp to leave out certain layers, groups, or pages. Comment out the layer by starting its name with `//` or `#` as if it were a line of code. This is useful when you have an "Experiments" or "Drafts" page in your document.
