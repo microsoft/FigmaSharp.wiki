@@ -1,6 +1,6 @@
 # The design phase
 
-Choose the component library for the UI toolkit you want to use `HOW?`. It's important to stick to the same version number of the library for now, so ignore any updates.
+Create a new Figma document and choose the component library for the UI toolkit you want to use `HOW?`. It's important to stick to the same version number of the library for now, so ignore any updates.
 
 It sounds obvious, but keep your documents tidy. Make sure the top level of each page consists solely of groups or frames and avoid any loose objects. If you must have a place to experiment, create a separate page and prefix its name with `#` so FigmaSharp knows to ignore it.
 
