@@ -34,7 +34,7 @@ Create a new UI project or open an existing one. Go to **Project → Figma → B
 
 The bundling tool downloads the Figma document with images, installs required dependencies, and generates UI code.
 
-For each view two files are generated that are part of the same (partial) class. `MyView.designer.cs` contains the template that draws the UI. Use `MyView.cs` to hook up the UI with your application logic.
+For each view two files are generated that are part of the same (partial) class. `MyView.designer.cs` contains the template that draws the UI. Use `MyView.cs` to hook up the UI with your application logic. You'll be able to reference controls by their layer names.
 
 Done. Time to review the results with your designer.
 
