@@ -10,7 +10,7 @@ In **Figma**, create a new document and choose the [component library](Component
 
 | Toolkit | Component Library  | Version |
 |:--------|:---------|:--------|
-| Cocoa | [macOS Components](https://www.figma.com/file/QzEgq2772k2eeMF2sVNc3kEY/macOS-Components) | 0.1 – [Spec](Cocoa-Native-Controls) |
+| Cocoa | [macOS Components](https://www.figma.com/file/QzEgq2772k2eeMF2sVNc3kEY/macOS-Components) | 0.1 – [Spec](Cocoa) |
 | WPF   | Windows Components | 0.1 – Spec |
 
 The libraries contain all the [components](https://help.figma.com/article/306-using-instances) that can be automatically translated to native UI controls by FigmaSharp. They also contain sets of commonly used font and colour [styles](https://help.figma.com/article/188-styles-applying-styles). It's recommended to use these as much as possible to benefit from automatic theming and accessibility features.
