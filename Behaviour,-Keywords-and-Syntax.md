@@ -1,4 +1,4 @@
-*This page explains what FigmaSharp does to turn your Figma document into usable code/views. This behavior is best explained with examples, so for the purpose of this we'll use the Cocoa toolkit.*
+**This page explains what FigmaSharp does to turn your Figma document into usable code/views. This behavior is best explained with examples, so for the purpose of this we'll use the Cocoa toolkit.**
 
 **Spec version: 0.1**
 
