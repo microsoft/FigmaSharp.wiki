@@ -1,12 +1,10 @@
-# Accessibility
+Visual users often know that sets of controls go together due to their proximity on screen. However, you must explicitly define these relationships before accessibility clients can use them as well. For example, a container could adopt the `a11y-group` keyword, indicating that its contents should be treated as a group of controls. 
 
 ```
 - group !a11y-group a11y-label:"Play" a11y-help:"Here's what this does"
     - layer
     - layer
 ```
-
-Visual users often know that sets of controls go together due to their proximity on screen. However, you must explicitly define these relationships before accessibility clients can use them as well. For example, a container could adopt the `a11y-group` keyword, indicating that its contents should be treated as a group of controls. 
 
 The `a11y-label` and `a11y-help` keywords can be used on most views to provide more information. These can later be used as tooltips or accessibility descriptions depending on the toolkit converter.
 
