@@ -14,7 +14,7 @@ When converting layers to views, FigmaSharp will…
 
 ### Containers
 
-Containers are objects that can hold other objects inside. In Figma, the standard containers are `groups` and `frames`. In FigmaSharp, some `components` can also act as a container.
+Containers are objects that can hold other objects inside. In Figma, the standard containers are `groups` and `frames`. In FigmaSharp, some Figma `components` can also act as a container.
 
 
 Here are some component based containers in the Cocoa toolkit:
