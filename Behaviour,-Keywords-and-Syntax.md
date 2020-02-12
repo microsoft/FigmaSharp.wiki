@@ -1,4 +1,4 @@
-*This page explains common behavior of all FigmaSharp converters.*
+*This page explains what FigmaSharp does to turn your Figma document into code/views.*
 
 **Spec version: 0.1**
 
