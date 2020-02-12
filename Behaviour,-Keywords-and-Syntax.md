@@ -43,7 +43,7 @@ You can tell FigmaSharp to leave out certain layers or pages. "Comment out" a la
     - layer
 ```
 
-Appending `!ignore` or `!skip` will convert a container without its content. Because the empty container keeps its geometry and properties, this is useful for designers to reserve space for developers to place more complex views that can not be expressed in Figma itself. For example
+Appending `!ignore` or `!skip` will convert a container without its content. Because the empty container keeps its geometry and properties, this is useful for designers to reserve space for developers to place more complex views that can not be expressed in Figma itself. For example:
 
 ```
 - group !skip
@@ -64,6 +64,9 @@ You can also give layers a name:
 
 This names a layer "MyName" so it can be referenced from code by that name. This can be handy to make sure designers and developers are always talking about the same thing.
 
+
+### Defining content
+`!content`
 
 
 ### Scrolling
