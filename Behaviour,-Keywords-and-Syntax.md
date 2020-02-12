@@ -1,6 +1,6 @@
 **Spec version: 0.1.1**
 
-**This page explains what FigmaSharp does to turn your Figma document into usable code/views. This behavior is best explained with examples, so for the purpose of this we'll use the Cocoa toolkit.**
+**This page explains what FigmaSharp does to turn your Figma document into usable code/views. This behaviour is best explained with examples, so for the purpose of this we'll use the Cocoa toolkit.**
 
 ## Behaviour
 
@@ -116,25 +116,29 @@ The alt property can be used on most controls to set the tooltip on hover.
 By default view don't scroll. Here's how to create a views with different scroll directions enabled:
 
 ```
-|
-+---+ group !scroll-x
-|   |- rectangle
-|   |- text
-|
-+---+ group !scroll-y
-|   |- rectangle
-|   |- text
-|
-+---+ group !scroll-xy
-|   |- rectangle
-|   |- text
-|
+- group !scroll-x
+    - layer
+    - layer
+- group !scroll-y
+    - layer
+    - layer
+- group !scroll-xy
+    - layer
+    - layer
 ```
+
 
 ## Images
 
-FigmaSharp will automatically download all images as resources. You can also treat the content of a group as if it was an image resource by prefixing `!image`.
+FigmaSharp will automatically download all image layers as resources.
 
+You can also treat the content of a group as if it was an image resource by prefixing `!image`. In this case you also need to provide a name:
+
+```
+- group !image "myImage"
+  - layer
+  - layer
+```
 
 It's possible to provide an identifier or name to an image or icon known to exist on a system (for example the standard icon theme). In this case the NSComputer icon is looked up for the same dimensions of the placeholder image:
 
