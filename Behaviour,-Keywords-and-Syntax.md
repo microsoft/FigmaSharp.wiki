@@ -1,4 +1,4 @@
-*This page explains what FigmaSharp does to turn your Figma document into usable code/views.*
+*This page explains what FigmaSharp does to turn your Figma document into usable code/views. This behavior is best explained with examples, so for the purpose of this we'll use the Cocoa toolkit.*
 
 **Spec version: 0.1**
 
@@ -14,7 +14,7 @@ When converting layers to views, FigmaSharp will…
 
 ### Components
 
-Components will be converted into type classes that can be instanciated.
+Components will be converted into type classes that can be instantiated.
 
 
 ### Containers
