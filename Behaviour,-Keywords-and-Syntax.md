@@ -12,7 +12,9 @@ When converting layers to views, FigmaSharp will…
 1. convert images into image views
 1. convert components into type classes
 
-# 
+# Containers
+
+Containers are views that can hold other views.
 
 Special kinds of container views:
 
