@@ -4,12 +4,7 @@
 
 ## Behaviour
 
-When converting layers to views, FigmaSharp will…
-
-1. retain all positions, sizes, and constraints
-1. convert text objects into labels
-1. convert images into image views
-1. convert components into type classes
+When converting layers, FigmaSharp generally will try to retain all positions, sizes, and constraints. On top of that there's a small set of keywords and syntax to modify and tweak this behaviour.
 
 
 ### Components
@@ -54,16 +49,7 @@ A `Properties` group inside a component shows customization options that can be 
         👁 transparent
 ```
 
-## States
-
-You'll find some components have groups inside them representing different states of a control. Hide all except the one you want the control to represent. For example, here's how to show a button in the Default state:
-
-```
-TODO
-```
-
-
-## Skipping layers
+### Skipping layers
 
 You can tell FigmaSharp to leave out certain layers or pages. "Comment out" a layer or page by starting its name with `//` or `#` as if it were a line of code. This is useful when you have an "Experiments" or "Drafts" page in your document. Example:
 
@@ -82,7 +68,7 @@ Appending `!ignore` or `!skip` will convert a container without its content. Bec
 ```
 
 
-## Naming layers
+### Naming layers
 
 You can also give layers a name:
 
@@ -96,7 +82,7 @@ This names a layer "MyName" so it can be referenced from code by that name. This
 
 
 
-## Scrolling
+### Scrolling
 
 By default converted layers don't scroll. Here's how to create containers with different scroll directions enabled:
 
@@ -113,7 +99,7 @@ By default converted layers don't scroll. Here's how to create containers with d
 ```
 
 
-## Images
+### Images and Icons
 
 FigmaSharp will automatically download all image layers as resources.
 
@@ -134,7 +120,7 @@ It's possible to provide an identifier or name to an image or icon known to exis
 FigmaSharp will use the name of the layer as an ID to look up to correct icon resource. It is up to the toolkit converter to decide how to look up the image. For example in Cocoa it's done will be looking up the icon with `AppKit.NSImage.ImageNamed("NSComputer")`.
 
 
-## Accessibility
+### Accessibility
 
 ```
 - group !a11y-group a11y-label:"Play" a11y-help:"Here's what this does"
