@@ -21,7 +21,6 @@ Components will be converted into type classes that can be instantiated.
 
 Containers are objects that can hold other objects inside. In Figma, the standard containers are `groups` and `frames`. In FigmaSharp, some Figma `components` can also act as a container.
 
-
 Here are some component based containers in the Cocoa toolkit:
 ```
 🔹 Window
@@ -66,42 +65,35 @@ TODO
 
 ## Ignoring layers
 
-You can tell FigmaSharp to leave out certain layers, groups, or pages. Comment out the layer by starting its name with `//` or `#` as if it were a line of code. This is useful when you have an "Experiments" or "Drafts" page in your document.
+You can tell FigmaSharp to leave out certain layers or pages. "Comment out" a layer or page by starting its name with `//` or `#` as if it were a line of code. This is useful when you have an "Experiments" or "Drafts" page in your document. Example:
 
 ```
-|
-+---+ # group
-|   |- // rectangle
-|   |- text
-|
+- // group
+    - layer 
+    - layer
 ```
 
+Appending `!ignore` or `!skip` will convert a container without its content. Because the empty container keeps its geometry and properties, this is useful for designers to reserve space for developers to place more complex views that can not be expressed in Figma itself. For example
+
 ```
-|
-+---+ group !ignore
-|   |- rectangle
-|   |- text
-|
+- group !skip
+    - layer
+    - layer
 ```
 
-Appending `!ignore` will convert a container view without its content. This is useful for designers to reserve space for developers to place more complex views, because the empty container view will still have a size, position, and constraints.
 
-
-## Variables
+## Naming
 
 You can also give layers a name:
 
 ```
-|
-+---+ group !ignore "MyView"
-|   |- rectangle
-|   |- text
-|
+- group "MyName" !skip
+    - layer
+    - layer
 ```
 
-This names a view "MyView" so it can be referenced from code by that name. This can be handy to make sure designers and developers are always talking about the same thing.
+This names a layer "MyName" so it can be referenced from code by that name. This can be handy to make sure designers and developers are always talking about the same thing.
 
-When multiple groups have the same name FigmaSharp will assume that they are the same view with content that can be swapped out between them.
 
 
 ## Text
