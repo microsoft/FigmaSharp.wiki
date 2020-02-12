@@ -1,4 +1,4 @@
-*This page explains what FigmaSharp does to turn your Figma document into code/views.*
+*This page explains what FigmaSharp does to turn your Figma document into usable code/views.*
 
 **Spec version: 0.1**
 
@@ -10,6 +10,12 @@ When converting layers to views, FigmaSharp will…
 1. convert text objects into labels
 1. convert images into image views
 1. convert components into type classes
+
+
+### Components
+
+Components will be converted into type classes that can be instanciated.
+
 
 ### Containers
 
