@@ -12,7 +12,22 @@ Cocoa has these special kinds of container views:
 🔹 Popover
 ```
 
+## Windows
 
+A `Properties` group inside a component shows customization options that can be set or toggled. Hide/show layers to disable/enable these properties an example for a `🔹 Window`:
+
+```
+🔹 Window
+    - Properties
+        👁 close
+        👁 min
+        👁 max
+        🏷 title
+        👁 modal
+        👁 resizable
+        👁 centered
+        👁 transparent
+```
 
 
 ### Alert
