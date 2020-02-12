@@ -88,7 +88,7 @@ By default converted layers don't scroll. Here's how to create containers with d
 
 ### Images and Icons
 
-FigmaSharp will automatically download all image layers as resources.
+FigmaSharp will automatically download all image layers as resources according to the layer's Export settings. If no export settings are defined, it will fall back to **@1x** and **@2x**.
 
 You can also treat the content of a group as if it was an image resource by prefixing `!image`. In this case you also need to provide a name:
 
