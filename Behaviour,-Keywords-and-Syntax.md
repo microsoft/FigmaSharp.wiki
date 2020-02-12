@@ -82,7 +82,7 @@ Appending `!ignore` or `!skip` will convert a container without its content. Bec
 ```
 
 
-## Naming
+## Naming layers
 
 You can also give layers a name:
 
@@ -96,17 +96,7 @@ This names a layer "MyName" so it can be referenced from code by that name. This
 
 
 
-## Text
 
-Position where you'd like text to be truncated with `…` if it gets too long (start, end, or middle):
-
-```
-|
-|- text …start
-|- text …end
-|- text …middle
-|
-```
 
 # Tooltips
 
@@ -116,12 +106,6 @@ The alt property can be used on most controls to set the tooltip on hover.
 - img alt:"This is an alternative text or tooltip!"
 ```
 
-
-
-
-
-
-FigmaSharp will automatically replace underlined text with clickable links.
 
 
 
@@ -157,7 +141,7 @@ It's possible to provide an identifier or name to an image or icon known to exis
 ```
 |
 |- image
-|- image id:NSComputer
+|- image !icon:NSComputer
 |
 ```
 
@@ -180,31 +164,3 @@ The `a11y-label` and `a11y-help` keywords can be used on most views to provide m
 Every element that the user can interact with must have a meaningful value set for its `a11y-label` property. Ideally, this label is a single word that briefly describes the control. Add, Play, Delete, Search, Favorites, and Volume all make ideal labels.
 
 Essentially, the `a11y-help` text acts like a tool tip. Use help text only when the results are not obvious from the control’s label. Just like the label, strive to make the help text as short as possible. Start with a capital letter. Begin with a verb and omit the subject. For example, use “Plays the song” not “This button plays the song.” Also, do not include a description of the action, gesture, view or control. Finally, always localize your help text.
-
-
-
-TODO 
-
-# Custom drawing
-
-FigmaSharp can also draw custom controls. This is specially handy when you'd like to create a custom button.
-Let's create an example "Skip" button.
-
-```
-- skip button
-    - state:normal
-        label
-        bg
-    - state:hover
-        label
-        bg
-    - state:active
-        label
-        bg
-```
-
-# Text decoration and links
-
-```
-- label 1:https://www.microsoft.com/ 2:https://www.figma.com/
-```
