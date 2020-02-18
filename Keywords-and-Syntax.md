@@ -48,6 +48,17 @@ Sometimes you want to create your own component that can act like a container. A
 ```
 
 
+### Naming layers
+
+```
+- group "MyName" !skip
+    - layer
+    - layer
+```
+
+This names a layer "MyName" so it can be referenced from code by that name. This can be handy to make sure designers and developers are always talking about the same thing.
+
+
 ### Skipping layers
 
 You can tell FigmaSharp to leave out certain layers or pages. "Comment out" a layer or page by starting its name with `//` or `#` as if it were a line of code. This is useful when you have an "Experiments" or "Drafts" page in your document. Example:
@@ -61,23 +72,10 @@ You can tell FigmaSharp to leave out certain layers or pages. "Comment out" a la
 Appending `!ignore` or `!skip` will convert a container without its content. Because the empty container keeps its geometry and properties, this is useful for designers to reserve space for developers to place more complex views that can not be expressed in Figma itself. For example:
 
 ```
-- group !skip
-    - layer
-    - layer
-```
-
-
-### Naming layers
-
-You can also give layers a name:
-
-```
 - group "MyName" !skip
     - layer
     - layer
 ```
-
-This names a layer "MyName" so it can be referenced from code by that name. This can be handy to make sure designers and developers are always talking about the same thing.
 
 
 ### Defining content
