@@ -4,6 +4,8 @@
 
 To work with documents from [figma.com](https://www.figma.com/) you'll need to generate a **Personal Access Token**. Sign in to Figma and in the main menu, go to **Help and Account  →  Account Settings** and select **Create new token**. This will be your only chance to copy the token, so make sure you keep a copy in a secure place.
 
+<br/>
+
 ## 1. The design phase
 
 In **Figma**, create a new document and choose the [component library](Component-libraries) for the UI toolkit you want to use by going to **Layers panel → Assets tab → 📖 Team Library**. It's important to stick to the same version number of the library for now, so ignore any updates.
@@ -23,6 +25,7 @@ Once you're happy you should save a titled version in Figma's version history so
 
 Now you can hand over the **Figma URL** as well as the **version name** to the frontend developer (if that's not you, don't forget to give them access using the **Share** button).
 
+<br/>
 
 ## 2. The implementation phase
 
@@ -38,6 +41,7 @@ Right now, each toplevel frame in the document will get converted to its own vie
 
 Done. Time to review the results with your designer.
 
+<br/>
 
 ## 3. The iteration phase
 
