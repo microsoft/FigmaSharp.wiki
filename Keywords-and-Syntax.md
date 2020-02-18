@@ -6,6 +6,15 @@
 
 When converting layers, FigmaSharp generally will try to retain all positions, sizes, and constraints. On top of that there's a small set of keywords and syntax to modify and tweak this behaviour.
 
+## Keywords
+
+* [#](), [//]()
+* [!skip]() / [!ignore]()
+* [!container]()
+* [!content]()
+* [!image]()
+* [!icon]()
+* [!scroll-x](), [!scroll-y](), [!scroll-xy]()
 
 ### Components
 
