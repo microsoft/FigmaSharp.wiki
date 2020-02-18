@@ -121,4 +121,4 @@ It's possible to provide an identifier or name to an image or icon known to exis
 - !icon "NSComputer"
 ```
 
-FigmaSharp will use the name of the layer as an ID to look up to correct icon resource. It is up to the toolkit converter to decide how to look up the image. For example in Cocoa it's done will be looking up the icon with `AppKit.NSImage.ImageNamed("NSComputer")`.
+FigmaSharp will use the name of the layer as an ID to look up to correct icon resource. It is up to the toolkit converter to decide how to look up the image. For example in Cocoa it's done by looking up the icon with `AppKit.NSImage.ImageNamed("NSComputer")`.
