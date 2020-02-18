@@ -4,7 +4,7 @@
 
 ## Behaviour
 
-When converting layers, FigmaSharp generally will try to retain all positions, sizes, and constraints. On top of that there's a small set of keywords and syntax to modify and tweak this behaviour.
+When converting layers, FigmaSharp generally will try to retain all positions, sizes, and constraints. Components will be converted into type classes that can be instantiated. On top of that there's a small set of keywords and syntax to modify and tweak this behaviour.
 
 ## Keywords
 
@@ -15,10 +15,6 @@ When converting layers, FigmaSharp generally will try to retain all positions, s
 * [!image]()
 * [!icon]()
 * [!scroll-x](), [!scroll-y](), [!scroll-xy]()
-
-### Components
-
-Components will be converted into type classes that can be instantiated.
 
 
 ### Containers
