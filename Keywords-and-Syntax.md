@@ -2,9 +2,13 @@ Spec version: **0.1.1**
 
 **This page explains what FigmaSharp does to turn your Figma document into usable code/views. This behaviour is best explained with examples, so for the purpose of this we'll use the Cocoa toolkit.**
 
+<br/>
+
 ## Behaviour
 
 When converting layers, FigmaSharp generally will try to retain all positions, sizes, and constraints. Components will be converted into type classes that can be instantiated. On top of that there's a small set of keywords and syntax to modify and tweak this behaviour.
+
+<br/>
 
 ## Keywords
 
@@ -18,6 +22,7 @@ When converting layers, FigmaSharp generally will try to retain all positions, s
 * [!icon]()
 * [!scroll-x](), [!scroll-y](), [!scroll-xy]()
 
+<br/>
 
 ### Containers
 
@@ -47,6 +52,7 @@ Sometimes you want to create your own component that can act like a container. A
     - layer
 ```
 
+<br/>
 
 ### Naming layers
 
@@ -58,6 +64,7 @@ Sometimes you want to create your own component that can act like a container. A
 
 This names a layer "MyName" so it can be referenced from code by that name. This can be handy to make sure designers and developers are always talking about the same thing.
 
+<br/>
 
 ### Skipping layers
 
@@ -77,29 +84,14 @@ Adding `!ignore` or `!skip` will convert a container without its content. Becaus
     - layer
 ```
 
+<br/>
 
 ### Defining content
 `!content`
 
+<br/>
 
-### Scrolling
-
-By default converted layers don't scroll. Here's how to create containers with different scroll directions enabled:
-
-```
-- group !scroll-x
-    - layer
-    - layer
-- group !scroll-y
-    - layer
-    - layer
-- group !scroll-xy
-    - layer
-    - layer
-```
-
-
-### Images and Icons
+### Images and icons
 
 FigmaSharp will automatically download all image layers as resources according to the layer's Export settings. If no export settings are defined, it will fall back to **@1x** and **@2x**.
 
@@ -118,3 +110,21 @@ It's possible to provide an identifier or name to an image or icon known to exis
 ```
 
 FigmaSharp will use the name of the layer as an ID to look up to correct icon resource. It is up to the toolkit converter to decide how to look up the image. For example in Cocoa it's done by looking up the icon with `AppKit.NSImage.ImageNamed("NSComputer")`.
+
+<br/>
+
+### Scrolling
+
+By default converted layers don't scroll. Here's how to create containers with different scroll directions enabled:
+
+```
+- group !scroll-x
+    - layer
+    - layer
+- group !scroll-y
+    - layer
+    - layer
+- group !scroll-xy
+    - layer
+    - layer
+```
