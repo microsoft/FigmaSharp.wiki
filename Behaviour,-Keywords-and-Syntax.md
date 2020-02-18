@@ -32,6 +32,14 @@ Figma doesn't allow new objects to be placed inside instances of components. Thi
     🔹 Window
 ```
 
+Sometimes you want to create your own component that can act like a container. Add `!container` to the component name:
+
+```
+- 🔹 MyComponent !container
+    - layer
+    - layer
+```
+
 
 ### Skipping layers
 
