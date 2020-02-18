@@ -10,9 +10,7 @@ When converting layers, FigmaSharp generally will try to retain all positions, s
 
 <br/>
 
-## Keywords
-
-### Overview
+### Keywords
 
 * [#](#skipping-layers), [//](#skipping-layers)
 * [!skip]() / [!ignore](#skipping-layers)
