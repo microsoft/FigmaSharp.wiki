@@ -70,18 +70,25 @@ Figma doesn't allow new objects to be placed inside instances of components. Thi
 - frame
     - layer
     - layer
-    🔹 Window
+    ⬦ Window
 ```
 
 Sometimes you want to create your own component that can act like a container. Add `!container` to the component name:
 
 ```
-- 🔹 MyComponent !container
+- 🔹 MyContainer !container
     - layer
     - layer
 ```
 
-When you work with multiple instances of containers, FigmaSharp treats the layers of these containers as different pieces of content and provides convenient methods to easily swap them out.
+When you work with multiple instances of containers (and you give them the same name), FigmaSharp treats the layers of these containers as different pieces of content and provides convenient methods to easily swap them out.
+
+```
+- frame
+    - layer
+    - layer
+    ⬦ MyContainer "SharedContainer"
+```
 
 <br/>
 
