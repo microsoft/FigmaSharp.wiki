@@ -49,6 +49,8 @@ Sometimes you want to create your own component that can act like a container. A
     - layer
 ```
 
+When you work with multiple instances of containers, FigmaSharp treats the content of these containers as different pieces of content and provides convenient methods to easily swap this content out.
+
 <br/>
 
 ### Naming layers
