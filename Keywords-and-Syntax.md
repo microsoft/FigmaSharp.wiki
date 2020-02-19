@@ -64,7 +64,7 @@ Here are some component based containers in the Cocoa toolkit:
 🔹 Popover
 ```
 
-Figma doesn't allow new objects to be placed inside instances of components. This is a problem if we want to design a window with content. So when FigmaSharp sees any of these container `⬦ instances` placed as the last item inside a group/frame, it will treat that group/frame as if it was the container component. Everything above the container instance will be treated as the container's content. For example:
+Figma doesn't allow new objects to be placed inside instances of components. This is a problem if we want to design a window with content. So when FigmaSharp sees a container `⬦ instance` placed as the last item inside a group/frame, it will treat that group/frame as if it was the container component. Everything above the container instance will be treated as the container's content. For example:
 
 ```
 - frame
