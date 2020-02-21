@@ -1,6 +1,6 @@
 Spec version: **0.1.1**
 
-*Make sure to read [Keywords and Syntax](Keywords-and-Syntax) first to get a basic understanding about how FigmaSharp renders views. This page will build on top of that.*
+**Make sure to read [Keywords and Syntax](Keywords-and-Syntax) first to get a basic understanding about how FigmaSharp renders views. This page will build on top of that.**
 
 <br/>
 
