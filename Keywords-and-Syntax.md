@@ -124,10 +124,10 @@ FigmaSharp will use the name of the layer as an ID to look up to correct icon re
 By default converted layers don't scroll. Here's how to create containers with different scroll directions enabled:
 
 ```
-- group !scroll-x
+- frame !scroll-x
     - layer
     - layer
-- group !scroll-y
+- frame !scroll-y
     - layer
     - layer
 ```
