@@ -1,6 +1,8 @@
+Spec version: **0.1.1**
+
 *Make sure to read [Keywords and Syntax](Keywords-and-Syntax) first to get a basic understanding about how FigmaSharp renders views. This page will build on top of that.*
 
-**Spec version: 0.1**
+<br/>
 
 ## Container views
 
@@ -12,12 +14,14 @@ Cocoa has these special kinds of container views:
 🔹 Popover
 ```
 
+<br/>
+
 ## Windows
 
 A `Properties` group inside a component shows customization options that can be set or toggled. Hide/show layers to disable/enable these properties an example for a `🔹 Window`:
 
 ```
-🔹 Window
+⬦ Window
     - Properties
         👁 close
         👁 min
@@ -29,6 +33,7 @@ A `Properties` group inside a component shows customization options that can be 
         👁 transparent
 ```
 
+<br/>
 
 ### Alert
 
@@ -41,25 +46,29 @@ An `Alert` is a very common composition of controls.
 |   |---- text "Message"
 |   |---- text "Information"
 |   |---+ "Accessories"
-|   |---  🔹 Checkbox "Suppression"
+|   |---  ⬦ Checkbox "Suppression"
 |   |---+ "Response Buttons"
-|   |   |-  🔹 Button
-|   |   |-  🔹 Button
-|   |---  🔹 Window
+|   |   |-  ⬦ Button
+|   |   |-  ⬦ Button
+|   |---  ⬦ Window
 |
 ```
 
 This is convenience group that gets translated into an [`Alert`](https://developer.apple.com/design/human-interface-guidelines/macos/windows-and-views/alerts/) with all its properties. Use `"Accessories"` to add your custom controls.
 
+<br/>
 
 ### Popover
 
 `🔹 Popover` has different component variations depending on the orientation of the balloon. Use the one you want depending on which side of the balloon you'd like to be anchored.
 
+<br/>
 
 ## Controls
 
 Some controls have `Small` and `Large` variations. These work exactly the same as their standard counterparts.
+
+<br/>
 
 ### Buttons
 
@@ -81,6 +90,7 @@ Some controls have `Small` and `Large` variations. These work exactly the same a
 
 `🔹 Radio` components placed in the same group modify the same option.
 
+<br/>
 
 ### Fields
 
@@ -92,12 +102,15 @@ Some controls have `Small` and `Large` variations. These work exactly the same a
 
 The `🏷 Placeholder` layer contains the placeholder text shown when no text is in the field.
 
+<br/>
+
 ### Tables
 
 ```
 🔹 Table
 ```
 
+<br/>
 
 ### Indicators
 
@@ -108,6 +121,7 @@ The `🏷 Placeholder` layer contains the placeholder text shown when no text is
 
 `🔹 Progress Bar` has a `👁 Indeterminate` layer to reflect that state.
 
+<br/>
 
 ## Styles
 
@@ -121,10 +135,13 @@ The `🏷 Placeholder` layer contains the placeholder text shown when no text is
 🏷 Non-interactive Label/Small
 ```
 
+<br/>
+
 ### Colours
 
 Every colour you pick from the colour styles will be converted to a named colour value on macOS. For example, `Text/Label Secondary` is turned into `NSColor.NSSecondaryLabelColor`, and `System/Green` becomes `NSColor.SystemGreen`.
 
+<br/>
 
 ## Images and Icons
 
@@ -135,7 +152,7 @@ A lookup is done for a matching NSImage on the system. This can also be overridd
 - image "NSComputer"
 ```
 
-
+<br/>
 
 ## Text decoration and links
 
