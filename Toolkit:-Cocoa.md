@@ -1,4 +1,4 @@
-*Make sure to read [how to turn Figma layers into views](Figma-layers-to-views) first to get a basic understanding about how FigmaSharp renders views. This page will build on top of that.*
+*Make sure to read [Keywords and Syntax](Keywords-and-Syntax) first to get a basic understanding about how FigmaSharp renders views. This page will build on top of that.*
 
 **Spec version: 0.1**
 
