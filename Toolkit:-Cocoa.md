@@ -143,17 +143,6 @@ Every colour you pick from the colour styles will be converted to a named colour
 
 <br/>
 
-## Images and Icons
-
-This mainly specifies the geometry and constraints.
-A lookup is done for a matching NSImage on the system. This can also be overridden in code.
-
-```
-- image "NSComputer"
-```
-
-<br/>
-
 ## Text decoration and links
 
 ```
