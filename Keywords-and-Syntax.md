@@ -12,12 +12,11 @@ When converting layers, FigmaSharp generally will try to retain all positions, s
 
 ### Keywords
 
-* [`#`](#skipping-layers) / [`//`](#skipping-layers)
-* [`!skip`](#skipping-layers) / [`!ignore`](#skipping-layers)
-* [`!container`](#Containers), [`!content`](#Containers)
+* [`#`](#skipping-layers) or [`//`](#skipping-layers)
+* [`!skip`](#skipping-layers)
+* [`!container`](#Containers), [`!content`](#Containers), [`!stack`]()
 * [`!image`](#Images-and-icons), [`!icon`](#Images-and-icons)
-* [`!stack`]()
-* [`!scroll-x`](scrolling), [`!scroll-y`](#scrolling), [`!scroll-xy`](#scrolling)
+* [`!scroll-x`](scrolling), [`!scroll-y`](#scrolling)
 
 <br/>
 
@@ -129,9 +128,6 @@ By default converted layers don't scroll. Here's how to create containers with d
     - layer
     - layer
 - group !scroll-y
-    - layer
-    - layer
-- group !scroll-xy
     - layer
     - layer
 ```
