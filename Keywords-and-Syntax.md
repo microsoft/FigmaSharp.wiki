@@ -16,6 +16,7 @@ When converting layers, FigmaSharp generally will try to retain all positions, s
 * [`!skip`](#skipping-layers)
 * [`!container`](#Containers), [`!stack`]()
 * [`!content`](#Containers), [`!row`](#Containers)
+* [`!options`]()
 * [`!image`](#Images-and-icons), [`!icon`](#Images-and-icons)
 * [`!scroll-x`](scrolling), [`!scroll-y`](#scrolling)
 
