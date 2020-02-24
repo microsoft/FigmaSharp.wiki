@@ -18,7 +18,6 @@ When converting layers, FigmaSharp generally will try to retain all positions, s
 * [`!content`](#containers), [`!row`](#Containers)
 * [`!options`](#specifying-options)
 * [`!image`](#Images-and-icons), [`!icon`](#images-and-icons)
-* [`!scroll-x`](scrolling), [`!scroll-y`](#scrolling)
 
 <br/>
 
@@ -122,18 +121,3 @@ It's possible to provide an identifier or name to an image or icon known to exis
 ```
 
 FigmaSharp will use the name of the layer as an ID to look up to correct icon resource. It is up to the toolkit converter to decide how to look up the image. For example in Cocoa it's done by looking up the icon with `NSImage.ImageNamed("NSComputer")`.
-
-<br/>
-
-### Scrolling
-
-By default converted layers don't scroll. Here's how to create containers with different scroll directions enabled:
-
-```
-- frame !scroll-x
-    - layer
-    - layer
-- frame !scroll-y
-    - layer
-    - layer
-```
