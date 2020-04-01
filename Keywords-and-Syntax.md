@@ -94,6 +94,18 @@ When you work with multiple instances of containers (and you give them the same 
 ### Specifying options
 `!options` is a special group that components can have. Hiding/unhiding layers or renaming text layers in this group affect how this component is converted to native. Which options are available depends on the toolkit used.
 
+For example in a Cocoa window, you can toggle the visibility of window buttons and whether it's resizable and enter text for the window title.
+
+```
+- ⬦ Window
+    - !options
+        - close   👁
+        - min     👁
+        - max     👁
+        - title    
+        - resize  👁
+```
+
 <br/>
 
 ### Images and icons
