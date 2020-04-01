@@ -92,7 +92,7 @@ When you work with multiple instances of containers (and you give them the same 
 <br/>
 
 ### Specifying options
-`!options`
+`!options` is a special group that components can have. Hiding/unhiding layers or renaming text layers in this group affect how this component is converted to native. Which options are available depends on the toolkit used.
 
 <br/>
 
