@@ -4,6 +4,6 @@ Use the Version menu to look at previous versions of the document.
 
 Use the page switcher to change pages.
 
-Use `⌘D` to toggle dark mode and `⌘E` to toggle high contrast mode.
+Use `⌘D` to toggle dark mode.
 
-Zoom using the same shortcuts as in Figma.
+Zoom using the same keyboard shortcuts as in Figma.
