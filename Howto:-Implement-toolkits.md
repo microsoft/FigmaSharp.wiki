@@ -6,7 +6,7 @@
 
 ## Code
 
-# Adding a new control
+### Adding a new control
 
 - Specify the name and add a control type enum
 - Subclass a base control or container converter class
