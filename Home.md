@@ -33,7 +33,7 @@ Install [Visual Studio](https://visualstudio.microsoft.com/) and the [FigmaSharp
 
 Go to **Visual Studio → Preferences → Projects → Figma** and enter your **Personal Access Token**.
 
-Create a new UI project or open an existing one. Go to **Project → Figma → Bundle Document…** and enter the **Figma URL** and **version name** that you received from your designer. Press **Bundle**.
+Create a new UI project or open an existing one. Right click the Project in the Solution Pad and add a new Figma Package (**Add → Figma Package…**), and enter the **Figma URL** and **version name** that you received from your designer. Press **Add Package**.
 
 The bundling tool downloads the Figma document with images, installs required dependencies, and generates UI code.
 
