@@ -4,15 +4,42 @@ Spec version: **0.1.1**
 
 <br/>
 
-## Container views
+## Containers
 
 Cocoa has these special kinds of container views:
 
 ```
 🔹 Window
+🔹 Panel
 🔹 Sheet
 🔹 Popover
 ```
+
+## Controls
+
+```
+🔹 Button
+🔹 Radio
+🔹 Checkbox
+🔹 PopUp Button
+🔹 PullDown Button
+🔹 ComboBox
+🔹 Switch
+🔹 Color Well
+🔹 TextField
+🔹 SearchField
+🔹 Stepper
+🔹 ProgressIndicator/Bar
+🔹 ProgressIndicator/Bar/Indeterminate
+🔹 ProgressIndicator/Circular
+🔹 ProgressIndicator/Circular/Indeterminate
+🔹 Slider/Horizontal
+🔹 Slider/Vertical
+🔹 Slider/Circular
+🔹 TableView
+```
+
+
 
 <br/>
 
