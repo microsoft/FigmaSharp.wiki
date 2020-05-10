@@ -25,10 +25,12 @@ Converters that translate Figma layers into Cocoa drawn views.
 <br/>
 
 ``FigmaSharp.NativeControls``
+<br/>
 ``FigmaSharp.NativeControls.Cocoa``
 
 Converters that translate special Figma library components into native Cocoa controls.
 
+<br/>
 
 ## Design
 
