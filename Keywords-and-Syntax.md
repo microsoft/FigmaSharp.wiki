@@ -13,7 +13,7 @@ When converting layers, FigmaSharp generally will try to retain all positions, s
 ### Keywords
 
 * [`#`](#skipping-layers) or [`//`](#skipping-layers)
-* [`!skip`](#skipping-layers)
+* [`!placeholder`](#placeholder-layers)
 * [`!container`](#containers), [`!content`](#containers), [`!stack`]()
 * [`!options`](#specifying-options)
 * [`!image`](#Images-and-icons), [`!icon`](#images-and-icons)
@@ -23,7 +23,7 @@ When converting layers, FigmaSharp generally will try to retain all positions, s
 ### Naming layers
 
 ```
-- group "MyName" !skip
+- group "MyName"
     - layer
     - layer
 ```
@@ -42,10 +42,10 @@ You can tell FigmaSharp to leave out certain layers or pages. "Comment out" a la
     - layer
 ```
 
-Adding `!skip` will convert a container without its content. Because the empty container keeps its geometry and properties, this is useful for designers to reserve space for developers to place more complex views that can not be expressed in Figma itself. For example:
+Adding `!placeholder` will convert a container without its content. Because the empty container keeps its geometry and properties, this is useful for designers to reserve space for developers to place more complex views that can not be expressed in Figma itself. For example:
 
 ```
-- group "MyName" !skip
+- group "MyName" !placeholder
     - layer
     - layer
 ```
