@@ -10,10 +10,10 @@ To work with documents from [figma.com](https://www.figma.com/) you'll need to g
 
 In **Figma**, create a new document and choose the [component library](Component-libraries) for the UI toolkit you want to use by going to **Layers panel → Assets tab → 📖 Team Library**. It's important to stick to the same version number of the library for now, so ignore any updates.
 
-| Toolkit | Component library  | Version | Font family |
-|:--------|:---------|:--------|:--------|
-| Cocoa | [FigmaSharp Toolkit: Cocoa](https://www.figma.com/file/QzEgq2772k2eeMF2sVNc3kEY/macOS-Components) | 0.1 – [Spec](Cocoa) | [SF Pro](https://developer.apple.com/fonts/) |
-| WPF   | FigmaSharp Toolkit: WPF | 0.1 – Spec | [Segoe UI]() |
+| Toolkit | Component library  | Version | Font family | Maintainer |
+|:--------|:-------------------|:--------|:------------|:-----------|
+| Cocoa | [FigmaSharp Toolkit: Cocoa](https://www.figma.com/file/QzEgq2772k2eeMF2sVNc3kEY/macOS-Components) | 0.1 – [Spec](Cocoa) | [SF Pro](https://developer.apple.com/fonts/) | [@hbons](github.com/hbons/), [@vancura](github.com/vancura/)| 
+| WPF   | FigmaSharp Toolkit: WPF | 0.1 – Spec | [Segoe UI]() | |
 
 The libraries contain all the [components](https://help.figma.com/article/306-using-instances) that can be automatically translated to native UI controls by FigmaSharp. They also contain sets of commonly used font and colour [styles](https://help.figma.com/article/188-styles-applying-styles). It's recommended to use these as much as possible to benefit from automatic theming and accessibility features. Also install the required fonts as you'll need them to edit text.
 
