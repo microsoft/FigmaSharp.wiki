@@ -21,7 +21,7 @@ Now it's time to start designing. Get familiar with FigmaSharp's common [keyword
 
 When you're ready, [download the FigmaSharpApp](https://github.com/netonjm/FigmaSharp/releases) for your OS. Open the app and enter the **Figma URL** and **Personal Access Token** and see your design come alive. Make sure everything everything works how you like it. Resize windows to make sure all layout constraints work properly. If you need to make some changes in Figma, just press the Refresh button to see the updates instantly.
 
-Once you're happy you should save a titled version in Figma's version history so the frontend developer has a stable base to work from. In the **Figma** app, go to **File → Save to Version History** and enter a name.
+Once you're happy you it's a good idea to save a titled version in Figma's version history so the frontend developer has a stable base to work from. In the **Figma** app, go to **File → Save to Version History** and enter a name.
 
 Now you can hand over the **Figma URL** as well as the **version name** to the frontend developer (if that's not you, don't forget to give them access using the **Share** button).
 
