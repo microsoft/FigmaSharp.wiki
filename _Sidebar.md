@@ -1,13 +1,12 @@
-[The FigmaSharp workflow](Home)
-
-* Designer
-  * [Keywords and Syntax](Keywords-and-Syntax)
-  * [Accessibility](Accessibility)
-  * [Localization](Localization)
-  * [App](Tool:-App)
-* Coder
-  * [Extension](Extension)
-  * [Updates](Updates)
+* [The FigmaSharp workflow](Home)
+  * Designer
+    * [Keywords and Syntax](Keywords-and-Syntax)
+    * [Accessibility](Accessibility)
+    * [Localization](Localization)
+    * [App](Tool:-App)
+  * Coder
+    * [Extension](Extension)
+    * [Updates](Updates)
 
 * Toolkits
   * [Cocoa](Toolkit:-Cocoa)
