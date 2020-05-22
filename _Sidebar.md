@@ -1,11 +1,16 @@
+Using FigmaSharp
+* Designer
+  * Keywords and Syntax
+  * Accessibility
+  * Localization
+  * App
+* Coder
+  * Extension
 
-* Home
-* Accessibility
-* Keywords and Syntax
-* Localisation
-* Release Process
-* Tool: App
-* Tool: Extension
-* Toolkit: Cocoa
-* Toolkit: WPF
-* Toolkits: Implementation
+* Toolkits
+  * Cocoa
+  * WPF
+
+* Development
+  * Implement toolkits
+  * Release process
