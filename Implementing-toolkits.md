@@ -28,6 +28,10 @@ static class ComponentString
 
 # Controls
 
+Create a list of names and native control types.
+
+When FigmaSharps walks a document's node tree, a check is done on each converter's `CanConvert()` method whether it should be used to convert the current node.
+
 ```csharp
 public override Type GetControlType(FigmaNode currentNode) => typeof(NSBox);
 
@@ -40,6 +44,9 @@ public override bool CanConvert(FigmaNode currentNode)
            value == NativeControlType.Separator;
 }
 ```
+
+It' possible to use the same converter for different types of a Figma component.
+
 
 ```csharp
 protected override IView OnConvertToView(FigmaNode currentNode, ProcessedNode parentNode, FigmaRendererService rendererService)
