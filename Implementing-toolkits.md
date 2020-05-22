@@ -51,7 +51,8 @@ It' possible to use the same converter for different types of a Figma component.
 ```csharp
 protected override IView OnConvertToView(FigmaNode currentNode, ProcessedNode parentNode, FigmaRendererService rendererService)
 {
-    return new View();
+    var box = new NSBox();
+    return new View(box);
 }
 
 ```
