@@ -4,7 +4,7 @@
   * [Keywords and Syntax](Keywords-and-Syntax)
   * [Accessibility](Accessibility)
   * [Localization](Localization)
-  * [App](App)
+  * [App](Tool:-App)
 * Coder
   * [Extension](Extension)
   * [Updates](Updates)
