@@ -1,4 +1,5 @@
-Using FigmaSharp
+[The FigmaSharp workflow](Home)
+
 * Designer
   * Keywords and Syntax
   * Accessibility
@@ -6,6 +7,7 @@ Using FigmaSharp
   * App
 * Coder
   * Extension
+  * Updates
 
 * Toolkits
   * Cocoa
