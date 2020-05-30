@@ -1,6 +1,6 @@
 Spec version: **0.1.1**
 
-**This page explains what FigmaSharp does to turn your Figma document into usable code/views. This behaviour is best explained with examples, so for the purpose of this we'll use the Cocoa toolkit.**
+**Note: This page explains what FigmaSharp does to turn your Figma document into usable code/views. This behaviour is best explained with examples, so for the purpose of this we'll use the Cocoa toolkit.**
 
 <br/>
 
@@ -23,7 +23,7 @@ Components will be converted into type classes that can be instantiated.
 ```
 
 ```
-public class MyComponent
+public class MyComponent : NSView
 {
     NSView rectangle;
     NSTextField text;
