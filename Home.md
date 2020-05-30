@@ -19,7 +19,7 @@ In **Figma**, create a new document and choose the [component library](Component
 
 The libraries contain all the [components](https://help.figma.com/article/306-using-instances) that can be automatically translated to native UI controls by FigmaSharp. They also contain sets of commonly used font and colour [styles](https://help.figma.com/article/188-styles-applying-styles). It's recommended to use these as much as possible to benefit from automatic theming and accessibility features. Also install the required fonts as you'll need them to edit text.
 
-Now it's time to start designing. Get familiar with FigmaSharp's common [keywords and syntax](Keywords-and-Syntax). There may also be some specific keywords and behaviours for the UI toolkit ([Cocoa](Cocoa), [WPF]()) that you're using.
+Now it's time to start designing. Get familiar with FigmaSharp's common [conversion keywords](Conversion-and-keywords). There may also be some specific keywords and behaviours for the UI toolkit ([Cocoa](Cocoa), [WPF]()) that you're using.
 
 When you're ready, [download the FigmaSharpApp](https://github.com/netonjm/FigmaSharp/releases) for your OS. Open the app and enter the **Figma URL** and **Personal Access Token** and see your design come alive. Make sure everything everything works how you like it. Resize windows to make sure all layout constraints work properly. If you need to make some changes in Figma, just press the Refresh button to see the updates instantly.
 
