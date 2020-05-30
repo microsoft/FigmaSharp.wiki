@@ -22,6 +22,8 @@ Components will be converted into type classes that can be instantiated.
     - text
 ```
 
+This Figma component will convert to the following class that can be instantiated by the developer:
+
 ```
 public class MyComponent : NSView
 {
