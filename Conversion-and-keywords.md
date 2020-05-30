@@ -4,9 +4,30 @@ Spec version: **0.1.1**
 
 <br/>
 
-## Behaviour
+## Conversion
 
-When converting layers, FigmaSharp generally will try to retain all positions, sizes, and constraints. Components will be converted into type classes that can be instantiated. On top of that there's a small set of keywords and syntax to modify and tweak this behaviour.
+When converting layers, FigmaSharp generally will try to retain all positions, sizes, and constraints. On top of that there's a small set of keywords and syntax to modify and tweak this behaviour.
+
+FigmaSharp can convert Figma documents directly into views, or generate code. Converting directly to views is straightforward: what you see is what you get. So in this article we'll talk mainly about what FigmaSharp does to generate useful code.
+
+
+
+Components will be converted into type classes that can be instantiated.
+
+```
+❖ MyComponent
+    - rectangle
+    - text
+```
+
+```
+public class MyComponent
+{
+    NSView rectangle;
+    NSTextField text;
+}
+```
+
 
 <br/>
 
