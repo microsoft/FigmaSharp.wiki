@@ -32,6 +32,25 @@ public class MyComponent : NSView
 }
 ```
 
+<br/>
+
+### Naming layers
+
+Giving layers a name does two things: it marks the converted layer to be `public`, and it makes sure that the object can be referenced by a name.
+
+```
+🔷 "MyNamedView"
+    - "myRectangle"
+    - text
+```
+
+```
+public class MyNamedView : NSView
+{
+    public NSView myRectangle;
+    NSTextField text;
+}
+```
 
 <br/>
 
@@ -43,18 +62,6 @@ public class MyComponent : NSView
 * [`!options`](#specifying-options), [`!a11y`](#specifying-options)
 * [`!image`](#Images-and-icons), [`!icon`](#images-and-icons)
 * [!`theme`]()
-
-<br/>
-
-### Naming layers
-
-```
-- group "MyName"
-    - layer
-    - layer
-```
-
-This names a layer "MyName" so it can be referenced from code by that name. This can be handy to make sure designers and developers are always talking about the same thing.
 
 <br/>
 
@@ -71,9 +78,9 @@ You can tell FigmaSharp to leave out certain layers or pages. "Comment out" a la
 Adding `!placeholder` will convert a container without its content. Because the empty container keeps its geometry and properties, this is useful for designers to reserve space for developers to place more complex views that can not be expressed in Figma itself. For example:
 
 ```
-- group "MyName" !placeholder
-    - layer
-    - layer
+- group "MyNamedView" !placeholder
+    - rectangle
+    - text
 ```
 
 <br/>
