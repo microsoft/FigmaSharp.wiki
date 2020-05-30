@@ -1,7 +1,7 @@
 * [The FigmaSharp workflow](Home)
 
   Design:
-  * [Keywords and Syntax](Keywords-and-Syntax)
+  * [Conversion and keywords](Conversion-and-keywords)
   * [Accessibility](Accessibility)
   * [Localization](Localization)
   * [App](Tool:-App)
