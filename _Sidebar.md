@@ -15,5 +15,5 @@
   * [WPF](Toolkit:-WPF)
 
 * Development
-  * [Implementing toolkits](Toolkits:-Implementation)
+  * [Implementing toolkits](Implementing-toolkits)
   * [Release process](Release-Process)
