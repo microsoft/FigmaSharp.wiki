@@ -18,3 +18,4 @@
   * [Project structure](Project-structure)
   * [Implementing toolkits](Implementing-toolkits)
   * [Release process](Release-Process)
+  * [Versioning](Versioning)
