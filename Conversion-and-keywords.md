@@ -57,8 +57,7 @@ public class MyNamedView : NSView
 ### Keywords
 
 * [`#`](#skipping-layers) or [`//`](#skipping-layers)
-* [`!placeholder`](#placeholder-layers)
-* [`!container`](#containers), [`!content`](#containers)
+* [`!placeholder`](#placeholder-layers), [`!content`](#content)
 * [`!options`](#specifying-options), [`!a11y`](#specifying-options)
 * [`!image`](#Images-and-icons), [`!icon`](#images-and-icons), [!`theme`](#images-and-icons)
 
@@ -84,41 +83,34 @@ Adding `!placeholder` will convert a container without its content. Because the 
 
 <br/>
 
-### Containers
+### Content
 
-Containers are objects that can hold other objects inside. In Figma, the standard containers are `groups` and `frames`. In FigmaSharp, some Figma `🔹 components` can also act as a container.
+Some components are able to hold content inside. In Figma, the standard containers are `groups` and `frames`. In FigmaSharp, some Figma `🔹 components` can also hold content.
 
-Here are some component based containers in the Cocoa toolkit:
+Here are some examples of content holding controls in the Cocoa toolkit:
 ```
 🔹 Window
-🔹 Sheet
-🔹 Popover
+🔹 Box
+🔹 TabView
 ```
 
-Figma doesn't allow new objects to be placed inside instances of components. This is a problem if we want to design a window with content. So when FigmaSharp sees a container `⬦ instance` placed as the last item inside a group/frame, it will treat that group/frame as if it was the container component. Everything above the container instance will be treated as the container's content. For example:
+Figma doesn't allow new objects to be placed inside instances of components. This is a problem if we want to design a window with content. So when FigmaSharp sees a container `⬦ instance` placed as the last item inside a group/frame, it will treat everything in the `!content` group above it as content. For example:
 
 ```
 - frame
-    - layer
-    - layer
+    - !content
+        - layer
+        - layer
     ⬦ Window
 ```
 
-Sometimes you want to create your own component that can act like a container. Add `!container` to the component name:
+Sometimes you want to create your own component that can have content. Add a `!content` frame to the component:
 
 ```
-- 🔹 MyContainer !container
+- 🔹 MyContainer
+    - !content
     - layer
     - layer
-```
-
-When you work with multiple instances of containers (and you give them the same name), FigmaSharp treats the layers of these containers as different pieces of content and provides convenient methods to easily swap them out.
-
-```
-- frame
-    - layer
-    - layer
-    ⬦ MyContainer "SharedContainer"
 ```
 
 <br/>
