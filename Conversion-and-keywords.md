@@ -60,8 +60,7 @@ public class MyNamedView : NSView
 * [`!placeholder`](#placeholder-layers)
 * [`!container`](#containers), [`!content`](#containers)
 * [`!options`](#specifying-options), [`!a11y`](#specifying-options)
-* [`!image`](#Images-and-icons), [`!icon`](#images-and-icons)
-* [!`theme`](#System-themes)
+* [`!image`](#Images-and-icons), [`!icon`](#images-and-icons), [!`theme`](#images-and-icons)
 
 <br/>
 
