@@ -36,7 +36,7 @@ public class MyComponent : NSView
 
 ### Naming layers
 
-Giving layers a name does two things: it marks the converted layer to be `public`, and it makes sure that the object can be referenced by a name.
+Giving layers a name does two things: it marks the converted layer to be `public`, and it makes sure that the object can be referenced by a name. Use valid [C# variable names](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/identifier-names).
 
 ```
 🔷 "MyNamedView"
