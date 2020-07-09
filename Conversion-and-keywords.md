@@ -15,7 +15,7 @@ FigmaSharp can convert Figma documents directly into views, or generate code. Co
 * [`#`](#skipping-layers) or [`//`](#skipping-layers)
 * [`!placeholder`](#placeholders)
 * [`!content`](#content)
-* [`!image`](#Images-and-icons), [`!icon`](#images-and-icons), [!`theme`](#images-and-icons)
+* [`!image`](#Images-icons-and-themes), [`!icon`](#Images-icons-and-themes), [!`theme`](#Images-icons-and-themes)
 * [`!options`](#specifying-options), [`!a11y`](#specifying-options)
 
 <br/>
@@ -118,24 +118,7 @@ Sometimes you want to create your own component that can have content. Add a `!c
 
 <br/>
 
-### Specifying options
-`!options` is a special group that components can have. Hiding/unhiding layers or renaming text layers in this group affect how this component is converted to native. Which options are available depends on the toolkit used.
-
-For example in a Cocoa window, you can toggle the visibility of window buttons and whether it's resizable and enter text for the window title.
-
-```
-- ⬦ Window
-    - !options
-        - close   👁
-        - min     👁
-        - max     👁
-        - title    
-        - resize  👁
-```
-
-<br/>
-
-### Images and icons
+### Images, icons and themes
 
 FigmaSharp will automatically download all image layers as resources according to the layer's Export settings. If no export settings are defined the **@1x** and **@2x** values are assumed.
 
@@ -159,3 +142,20 @@ It's possible to provide an identifier or name to an image or icon known to exis
 ```
 
 FigmaSharp will use the name of the layer as an ID to look up to correct icon resource. It is up to the toolkit converter to decide how to look up the image. For example in Cocoa it's done by looking up the icon with `NSImage.ImageNamed("NSComputer")`.
+
+<br>
+
+### Specifying options
+`!options` is a special group that components can have. Hiding/unhiding layers or renaming text layers in this group affect how this component is converted to native. Which options are available depends on the toolkit used.
+
+For example in a Cocoa window, you can toggle the visibility of window buttons and whether it's resizable and enter text for the window title.
+
+```
+- ⬦ Window
+    - !options
+        - close   👁
+        - min     👁
+        - max     👁
+        - title    
+        - resize  👁
+```
