@@ -57,7 +57,7 @@ public class MyNamedView : NSView
 ### Keywords
 
 * [`#`](#skipping-layers) or [`//`](#skipping-layers)
-* [`!placeholder`](#placeholder-layers), [`!content`](#content)
+* [`!placeholder`](#placeholders), [`!content`](#content)
 * [`!options`](#specifying-options), [`!a11y`](#specifying-options)
 * [`!image`](#Images-and-icons), [`!icon`](#images-and-icons), [!`theme`](#images-and-icons)
 
@@ -72,6 +72,8 @@ You can tell FigmaSharp to leave out certain layers or pages. "Comment out" a la
     - layer 
     - layer
 ```
+
+### Placeholders
 
 Adding `!placeholder` will convert a container without its content. Because the empty container keeps its geometry and properties, this is useful for designers to reserve space for developers to place more complex views that can not be expressed in Figma itself. For example:
 
