@@ -10,6 +10,13 @@ When converting layers, FigmaSharp generally will try to retain all positions, s
 
 FigmaSharp can convert Figma documents directly into views, or generate code. Converting directly to views is straightforward: what you see is what you get. So in this article we'll talk mainly about what FigmaSharp does to generate useful code.
 
+### Keywords
+
+* [`#`](#skipping-layers) or [`//`](#skipping-layers)
+* [`!placeholder`](#placeholders), [`!content`](#content)
+* [`!options`](#specifying-options), [`!a11y`](#specifying-options)
+* [`!image`](#Images-and-icons), [`!icon`](#images-and-icons), [!`theme`](#images-and-icons)
+
 <br/>
 
 ### Components
@@ -54,15 +61,6 @@ public class MyNamedView : NSView
 
 <br/>
 
-### Keywords
-
-* [`#`](#skipping-layers) or [`//`](#skipping-layers)
-* [`!placeholder`](#placeholders), [`!content`](#content)
-* [`!options`](#specifying-options), [`!a11y`](#specifying-options)
-* [`!image`](#Images-and-icons), [`!icon`](#images-and-icons), [!`theme`](#images-and-icons)
-
-<br/>
-
 ### Skipping layers
 
 You can tell FigmaSharp to leave out certain layers or pages. "Comment out" a layer or page by starting its name with `//` or `#` as if it were a line of code. This is useful when you have an "Experiments" or "Drafts" page in your document. Example:
@@ -72,6 +70,8 @@ You can tell FigmaSharp to leave out certain layers or pages. "Comment out" a la
     - layer 
     - layer
 ```
+
+<br>
 
 ### Placeholders
 
