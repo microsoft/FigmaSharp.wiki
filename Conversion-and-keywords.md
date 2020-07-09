@@ -61,7 +61,7 @@ public class MyNamedView : NSView
 * [`!container`](#containers), [`!content`](#containers)
 * [`!options`](#specifying-options), [`!a11y`](#specifying-options)
 * [`!image`](#Images-and-icons), [`!icon`](#images-and-icons)
-* [!`theme`]()
+* [!`theme`](#System-themes)
 
 <br/>
 
@@ -143,15 +143,20 @@ For example in a Cocoa window, you can toggle the visibility of window buttons a
 
 ### Images and icons
 
-FigmaSharp will automatically download all image layers as resources according to the layer's Export settings. If no export settings are defined, it will fall back to **@1x** and **@2x**.
+FigmaSharp will automatically download all image layers as resources according to the layer's Export settings. If no export settings are defined the **@1x** and **@2x** values are assumed.
 
 You can also treat the content of a group as if it was an image resource by prefixing `!image`. In this case you also need to provide a name:
 
 ```
-- !image "myImage" file:"my-image.png"
-    - !theme:"NameAqua"
-    - !theme:"VibrantDark"
+- !image "myImage"
+    - !theme:"Light"
+    - !theme:"Dark"
+    - !theme:"LightHC"
+    - !theme:"DarkHC"
 ```
+
+The `!theme` keyword lets you define different images for the dark/light and high contrast ("HC") themes.
+
 
 It's possible to provide an identifier or name to an image or icon known to exist on a system (for example the standard icon theme). In this case the NSComputer icon is looked up for the same dimensions of the placeholder image:
 
