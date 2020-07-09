@@ -13,9 +13,10 @@ FigmaSharp can convert Figma documents directly into views, or generate code. Co
 ### Keywords
 
 * [`#`](#skipping-layers) or [`//`](#skipping-layers)
-* [`!placeholder`](#placeholders), [`!content`](#content)
-* [`!options`](#specifying-options), [`!a11y`](#specifying-options)
+* [`!placeholder`](#placeholders)
+* [`!content`](#content)
 * [`!image`](#Images-and-icons), [`!icon`](#images-and-icons), [!`theme`](#images-and-icons)
+* [`!options`](#specifying-options), [`!a11y`](#specifying-options)
 
 <br/>
 
