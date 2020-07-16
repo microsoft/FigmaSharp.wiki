@@ -146,7 +146,7 @@ FigmaSharp will use the name of the layer as an ID to look up to correct icon re
 <br>
 
 ### Specifying options
-`!options` is a special group that components can have. Hiding/unhiding layers or renaming text layers in this group affect how this component is converted to native. Which options are available depends on the toolkit used.
+`!options` is a special group that components can have. Hiding/unhiding layers or renaming text layers in this group affect how this component is converted to native. Which options are available depends on the toolkit used. `!options` groups are provided in some components and you don't need to use this keyword yourself.
 
 For example in a Cocoa window, you can toggle the visibility of window buttons and whether it's resizable and enter text for the window title.
 
