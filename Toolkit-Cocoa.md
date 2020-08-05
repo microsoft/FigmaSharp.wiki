@@ -1,7 +1,7 @@
 # Special controls
 
-Box
-DisclosureView
-TableView
-TabView
-Window
+* Box
+* DisclosureView
+* TableView
+* TabView
+* Window
