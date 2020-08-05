@@ -11,8 +11,8 @@
   * [Updates](Updates)
 
 * Toolkits
-  * [Cocoa](Toolkit:-Cocoa)
-  * [WPF](Toolkit:-WPF)
+  * [Cocoa](Toolkit-Cocoa)
+  * [WPF](Toolkit-WPF)
 
 * Development
   * [Project structure](Project-structure)
