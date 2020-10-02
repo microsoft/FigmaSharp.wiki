@@ -103,7 +103,7 @@ Use the default set of named color styles to customize components that support i
 * `Black`, `White`
 * `System/Red`, `System/Green`, `System/Blue`, `System/Orange`, `System/Yellow`, `System/Brown`, `System/Pink`, `System/Purple`, `System/Teal`, `System/Indigo`, `System/Gray`
 * `Text/Text`, `Text/Label`, `Text/Label Secondary`, `Text/Label Tertiary`, `Text/Label Quaternary`, `Text/Link`, `Text/Placeholder`, `Text/Window Frame`, `Text/MenuItem Selected`, `Text/Control Alternate Selected`, `Text/Header`, `Text/Selected`, `Text/Selected Unemphasized`, `Text/Control`, `Text/Control Selected`, `Text/Control Disabled`
-* `Chrome/Text BG`, `Chrome/Text Selected BG`,  [todo]
+* `Chrome/Text BG`, `Chrome/Text Selected BG`,  `Chrome/Text Selected Unemphasized BG`, `Chrome/Window BG`, `Chrome/Under Page BG`, `Chrome/Control BG`, `Chrome/Content Selected BG`, `Chrome/Content Selected Unemphasized BG`, `Chrome/Content Alternating BG`, `Chrome/Control`, `Chrome/Control Selected`, `Chrome/Control Accent`
 * `Misc/Keyboard Focus Indicator`, `Misc/Find Highlight`
 * `Textfield/Background`, `Textfield/Stroke`
 
