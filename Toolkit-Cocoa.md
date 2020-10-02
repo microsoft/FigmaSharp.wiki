@@ -66,7 +66,7 @@ Resizable: `horizontally` and `vertically`
 
 Accepts content: `Yes`
 
-Notes: The `Fill` and `Stroke` values of the `bg` layer can be changed to a different color styles.
+Notes: The `Fill` and `Stroke` values of the `bg` layer can be changed to a different color style or fixed color value. This is the recommended component for drawing custom layouts.
 
 <br>
 
