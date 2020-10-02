@@ -1,4 +1,4 @@
-# List of toolkits
+# Component libraries
 
 | Toolkit                  | Component library                                                                                                                                                                               | Version | Font family                                  | Maintainer(s)                                                                |
 |:-------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------|:---------------------------------------------|:-----------------------------------------------------------------------------|
@@ -6,10 +6,66 @@
 | macOS Big Sur **WIP**    | [FigmaSharp Toolkit: macOS Big Sur](https://www.figma.com/file/ChZCOXDbsXnyb0luM9mil5/FigmaSharp-Toolkit%3A-Cocoa-2.0.0-%5BDraft%5D?node-id=7%3A1788&viewport=-315%2C1572%2C1.1259030103683472) | 2.0.0   | [SF Pro](https://developer.apple.com/fonts/) | [@hbons](https://github.com/hbons/), [@vancura](https://github.com/vancura/) |
 
 
-# Special controls
+# Color Styles
 
-* Box
-* DisclosureView
-* TableView
-* TabView
-* Window
+* Black
+* White
+
+# Text Styles
+
+* Label
+* Label Disabled
+* Label Small
+* Label Small Disabled
+* Label Large
+* Label/Group
+* Label/Header
+* Label/Link
+* Label/Link Small
+
+
+# Components
+
+* [todo] Alert
+* [Box]()
+  * [Box/Custom]()
+* [Button]()
+  * [Button/Help]()
+  * [Button/RoundRect]()
+  * [Button/Symbol]()
+* [CheckBox]()
+* [ColorWell]()
+* [ComboBox]()
+* [todo] DisclosureView
+* [Label]()
+  * [Label/Group]()
+  * [Label/Secondary]()
+  * [Label/Header]()
+* [Radio]()
+* [PopUpButton]()
+  * [PopUpButton/PullDown]()
+* [ProgressIndicator]()
+  * [ProgressIndicator/Bar]()
+  * [ProgressIndicator/Circular]()
+* Slider
+  * [Slider/Circular]()
+  * [Slider/Linear/Vertical]()
+  * [Slider/Linear/Horizontal]()
+* [SearchField]()
+* [SegmentedControl]()
+* Separator
+  * [Separator/Horizontal]()
+  * [Separator/Vertical]()
+* [Switch]()
+* [TextField]()
+* [TextView]()
+* [TableView]()
+* [todo] TabView
+* [Window]()
+  * [todo] Window/Sheet
+  * [todo] Window/Popover
+
+## ColorWell
+In toolkit: 1.0
+Resizable: horizontal|vertical
+
