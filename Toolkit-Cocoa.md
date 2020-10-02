@@ -66,7 +66,7 @@ Resizable: `horizontally` and `vertically`
 
 Accepts content: `Yes`
 
-Notes: The `Fill` and `Stroke` values of the `bg` layer can be changed to a different color style or fixed color value. This is the recommended component for drawing custom layouts.
+**Notes:** The `Fill` and `Stroke` values of the `bg` layer can be changed to a different color style or fixed color value. This is the recommended component for drawing custom layouts.
 
 <br>
 
@@ -78,7 +78,7 @@ Resizable: `horizontally` and `vertically`
 
 Accepts content: `No`
 
-Notes: The `Fill` of the `Value` layer can be changed to a different color style. This color style will be the default value for the ColorWell control.
+**Notes:** The `Fill` of the `Value` layer can be changed to a different color style. This color style will be the default value for the ColorWell control.
 
 <br>
 
@@ -90,7 +90,7 @@ Resizable: `horizontally`
 
 Accepts content: `No`
 
-Notes: Radios placed inside the same group will be considered related. The text style of the `Title` layer can be changed to a different text style. The `Title` layer may also be left empty or hidden.
+**Notes:** Radios placed inside the same group will be considered related (only one of them can be selected at a time). The text style of the `Title` layer can be changed to a different text style. The `Title` layer may also be left empty or hidden.
 
 <br>
 
