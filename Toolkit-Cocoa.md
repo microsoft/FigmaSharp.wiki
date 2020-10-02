@@ -1,30 +1,21 @@
-# Component libraries
+# Index
+* [Component libraries]()
+* [Components]()
+* [Color styles]()
+* [Text styles]()
+
+<br>
+
+## Component libraries
 
 | Toolkit                  | Component library                                                                                                                                                                               | Version | Font family                                  | Maintainer(s)                                                                |
 |:-------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------|:---------------------------------------------|:-----------------------------------------------------------------------------|
 | macOS Catalina           | [FigmaSharp Toolkit: macOS Catalina](https://www.figma.com/file/5SVdjJZQpzfhXjQLIyx2vr/FigmaSharp-Toolkit%3A-Cocoa-1.2.0?node-id=1941%3A4029&viewport=807%2C235%2C1.2146767377853394)           | 1.2.0   | [SF Pro](https://developer.apple.com/fonts/) | [@hbons](https://github.com/hbons/), [@vancura](https://github.com/vancura/) |
 | macOS Big Sur **WIP**    | [FigmaSharp Toolkit: macOS Big Sur](https://www.figma.com/file/ChZCOXDbsXnyb0luM9mil5/FigmaSharp-Toolkit%3A-Cocoa-2.0.0-%5BDraft%5D?node-id=7%3A1788&viewport=-315%2C1572%2C1.1259030103683472) | 2.0.0   | [SF Pro](https://developer.apple.com/fonts/) | [@hbons](https://github.com/hbons/), [@vancura](https://github.com/vancura/) |
 
+<br>
 
-# Color Styles
-
-* Black
-* White
-
-# Text Styles
-
-* Label
-* Label Disabled
-* Label Small
-* Label Small Disabled
-* Label Large
-* Label/Group
-* Label/Header
-* Label/Link
-* Label/Link Small
-
-
-# Components
+## Components
 
 * [todo] Alert
 * [Box]()
@@ -65,7 +56,33 @@
   * [todo] Window/Sheet
   * [todo] Window/Popover
 
-## ColorWell
-In toolkit: 1.0
-Resizable: horizontal|vertical
+<br>
 
+### ColorWell
+
+Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+
+Resizable: `horizontally` and `vertically`
+
+Notes:
+
+<br>
+
+## Color styles
+
+* Black
+* White
+
+<br>
+
+## Text styles
+
+* Label
+* Label Disabled
+* Label Small
+* Label Small Disabled
+* Label Large
+* Label/Group
+* Label/Header
+* Label/Link
+* Label/Link Small
