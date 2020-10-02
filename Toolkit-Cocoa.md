@@ -58,13 +58,39 @@
 
 <br>
 
+### Box/Custom
+
+Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+
+Resizable: `horizontally` and `vertically`
+
+Accepts content: `Yes`
+
+Notes: The `Fill` and `Stroke` values of the `bg` layer can be changed to a different color styles.
+
+<br>
+
 ### ColorWell
 
 Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
 
 Resizable: `horizontally` and `vertically`
 
-Notes:
+Accepts content: `No`
+
+Notes: The `Fill` of the `Value` layer can be changed to a different color style. This color style will be the default value for the ColorWell control.
+
+<br>
+
+### Radio
+
+Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+
+Resizable: `horizontally`
+
+Accepts content: `No`
+
+Notes: Radios placed inside the same group will be considered related. The text style of the `Title` layer can be changed to a different text style. The `Title` layer may also be emptied or hidden.
 
 <br>
 
