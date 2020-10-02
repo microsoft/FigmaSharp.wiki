@@ -4,6 +4,7 @@
 * [Color styles]()
 * [Text styles]()
 
+
 <br>
 
 ## Component libraries
@@ -96,8 +97,14 @@ Accepts content: `No`
 
 ## Color styles
 
-* Black
-* White
+Use the default set of named color styles to customize components that support it. These color styles are converted to the `NSColor` with the same name. By keeping to the named color styles a layout benefits from automatic theming by macOS.
+
+* `Black`, `White`
+* `System/Red`, `System/Green`, `System/Blue`, `System/Orange`, `System/Yellow`, `System/Brown`, `System/Pink`, `System/Purple`, `System/Teal`, `System/Indigo`, `System/Gray`
+* `Text/Text`, `Text/Label`, `Text/Label Secondary`, [todo]
+* `Chrome/Text BG`, `Chrome/Text Selected BG`,  [todo]
+* `Misc/Keyboard Focus Indicator`, `Misc/Find Highlight`
+* `Textfield/Background`, `Textfield/Stroke`
 
 <br>
 
