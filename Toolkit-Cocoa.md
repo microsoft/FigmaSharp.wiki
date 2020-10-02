@@ -3,6 +3,7 @@
 * [Components]()
 * [Color styles]()
 * [Text styles]()
+* [Other]()
 
 
 <br>
@@ -119,3 +120,9 @@ Use the default set of named color styles to customize components that support i
 * Label/Header
 * Label/Link
 * Label/Link Small
+
+<br>
+
+## Other
+
+Groups or frames with an AutoLayout are converted to `NSStackView`.
