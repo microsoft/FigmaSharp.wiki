@@ -465,4 +465,5 @@ Use the default set of named color styles to customize components that support i
 
 ## Other
 
+Groups or frames are converted to `NSView`.<br>
 Groups or frames with an AutoLayout are converted to `NSStackView`.
