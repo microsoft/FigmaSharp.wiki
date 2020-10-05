@@ -343,13 +343,10 @@ Accepts content: `No`
 
 ### 🔷 Stepper
 
-Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
-
-Resizable: `horizontally` and `vertically`
-
+Resizable: `No`
 Accepts content: `No`
 
-**Notes:**
+Introduced in macOS `10.10` and in FigmaSharp `1.0`
 
 <br>
 
