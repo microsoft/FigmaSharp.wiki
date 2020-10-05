@@ -148,13 +148,7 @@ Accepts content: `No`
 
 ### 🔷 DiscosureView
 
-Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
-
-Resizable: `horizontally` and `vertically`
-
-Accepts content: `No`
-
-**Notes:**
+[todo]
 
 <br>
 
