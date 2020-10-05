@@ -444,7 +444,7 @@ Groups or frames with an AutoLayout are converted to a [`StackView`](https://dev
 
 ## Color styles
 
-Use the default set of named color styles to customize components that support it, such as `🔷 Label`, `🔷 Box/Custom`, and `🔷 Button/Symbol`. These color styles are converted to the `NSColor` with the same name. By keeping to the named color styles a layout benefits from automatic theming by macOS.
+Use the default set of named color styles to customize components that support it, such as [`🔷 Label`](), [`🔷 Box/Custom`](), and [`🔷 Button/Symbol`](). These color styles are converted to the `NSColor` with the same name. By keeping to the named color styles a layout benefits from automatic theming by macOS.
 
 * `Black`, `White`
 
