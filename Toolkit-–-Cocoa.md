@@ -19,6 +19,8 @@
 
 ## Components
 
+When a component is described as "accepting content" it means that it can be used together with the `!content` keyword to place other components inside of it.
+
 Layer names inside components using _Sentence Case_ have functional meaning. Changes made to these layers will affect how the component is converted. Layer names using _lower case_ are decorative.
 
 * [todo] Alert
