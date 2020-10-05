@@ -414,10 +414,12 @@ Accepts content: `No`
 
 ### 🔷 Window
 
+[close], [min], [max], [title], [resize]
+
 Resizable: `horizontally` and `vertically`<br>
 Accepts content: `Yes`
 
-Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+Introduced in macOS `10.10` and in FigmaSharp `1.0`
 
 <br>
 
