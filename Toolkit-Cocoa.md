@@ -82,7 +82,7 @@ See `🔷 Button`.
 
 Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
 
-Resizable: `N/A`
+Resizable: `No`
 
 Accepts content: `No`
 
