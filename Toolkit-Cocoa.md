@@ -60,6 +60,36 @@
 
 <br>
 
+### 🔷 Button
+
+Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+
+Resizable: `horizontally`
+
+Accepts content: `No`
+
+**Notes:** Set the button's state by unhiding the appropriate `State:` layer group. The `Title` text layer can be changed.
+
+<br>
+
+### 🔷 Button/RoundRect
+
+See `🔷 Button`.
+
+<br>
+
+### 🔷 Button/Help
+
+Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+
+Resizable: `N/A`
+
+Accepts content: `No`
+
+**Notes:** Set the button's state by unhiding the appropriate `State:` layer group. The text layer of this button cannot be changed.
+
+<br>
+
 ### 🔷 Box/Custom
 
 Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
@@ -68,7 +98,7 @@ Resizable: `horizontally` and `vertically`
 
 Accepts content: `Yes`
 
-**Notes:** The `Fill` and `Stroke` values of the `bg` layer can be changed to a different color style or fixed color value. This is the recommended component for drawing custom layouts.
+**Notes:** This is the recommended component for drawing custom layouts. The `Fill` and `Stroke` values of the `bg` layer can be changed to a different color style or fixed color value.
 
 <br>
 
