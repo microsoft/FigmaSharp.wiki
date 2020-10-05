@@ -1,10 +1,9 @@
 # Index
 * [Component libraries]()
 * [Components]()
+* [Groups]()
 * [Color styles]()
 * [Text styles]()
-* [Other]()
-
 
 <br>
 
@@ -434,6 +433,13 @@ See `🔷 Window`.
 
 <br>
 
+## Groups
+
+Groups or frames are converted to `NSView`.<br>
+Groups or frames with an AutoLayout are converted to `NSStackView`.
+
+<br>
+
 ## Color styles
 
 Use the default set of named color styles to customize components that support it, such as `🔷 Label`, `🔷 Box/Custom`, and `🔷 Button/Symbol`. These color styles are converted to the `NSColor` with the same name. By keeping to the named color styles a layout benefits from automatic theming by macOS.
@@ -465,8 +471,3 @@ Use the default set of named color styles to customize components that support i
 * Label/Link Small
 
 <br>
-
-## Other
-
-Groups or frames are converted to `NSView`.<br>
-Groups or frames with an AutoLayout are converted to `NSStackView`.
