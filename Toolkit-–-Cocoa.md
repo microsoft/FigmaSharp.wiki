@@ -165,7 +165,7 @@ Accepts content: `No`
 
 See `🔷 Button`.
 
-**Notes:** The color of the `Title` layer can be changed to a different color style  or fixed color value. The font style of this of component is fixed.
+**Notes:** The color of the `Title` layer can be changed to a different color style or fixed color value. The font style of this of component is fixed.
 
 
 <br>
@@ -187,17 +187,49 @@ See `🔷 Button`.
 
 ### 🔷 PopUpButton
 
+Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+
+Resizable: `horizontally` and `vertically`
+
+Accepts content: `No`
+
+**Notes:**
+
 <br>
 
 ### 🔷 PopUpButton/PullDown
+
+Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+
+Resizable: `horizontally` and `vertically`
+
+Accepts content: `No`
+
+**Notes:**
 
 <br>
 
 ### 🔷 ProgressIndicator/Bar
 
+Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+
+Resizable: `horizontally` and `vertically`
+
+Accepts content: `No`
+
+**Notes:**
+
 <br>
 
 ### 🔷 ProgressIndicator/Circular
+
+Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+
+Resizable: `horizontally` and `vertically`
+
+Accepts content: `No`
+
+**Notes:**
 
 <br>
 
@@ -215,34 +247,97 @@ Accepts content: `No`
 
 ### 🔷 Slider/Circular
 
+Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+
+Resizable: `horizontally` and `vertically`
+
+Accepts content: `No`
+
+**Notes:**
+
 <br>
 
 ### 🔷 Slider/Linear/Vertical
+
+Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+
+Resizable: `horizontally` and `vertically`
+
+Accepts content: `No`
+
+**Notes:**
 
 <br>
 
 ### 🔷 Slider/Linear/Horizontal
 
+Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+
+Resizable: `horizontally` and `vertically`
+
+Accepts content: `No`
+
+**Notes:**
+
 <br>
 
-
 ### 🔷 SearchField
+
+Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+
+Resizable: `horizontally` and `vertically`
+
+Accepts content: `No`
+
+**Notes:**
 
 <br>
 
 ### 🔷 SegmentedControl
 
+Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+
+Resizable: `horizontally` and `vertically`
+
+Accepts content: `No`
+
+**Notes:**
+
 <br>
 
 ### 🔷 Separator/Horizontal
+
+Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+
+Resizable: `horizontally` and `vertically`
+
+Accepts content: `No`
+
+**Notes:**
 
 <br>
 
 ### 🔷 Separator/Vertical
 
+Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+
+Resizable: `horizontally` and `vertically`
+
+Accepts content: `No`
+
+**Notes:**
+
 <br>
 
 ### 🔷 Stepper
+
+Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+
+Resizable: `horizontally` and `vertically`
+
+Accepts content: `No`
+
+**Notes:**
 
 <br>
 
