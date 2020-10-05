@@ -435,8 +435,8 @@ See `🔷 Window`.
 
 ## Groups
 
-Groups or frames are converted to a `[View](https://developer.apple.com/documentation/appkit/nsview)`.<br>
-Groups or frames with an AutoLayout are converted to a `[StackView](https://developer.apple.com/documentation/appkit/nsstackview)`.
+Groups or frames are converted to a [`View`](https://developer.apple.com/documentation/appkit/nsview).<br>
+Groups or frames with an AutoLayout are converted to a [`StackView`](https://developer.apple.com/documentation/appkit/nsstackview).
 
 <br>
 
