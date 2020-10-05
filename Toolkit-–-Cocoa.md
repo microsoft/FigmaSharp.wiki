@@ -343,33 +343,97 @@ Accepts content: `No`
 
 ### 🔷 Switch
 
+Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+
+Resizable: `horizontally` and `vertically`
+
+Accepts content: `No`
+
+**Notes:**
+
 <br>
 
 ### 🔷 TextField
+
+Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+
+Resizable: `horizontally` and `vertically`
+
+Accepts content: `No`
+
+**Notes:**
 
 <br>
 
 ### 🔷 TextView
 
+Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+
+Resizable: `horizontally` and `vertically`
+
+Accepts content: `No`
+
+**Notes:**
+
 <br>
 
 ### 🔷 TableView
+
+Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+
+Resizable: `horizontally` and `vertically`
+
+Accepts content: `No`
+
+**Notes:**
 
 <br>
 
 ### 🔷 TabView
 
+Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+
+Resizable: `horizontally` and `vertically`
+
+Accepts content: `No`
+
+**Notes:**
+
 <br>
 
 ### 🔷 Window
+
+Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+
+Resizable: `horizontally` and `vertically`
+
+Accepts content: `No`
+
+**Notes:**
 
 <br>
 
 ### 🔷 Window/Sheet
 
+Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+
+Resizable: `horizontally` and `vertically`
+
+Accepts content: `No`
+
+**Notes:**
+
 <br>
 
 ### 🔷 Window/Popover
+
+Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+
+Resizable: `horizontally` and `vertically`
+
+Accepts content: `No`
+
+**Notes:**
 
 <br>
 
