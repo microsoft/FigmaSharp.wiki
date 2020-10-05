@@ -49,6 +49,7 @@
 * Separator
   * [Separator/Horizontal]()
   * [Separator/Vertical]()
+* [Stepper]()
 * [Switch]()
 * [TextField]()
 * [TextView]()
@@ -206,6 +207,10 @@ Accepts content: `No`
 <br>
 
 ### 🔷 Separator/Vertical
+
+<br>
+
+### 🔷 Stepper
 
 <br>
 
