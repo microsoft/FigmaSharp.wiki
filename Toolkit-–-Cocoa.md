@@ -103,10 +103,6 @@ Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
 
 <br>
 
-### 🔷 Button/RoundRect
-
-See `🔷 Button`.
-
 <br>
 
 ### 🔷 Button/Help
@@ -117,6 +113,12 @@ Resizable: `No`<br>
 Accepts content: `No`
 
 Introduced in macOS `10.10` and in FigmaSharp `1.0`
+
+<br>
+
+### 🔷 Button/RoundRect
+
+See `🔷 Button`.
 
 <br>
 
