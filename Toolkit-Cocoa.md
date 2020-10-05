@@ -19,6 +19,8 @@
 
 ## Components
 
+Layer names inside components using _Sentence Case_ have functional meaning. Changes made to these layers will affect how the component is converted. Layer names using _lower case_ are decorative.
+
 * [todo] Alert
 * [Box]()
   * [Box/Custom]()
