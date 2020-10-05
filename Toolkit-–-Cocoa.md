@@ -65,10 +65,7 @@ Layer names inside components using _Sentence Case_ have functional meaning. Cha
 
 ### 🔷 Alert
 
-Resizable: `horizontally` and `vertically`<br>
-Accepts content: `No`
-
-Introduced in macOS `10.10` and in FigmaSharp `1.0`
+[todo]
 
 <br>
 
@@ -415,37 +412,22 @@ Accepts content: `No`
 
 ### 🔷 Window
 
+Resizable: `horizontally` and `vertically`<br>
+Accepts content: `Yes`
+
 Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
-
-Resizable: `horizontally` and `vertically`
-
-Accepts content: `No`
-
-**Notes:**
 
 <br>
 
 ### 🔷 Window/Sheet
 
-Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
-
-Resizable: `horizontally` and `vertically`
-
-Accepts content: `No`
-
-**Notes:**
+See `🔷 Window`.
 
 <br>
 
 ### 🔷 Window/Popover
 
-Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
-
-Resizable: `horizontally` and `vertically`
-
-Accepts content: `No`
-
-**Notes:**
+See `🔷 Window`.
 
 <br>
 
