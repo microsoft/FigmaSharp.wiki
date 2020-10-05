@@ -60,6 +60,30 @@
 
 <br>
 
+### 🔷 Box
+
+Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+
+Resizable: `horizontally` and `vertically`
+
+Accepts content: `Yes`
+
+**Notes:** This component can be used for grouping components or as decoration. The `Title` text layer can be changed or hidden.
+
+<br>
+
+### 🔷 Box/Custom
+
+Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+
+Resizable: `horizontally` and `vertically`
+
+Accepts content: `Yes`
+
+**Notes:** This is the recommended component for drawing custom layouts. The `Fill` and `Stroke` values of the `bg` layer can be changed to a different color style or fixed color value.
+
+<br>
+
 ### 🔷 Button
 
 Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
@@ -87,18 +111,6 @@ Resizable: `No`
 Accepts content: `No`
 
 **Notes:** Set the button's state by unhiding the appropriate `State:` layer group. The text layer of this button cannot be changed.
-
-<br>
-
-### 🔷 Box/Custom
-
-Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
-
-Resizable: `horizontally` and `vertically`
-
-Accepts content: `Yes`
-
-**Notes:** This is the recommended component for drawing custom layouts. The `Fill` and `Stroke` values of the `bg` layer can be changed to a different color style or fixed color value.
 
 <br>
 
