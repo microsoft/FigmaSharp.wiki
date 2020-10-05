@@ -364,23 +364,24 @@ Accepts content: `No`
 
 ### 🔷 TextField
 
-Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+`Title`, `Placeholder`, `Password`
 
-Resizable: `horizontally` and `vertically`
-
+Resizable: `horizontally`<br>
 Accepts content: `No`
 
-**Notes:**
+Introduced in macOS `10.10` and in FigmaSharp `1.0`
 
 <br>
 
 ### 🔷 TextView
 
-Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+`Text`
 
-Resizable: `horizontally` and `vertically`
-
+Resizable: `horizontally` and `vertically`<br>
 Accepts content: `No`
+
+Introduced in macOS `10.10` and in FigmaSharp `1.0`
+
 
 **Notes:**
 
