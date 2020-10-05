@@ -183,6 +183,8 @@ Accepts content: `No`
 
 **Notes:** Radios placed inside the same group will be considered related (only one of them can be selected at a time). The text style of the `Title` layer can be changed to a different text style. The `Title` layer may also be left empty or hidden.
 
+<br>
+
 ### 🔷 Slider/Circular
 
 <br>
