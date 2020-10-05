@@ -122,9 +122,9 @@ See `🔷 Button`.
 
 ### 🔷 Button/Symbol
 
-Use this component when you need a clickable icon. Change the `Symbol` text layer to a symbol from Apple's [SF Symbols app](https://developer.apple.com/sf-symbols/). The font style and color style of this layer can also be changed.
+Use this component when you need a clickable icon. Change the `Symbol` text layer to a symbol from Apple's [SF Symbols](https://developer.apple.com/sf-symbols/) app. The font style and color style of this layer can also be changed.
 
-Resizable: `No`<br>
+Resizable: `horizontally` and `vertically`<br>
 Accepts content: `No`
 
 Introduced in macOS `10.10` and in FigmaSharp `1.0`
