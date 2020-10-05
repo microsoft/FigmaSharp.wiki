@@ -103,8 +103,6 @@ Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
 
 <br>
 
-<br>
-
 ### 🔷 Button/Help
 
 Set the button's state by unhiding the appropriate `State:` layer group. The text layer of this button cannot be changed.
@@ -119,6 +117,17 @@ Introduced in macOS `10.10` and in FigmaSharp `1.0`
 ### 🔷 Button/RoundRect
 
 See `🔷 Button`.
+
+<br>
+
+### 🔷 Button/Symbol
+
+Use this component when you need a clickable icon. Change the `Symbol` text layer to a symbol from Apple's [SF Symbols app](https://developer.apple.com/sf-symbols/). The font style and color style of this layer can also be changed.
+
+Resizable: `No`<br>
+Accepts content: `No`
+
+Introduced in macOS `10.10` and in FigmaSharp `1.0`
 
 <br>
 
