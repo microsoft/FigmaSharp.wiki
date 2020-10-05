@@ -60,6 +60,10 @@
 
 <br>
 
+### 🔷 Alert
+
+<br>
+
 ### 🔷 Box
 
 Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
@@ -126,6 +130,46 @@ Accepts content: `No`
 
 <br>
 
+### 🔷 ComboBox
+
+<br>
+
+### 🔷 DiscosureView
+
+<br>
+
+### 🔷 Label
+
+<br>
+
+### 🔷 Label/Group
+
+<br>
+
+### 🔷 Label/Header
+
+<br>
+
+### 🔷 Label/Secondary
+
+<br>
+
+### 🔷 PopUpButton
+
+<br>
+
+### 🔷 PopUpButton/PullDown
+
+<br>
+
+### 🔷 ProgressIndicator/Bar
+
+<br>
+
+### 🔷 ProgressIndicator/Circular
+
+<br>
+
 ### 🔷 Radio
 
 Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
@@ -135,6 +179,65 @@ Resizable: `horizontally`
 Accepts content: `No`
 
 **Notes:** Radios placed inside the same group will be considered related (only one of them can be selected at a time). The text style of the `Title` layer can be changed to a different text style. The `Title` layer may also be left empty or hidden.
+
+### 🔷 Slider/Circular
+
+<br>
+
+### 🔷 Slider/Linear/Vertical
+
+<br>
+
+### 🔷 Slider/Linear/Horizontal
+
+<br>
+
+
+### 🔷 SearchField
+
+<br>
+
+### 🔷 SegmentedControl
+
+<br>
+
+### 🔷 Separator/Horizontal
+
+<br>
+
+### 🔷 Separator/Vertical
+
+<br>
+
+### 🔷 Switch
+
+<br>
+
+### 🔷 TextField
+
+<br>
+
+### 🔷 TextView
+
+<br>
+
+### 🔷 TableView
+
+<br>
+
+### 🔷 TabView
+
+<br>
+
+### 🔷 Window
+
+<br>
+
+### 🔷 Window/Sheet
+
+<br>
+
+### 🔷 Window/Popover
 
 <br>
 
