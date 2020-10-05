@@ -65,29 +65,33 @@ Layer names inside components using _Sentence Case_ have functional meaning. Cha
 
 ### 🔷 Alert
 
+Resizable: `horizontally` and `vertically`<br>
+Accepts content: `No`
+
+Introduced in macOS `10.10` and in FigmaSharp `1.0`
+
 <br>
 
 ### 🔷 Box
 
+This component can be used for grouping components or as decoration. The `Title` text layer can be changed or hidden.
+
+**Resizable:** `horizontally` and `vertically`<br>
+**Accepts content:** `Yes`
+
 Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
-
-Resizable: `horizontally` and `vertically`
-
-Accepts content: `Yes`
-
-**Notes:** This component can be used for grouping components or as decoration. The `Title` text layer can be changed or hidden.
 
 <br>
 
 ### 🔷 Box/Custom
 
-Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+This is the recommended component for drawing custom layouts. The `Fill` and `Stroke` values of the `bg` layer can be changed to a different color style or fixed color value.
 
-Resizable: `horizontally` and `vertically`
-
+Resizable: `horizontally` and `vertically`<br>
 Accepts content: `Yes`
 
-**Notes:** This is the recommended component for drawing custom layouts. The `Fill` and `Stroke` values of the `bg` layer can be changed to a different color style or fixed color value.
+Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+
 
 <br>
 
@@ -146,6 +150,14 @@ Accepts content: `No`
 <br>
 
 ### 🔷 DiscosureView
+
+Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+
+Resizable: `horizontally` and `vertically`
+
+Accepts content: `No`
+
+**Notes:**
 
 <br>
 
