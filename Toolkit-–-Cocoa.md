@@ -135,6 +135,14 @@ Accepts content: `No`
 
 ### 🔷 ComboBox
 
+Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+
+Resizable: `horizontally`
+
+Accepts content: `No`
+
+**Notes:** The `Title` text layer can be changed.
+
 <br>
 
 ### 🔷 DiscosureView
@@ -143,17 +151,37 @@ Accepts content: `No`
 
 ### 🔷 Label
 
+Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+
+Resizable: `horizontally` and `vertically`
+
+Accepts content: `No`
+
+**Notes:** The text style of the `Title` layer can be changed to a different text style. The `Title` layer may also be left empty or hidden.
+
 <br>
 
 ### 🔷 Label/Group
+
+See `🔷 Button`.
+
+**Notes:** The color of the `Title` layer can be changed to a different color style  or fixed color value. The font style of this of component is fixed.
+
 
 <br>
 
 ### 🔷 Label/Header
 
+See `🔷 Button/Group`.
+
+
 <br>
 
 ### 🔷 Label/Secondary
+
+See `🔷 Button`.
+
+**Notes:** The font and color styles of this component are fixed.
 
 <br>
 
