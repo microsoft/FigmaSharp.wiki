@@ -94,13 +94,12 @@ Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
 
 ### 🔷 Button
 
-Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+Set the button's state by unhiding the appropriate `State:` layer group. The `Title` text layer can be changed.
 
-Resizable: `horizontally`
-
+Resizable: `horizontally`<br>
 Accepts content: `No`
 
-**Notes:** Set the button's state by unhiding the appropriate `State:` layer group. The `Title` text layer can be changed.
+Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
 
 <br>
 
@@ -112,13 +111,12 @@ See `🔷 Button`.
 
 ### 🔷 Button/Help
 
-Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+Set the button's state by unhiding the appropriate `State:` layer group. The text layer of this button cannot be changed.
 
-Resizable: `No`
-
+Resizable: `No`<br>
 Accepts content: `No`
 
-**Notes:** Set the button's state by unhiding the appropriate `State:` layer group. The text layer of this button cannot be changed.
+Introduced in macOS `10.10` and in FigmaSharp `1.0`
 
 <br>
 
