@@ -170,7 +170,7 @@ Accepts content: `No`
 
 ### 🔷 Label/Group, 🔷 Label/Header
 
-See `🔷 Button`.
+See `🔷 Label`.
 
 **Notes:** The color of the `Title` layer can be changed to a different color style or fixed color value. The font style of this of component is fixed.
 
