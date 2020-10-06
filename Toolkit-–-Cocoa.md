@@ -93,7 +93,7 @@ Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
 
 <br>
 
-### 🔷 Button
+### 🔷 Button, 🔷 Button/RoundRect
 
 Set the button's state by unhiding the appropriate `State:` layer group. The `Title` text layer can be changed.
 
@@ -112,12 +112,6 @@ Resizable: `No`<br>
 Accepts content: `No`
 
 Introduced in macOS `10.10` and in FigmaSharp `1.0`
-
-<br>
-
-### 🔷 Button/RoundRect
-
-See `🔷 Button`.
 
 <br>
 
@@ -174,25 +168,17 @@ Accepts content: `No`
 
 <br>
 
-### 🔷 Label/Group
+### 🔷 Label/Group, 🔷 Label/Header
 
 See `🔷 Button`.
 
 **Notes:** The color of the `Title` layer can be changed to a different color style or fixed color value. The font style of this of component is fixed.
 
-
-<br>
-
-### 🔷 Label/Header
-
-See `🔷 Button/Group`.
-
-
 <br>
 
 ### 🔷 Label/Secondary
 
-See `🔷 Button`.
+See `🔷 Label`.
 
 **Notes:** The font and color styles of this component are fixed.
 
@@ -270,25 +256,19 @@ Accepts content: `No`
 
 ### 🔷 Slider/Linear/Vertical
 
-Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
-
 Resizable: `horizontally` and `vertically`
-
 Accepts content: `No`
 
-**Notes:**
+Introduced in macOS `10.10` and in FigmaSharp `1.0`
 
 <br>
 
 ### 🔷 Slider/Linear/Horizontal
 
-Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
-
 Resizable: `horizontally` and `vertically`
-
 Accepts content: `No`
 
-**Notes:**
+Introduced in macOS `10.10` and in FigmaSharp `1.0`
 
 <br>
 
