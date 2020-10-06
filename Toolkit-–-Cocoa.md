@@ -77,7 +77,7 @@ This component can be used for grouping components or as decoration. The `Title`
 **Resizable:** `horizontally` and `vertically`<br>
 **Accepts content:** `Yes`
 
-Introduced in macOS `10.10` and in FigmaSharp `1.0`
+Introduced in FigmaSharp `1.0`
 
 <br>
 
@@ -88,7 +88,7 @@ This is the recommended component for drawing custom layouts. The `Fill` and `St
 Resizable: `horizontally` and `vertically`<br>
 Accepts content: `Yes`
 
-Introduced in macOS `10.10` and in FigmaSharp `1.0`
+Introduced in FigmaSharp `1.0`
 
 
 <br>
@@ -100,7 +100,7 @@ Set the button's state by unhiding the appropriate `State:` layer group. The `Ti
 Resizable: `horizontally`<br>
 Accepts content: `No`
 
-Introduced in macOS `10.10` and in FigmaSharp `1.0`
+Introduced in FigmaSharp `1.0`
 
 <br>
 
@@ -111,7 +111,7 @@ Set the button's state by unhiding the appropriate `State:` layer group. The tex
 Resizable: `No`<br>
 Accepts content: `No`
 
-Introduced in macOS `10.10` and in FigmaSharp `1.0`
+Introduced in FigmaSharp `1.0`
 
 <br>
 
@@ -122,7 +122,7 @@ Use this component when you need a clickable icon. Change the `Symbol` text laye
 Resizable: `horizontally` and `vertically`<br>
 Accepts content: `No`
 
-Introduced in macOS `10.10` and in FigmaSharp `1.0`
+Introduced in FigmaSharp `1.0`
 
 <br>
 
@@ -133,7 +133,7 @@ The `Fill` of the `Value` layer can be changed to a different color style. This 
 Resizable: `horizontally` and `vertically`<br>
 Accepts content: `No`
 
-Introduced in macOS `10.10` and in FigmaSharp `1.0`
+Introduced in FigmaSharp `1.0`
 
 <br>
 
@@ -144,7 +144,7 @@ The `Title` text layer can be changed.
 Resizable: `horizontally`<br>
 Accepts content: `No`
 
-Introduced in macOS `10.10` and in FigmaSharp `1.0`
+Introduced in FigmaSharp `1.0`
 
 <br>
 
@@ -161,7 +161,7 @@ The text style of the `Title` layer can be changed to a different text style. Th
 Resizable: `horizontally` and `vertically`<br>
 Accepts content: `No`
 
-Introduced in macOS `10.10` and in FigmaSharp `1.0`
+Introduced in FigmaSharp `1.0`
 
 <br>
 
@@ -186,7 +186,7 @@ See `🔷 Label`.
 Resizable: `horizontally` and `vertically`<br>
 Accepts content: `No`
 
-Introduced in macOS `10.10` and in FigmaSharp `1.0`
+Introduced in FigmaSharp `1.0`
 
 <br>
 
@@ -195,7 +195,7 @@ Introduced in macOS `10.10` and in FigmaSharp `1.0`
 Resizable: `horizontally` and `vertically`<br>
 Accepts content: `No`
 
-Introduced in macOS `10.10` and in FigmaSharp `1.0`
+Introduced in FigmaSharp `1.0`
 
 <br>
 
@@ -206,7 +206,7 @@ The `Style: Determinate` or `Style: Indeterminate` can be unhidden to set the re
 Resizable: `horizontally`<br>
 Accepts content: `No`
 
-Introduced in macOS `10.10` and in FigmaSharp `1.0`
+Introduced in FigmaSharp `1.0`
 
 <br>
 
@@ -217,7 +217,7 @@ The `Style: Determinate` or `Style: Indeterminate` can be unhidden to set the re
 Resizable: `horizontally` and `vertically`<br>
 Accepts content: `No`
 
-Introduced in macOS `10.10` and in FigmaSharp `1.0`
+Introduced in FigmaSharp `1.0`
 
 <br>
 
@@ -228,7 +228,7 @@ Radios placed inside the same group will be considered related (only one of them
 Resizable: `horizontally`<br>
 Accepts content: `No`
 
-Introduced in macOS `10.10` and in FigmaSharp `1.0`
+Introduced in FigmaSharp `1.0`
 
 <br>
 
@@ -237,7 +237,7 @@ Introduced in macOS `10.10` and in FigmaSharp `1.0`
 Resizable: `horizontally` and `vertically`<br>
 Accepts content: `No`
 
-Introduced in macOS `10.10` and in FigmaSharp `1.0`
+Introduced in FigmaSharp `1.0`
 
 <br>
 
@@ -246,7 +246,7 @@ Introduced in macOS `10.10` and in FigmaSharp `1.0`
 Resizable: `horizontally` and `vertically`<br>
 Accepts content: `No`
 
-Introduced in macOS `10.10` and in FigmaSharp `1.0`
+Introduced in FigmaSharp `1.0`
 
 <br>
 
@@ -255,7 +255,7 @@ Introduced in macOS `10.10` and in FigmaSharp `1.0`
 Resizable: `horizontally` and `vertically`<br>
 Accepts content: `No`
 
-Introduced in macOS `10.10` and in FigmaSharp `1.0`
+Introduced in FigmaSharp `1.0`
 
 <br>
 
@@ -264,7 +264,7 @@ Introduced in macOS `10.10` and in FigmaSharp `1.0`
 Resizable: `horizontally` and `vertically`<br>
 Accepts content: `No`
 
-Introduced in macOS `10.10` and in FigmaSharp `1.0`
+Introduced in FigmaSharp `1.0`
 
 <br>
 
@@ -273,7 +273,7 @@ Introduced in macOS `10.10` and in FigmaSharp `1.0`
 Resizable: `horizontally` and `vertically`<br>
 Accepts content: `No`
 
-Introduced in macOS `10.10` and in FigmaSharp `1.0`
+Introduced in FigmaSharp `1.0`
 
 <br>
 
@@ -282,7 +282,7 @@ Introduced in macOS `10.10` and in FigmaSharp `1.0`
 Resizable: `horizontally` and `vertically`<br>
 Accepts content: `No`
 
-Introduced in macOS `10.10` and in FigmaSharp `1.0`
+Introduced in FigmaSharp `1.0`
 
 <br>
 
@@ -291,7 +291,7 @@ Introduced in macOS `10.10` and in FigmaSharp `1.0`
 Resizable: `horizontally` and `vertically`<br>
 Accepts content: `No`
 
-Introduced in macOS `10.10` and in FigmaSharp `1.0`
+Introduced in FigmaSharp `1.0`
 
 <br>
 
@@ -300,7 +300,7 @@ Introduced in macOS `10.10` and in FigmaSharp `1.0`
 Resizable: `No`<br>
 Accepts content: `No`
 
-Introduced in macOS `10.10` and in FigmaSharp `1.0`
+Introduced in FigmaSharp `1.0`
 
 <br>
 
@@ -309,7 +309,7 @@ Introduced in macOS `10.10` and in FigmaSharp `1.0`
 Resizable: `horizontally` and `vertically`<br>
 Accepts content: `No`
 
-Introduced in macOS `10.10` and in FigmaSharp `1.0`
+Introduced in FigmaSharp `1.0`
 
 <br>
 
@@ -320,7 +320,7 @@ Introduced in macOS `10.10` and in FigmaSharp `1.0`
 Resizable: `horizontally`<br>
 Accepts content: `No`
 
-Introduced in macOS `10.10` and in FigmaSharp `1.0`
+Introduced in FigmaSharp `1.0`
 
 <br>
 
@@ -331,7 +331,7 @@ Introduced in macOS `10.10` and in FigmaSharp `1.0`
 Resizable: `horizontally` and `vertically`<br>
 Accepts content: `No`
 
-Introduced in macOS `10.10` and in FigmaSharp `1.0`
+Introduced in FigmaSharp `1.0`
 
 <br>
 
@@ -346,7 +346,7 @@ Introduced in macOS `10.10` and in FigmaSharp `1.0`
 Resizable: `horizontally` and `vertically`<br>
 Accepts content: `No`
 
-Introduced in macOS `10.10` and in FigmaSharp `1.0`
+Introduced in FigmaSharp `1.0`
 
 <br>
 
@@ -357,7 +357,7 @@ Introduced in macOS `10.10` and in FigmaSharp `1.0`
 Resizable: `horizontally` and `vertically`<br>
 Accepts content: `Yes`
 
-Introduced in macOS `10.10` and in FigmaSharp `1.0`
+Introduced in FigmaSharp `1.0`
 
 <br>
 
