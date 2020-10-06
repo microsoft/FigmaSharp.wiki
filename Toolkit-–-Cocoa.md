@@ -150,7 +150,7 @@ Accepts content: `No`
 
 <br>
 
-### 🔷 DiscosureView
+### 🔷 DisclosureView
 
 [todo]
 
