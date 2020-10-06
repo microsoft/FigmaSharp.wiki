@@ -77,7 +77,7 @@ This component can be used for grouping components or as decoration. The `Title`
 **Resizable:** `horizontally` and `vertically`<br>
 **Accepts content:** `Yes`
 
-Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+Introduced in macOS `10.10` and in FigmaSharp `1.0`
 
 <br>
 
@@ -88,7 +88,7 @@ This is the recommended component for drawing custom layouts. The `Fill` and `St
 Resizable: `horizontally` and `vertically`<br>
 Accepts content: `Yes`
 
-Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+Introduced in macOS `10.10` and in FigmaSharp `1.0`
 
 
 <br>
@@ -100,7 +100,7 @@ Set the button's state by unhiding the appropriate `State:` layer group. The `Ti
 Resizable: `horizontally`<br>
 Accepts content: `No`
 
-Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+Introduced in macOS `10.10` and in FigmaSharp `1.0`
 
 <br>
 
@@ -128,25 +128,23 @@ Introduced in macOS `10.10` and in FigmaSharp `1.0`
 
 ### 🔷 ColorWell
 
-Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+The `Fill` of the `Value` layer can be changed to a different color style. This color style will be the default value for the ColorWell control.
 
-Resizable: `horizontally` and `vertically`
-
+Resizable: `horizontally` and `vertically`<br>
 Accepts content: `No`
 
-**Notes:** The `Fill` of the `Value` layer can be changed to a different color style. This color style will be the default value for the ColorWell control.
+Introduced in macOS `10.10` and in FigmaSharp `1.0`
 
 <br>
 
 ### 🔷 ComboBox
 
-Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+The `Title` text layer can be changed.
 
-Resizable: `horizontally`
-
+Resizable: `horizontally`<br>
 Accepts content: `No`
 
-**Notes:** The `Title` text layer can be changed.
+Introduced in macOS `10.10` and in FigmaSharp `1.0`
 
 <br>
 
@@ -158,13 +156,12 @@ Accepts content: `No`
 
 ### 🔷 Label
 
-Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+The text style of the `Title` layer can be changed to a different text style. The `Title` layer may also be left empty or hidden.
 
-Resizable: `horizontally` and `vertically`
-
+Resizable: `horizontally` and `vertically`<br>
 Accepts content: `No`
 
-**Notes:** The text style of the `Title` layer can be changed to a different text style. The `Title` layer may also be left empty or hidden.
+Introduced in macOS `10.10` and in FigmaSharp `1.0`
 
 <br>
 
@@ -186,25 +183,19 @@ See `🔷 Label`.
 
 ### 🔷 PopUpButton
 
-Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
-
-Resizable: `horizontally` and `vertically`
-
+Resizable: `horizontally` and `vertically`<br>
 Accepts content: `No`
 
-**Notes:**
+Introduced in macOS `10.10` and in FigmaSharp `1.0`
 
 <br>
 
 ### 🔷 PopUpButton/PullDown
 
-Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
-
-Resizable: `horizontally` and `vertically`
-
+Resizable: `horizontally` and `vertically`<br>
 Accepts content: `No`
 
-**Notes:**
+Introduced in macOS `10.10` and in FigmaSharp `1.0`
 
 <br>
 
@@ -215,7 +206,7 @@ The `Style: Determinate` or `Style: Indeterminate` can be unhidden to set the re
 Resizable: `horizontally`<br>
 Accepts content: `No`
 
-Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+Introduced in macOS `10.10` and in FigmaSharp `1.0`
 
 <br>
 
@@ -223,7 +214,7 @@ Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
 
 The `Style: Determinate` or `Style: Indeterminate` can be unhidden to set the respective circle style.
 
-Resizable: `horizontally` and `vertically`
+Resizable: `horizontally` and `vertically`<br>
 Accepts content: `No`
 
 Introduced in macOS `10.10` and in FigmaSharp `1.0`
@@ -232,31 +223,27 @@ Introduced in macOS `10.10` and in FigmaSharp `1.0`
 
 ### 🔷 Radio
 
-Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+Radios placed inside the same group will be considered related (only one of them can be selected at a time). The text style of the `Title` layer can be changed to a different text style. The `Title` layer may also be left empty or hidden.
 
-Resizable: `horizontally`
-
+Resizable: `horizontally`<br>
 Accepts content: `No`
 
-**Notes:** Radios placed inside the same group will be considered related (only one of them can be selected at a time). The text style of the `Title` layer can be changed to a different text style. The `Title` layer may also be left empty or hidden.
+Introduced in macOS `10.10` and in FigmaSharp `1.0`
 
 <br>
 
 ### 🔷 Slider/Circular
 
-Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
-
-Resizable: `horizontally` and `vertically`
-
+Resizable: `horizontally` and `vertically`<br>
 Accepts content: `No`
 
-**Notes:**
+Introduced in macOS `10.10` and in FigmaSharp `1.0`
 
 <br>
 
 ### 🔷 Slider/Linear/Vertical
 
-Resizable: `horizontally` and `vertically`
+Resizable: `horizontally` and `vertically`<br>
 Accepts content: `No`
 
 Introduced in macOS `10.10` and in FigmaSharp `1.0`
@@ -265,7 +252,7 @@ Introduced in macOS `10.10` and in FigmaSharp `1.0`
 
 ### 🔷 Slider/Linear/Horizontal
 
-Resizable: `horizontally` and `vertically`
+Resizable: `horizontally` and `vertically`<br>
 Accepts content: `No`
 
 Introduced in macOS `10.10` and in FigmaSharp `1.0`
@@ -274,55 +261,43 @@ Introduced in macOS `10.10` and in FigmaSharp `1.0`
 
 ### 🔷 SearchField
 
-Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
-
-Resizable: `horizontally` and `vertically`
-
+Resizable: `horizontally` and `vertically`<br>
 Accepts content: `No`
 
-**Notes:**
+Introduced in macOS `10.10` and in FigmaSharp `1.0`
 
 <br>
 
 ### 🔷 SegmentedControl
 
-Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
-
-Resizable: `horizontally` and `vertically`
-
+Resizable: `horizontally` and `vertically`<br>
 Accepts content: `No`
 
-**Notes:**
+Introduced in macOS `10.10` and in FigmaSharp `1.0`
 
 <br>
 
 ### 🔷 Separator/Horizontal
 
-Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
-
-Resizable: `horizontally` and `vertically`
-
+Resizable: `horizontally` and `vertically`<br>
 Accepts content: `No`
 
-**Notes:**
+Introduced in macOS `10.10` and in FigmaSharp `1.0`
 
 <br>
 
 ### 🔷 Separator/Vertical
 
-Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
-
-Resizable: `horizontally` and `vertically`
-
+Resizable: `horizontally` and `vertically`<br>
 Accepts content: `No`
 
-**Notes:**
+Introduced in macOS `10.10` and in FigmaSharp `1.0`
 
 <br>
 
 ### 🔷 Stepper
 
-Resizable: `No`
+Resizable: `No`<br>
 Accepts content: `No`
 
 Introduced in macOS `10.10` and in FigmaSharp `1.0`
@@ -331,13 +306,10 @@ Introduced in macOS `10.10` and in FigmaSharp `1.0`
 
 ### 🔷 Switch
 
-Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
-
-Resizable: `horizontally` and `vertically`
-
+Resizable: `horizontally` and `vertically`<br>
 Accepts content: `No`
 
-**Notes:**
+Introduced in macOS `10.10` and in FigmaSharp `1.0`
 
 <br>
 
@@ -361,9 +333,6 @@ Accepts content: `No`
 
 Introduced in macOS `10.10` and in FigmaSharp `1.0`
 
-
-**Notes:**
-
 <br>
 
 ### 🔷 TableView
@@ -374,13 +343,10 @@ Introduced in macOS `10.10` and in FigmaSharp `1.0`
 
 ### 🔷 TabView
 
-Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
-
-Resizable: `horizontally` and `vertically`
-
+Resizable: `horizontally` and `vertically`<br>
 Accepts content: `No`
 
-**Notes:**
+Introduced in macOS `10.10` and in FigmaSharp `1.0`
 
 <br>
 
