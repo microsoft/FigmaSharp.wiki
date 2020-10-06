@@ -224,25 +224,23 @@ Accepts content: `No`
 
 ### 🔷 ProgressIndicator/Bar
 
-Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+The `Style: Determinate` or `Style: Indeterminate` can be unhidden to set the respective bar style.
 
-Resizable: `horizontally` and `vertically`
-
+Resizable: `horizontally`<br>
 Accepts content: `No`
 
-**Notes:**
+Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
 
 <br>
 
 ### 🔷 ProgressIndicator/Circular
 
-Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
+The `Style: Determinate` or `Style: Indeterminate` can be unhidden to set the respective circle style.
 
 Resizable: `horizontally` and `vertically`
-
 Accepts content: `No`
 
-**Notes:**
+Introduced in macOS `10.10` and in FigmaSharp `1.0`
 
 <br>
 
