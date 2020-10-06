@@ -56,7 +56,7 @@ Layer names inside components using _Sentence Case_ have functional meaning. Cha
 * [Switch]()
 * [TextField]()
 * [TextView]()
-* [TableView]()
+* [todo] TableView
 * [todo] TabView
 * [Window]()
   * [todo] Window/Sheet
@@ -390,13 +390,7 @@ Introduced in macOS `10.10` and in FigmaSharp `1.0`
 
 ### 🔷 TableView
 
-Introduced in macOS: `10.10` and in FigmaSharp: `1.0`
-
-Resizable: `horizontally` and `vertically`
-
-Accepts content: `No`
-
-**Notes:**
+[todo]
 
 <br>
 
