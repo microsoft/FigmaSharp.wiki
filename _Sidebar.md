@@ -4,8 +4,8 @@
   * [Conversion and keywords](Conversion-and-keywords)
   * [Accessibility](Accessibility)
   * [Localization](Localization)
-  * [App](Tool-–-App)
   * [Examples](Examples)
+  * [App](Tool-–-App)
 
   Code:
   * [Extension](Extension)
