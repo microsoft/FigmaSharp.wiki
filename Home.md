@@ -14,7 +14,7 @@ In **Figma**, create a new document and choose the [component library](Component
 
 | Toolkit | Component library  | Version | Font family | Maintainer |
 |:--------|:-------------------|:--------|:------------|:-----------|
-| Cocoa | [FigmaSharp Toolkit: macOS Catalina](https://www.figma.com/file/5SVdjJZQpzfhXjQLIyx2vr) | 1.2.0 – [Spec](Cocoa) | [SF Pro](https://developer.apple.com/fonts/) | [@hbons](https://github.com/hbons/), [@vancura](https://github.com/vancura/)| 
+| Cocoa | [FigmaSharp Toolkit: macOS Catalina](https://www.figma.com/community/file/897480549655985560) | 1.2.0 – [Spec](Cocoa) | [SF Pro](https://developer.apple.com/fonts/) | [@hbons](https://github.com/hbons/), [@vancura](https://github.com/vancura/)| 
 | WPF   | FigmaSharp Toolkit: WPF | 0.1 – Spec | [Segoe UI]() | you? |
 
 The libraries contain all the [components](https://help.figma.com/article/306-using-instances) that can be automatically translated to native UI controls by FigmaSharp. They also contain sets of commonly used font and colour [styles](https://help.figma.com/article/188-styles-applying-styles). It's recommended to use these as much as possible to benefit from automatic theming and accessibility features. Also install the required fonts as you'll need them to edit text.
