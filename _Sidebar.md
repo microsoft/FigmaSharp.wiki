@@ -5,6 +5,7 @@
   * [Accessibility](Accessibility)
   * [Localization](Localization)
   * [App](Tool:-App)
+  * [Examples](Examples)
 
   Code:
   * [Extension](Extension)
