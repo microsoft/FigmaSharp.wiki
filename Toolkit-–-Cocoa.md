@@ -11,7 +11,7 @@
 
 | Toolkit                  | Component library                                                                                                                                                                               | Version | Font family                                  | Maintainer(s)                                                                |
 |:-------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------|:---------------------------------------------|:-----------------------------------------------------------------------------|
-| macOS Catalina           | [FigmaSharp Toolkit: macOS Catalina](https://www.figma.com/file/5SVdjJZQpzfhXjQLIyx2vr0)           | 1.2.0   | [SF Pro](https://developer.apple.com/fonts/) | [@hbons](https://github.com/hbons/), [@vancura](https://github.com/vancura/) |
+| macOS Catalina           | [FigmaSharp Toolkit: macOS Catalina](https://www.figma.com/community/file/897480549655985560)           | 1.2.0   | [SF Pro](https://developer.apple.com/fonts/) | [@hbons](https://github.com/hbons/), [@vancura](https://github.com/vancura/) |
 | macOS Big Sur **WIP**    | [FigmaSharp Toolkit: macOS Big Sur](https://www.figma.com/file/ChZCOXDbsXnyb0luM9mil5) | 2.0.0   | [SF Pro](https://developer.apple.com/fonts/) | [@hbons](https://github.com/hbons/), [@vancura](https://github.com/vancura/) |
 
 <br>
