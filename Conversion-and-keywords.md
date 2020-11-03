@@ -15,7 +15,7 @@ FigmaSharp can convert Figma documents directly into views, or generate code. Co
 * [`#`](#skipping-layers) or [`//`](#skipping-layers)
 * [`!placeholder`](#placeholders)
 * [`!content`](#content)
-* [`!image`](#Images-icons-and-themes), [`!icon`](#Images-icons-and-themes), [!`theme`](#Images-icons-and-themes)
+* [`!image`](#Images-and-icons), [`!icon`](#Images-and-icons)
 * [`!options`](#specifying-options), [`!a11y`](#specifying-options)
 
 <br/>
@@ -118,7 +118,7 @@ Sometimes you want to create your own component that can have content. Add a `!c
 
 <br/>
 
-### Images, icons and themes
+### Images and icons
 
 FigmaSharp will automatically download all image layers as resources according to the layer's Export settings. If no export settings are defined the **@1x** and **@2x** values are assumed.
 
@@ -126,19 +126,14 @@ You can also treat the content of a group as if it was an image resource by pref
 
 ```
 - !image "myImage"
-    - !theme:"Light"
-    - !theme:"Dark"
-    - !theme:"LightHC"
-    - !theme:"DarkHC"
+    - glyph
 ```
-
-The `!theme` keyword lets you define different images for the dark/light and high contrast ("HC") themes.
-
 
 It's possible to provide an identifier or name to an image or icon known to exist on a system (for example the standard icon theme). In this case the NSComputer icon is looked up for the same dimensions of the placeholder image:
 
 ```
 - !icon "NSComputer"
+    - glyph
 ```
 
 FigmaSharp will use the name of the layer as an ID to look up to correct icon resource. It is up to the toolkit converter to decide how to look up the image. For example in Cocoa it's done by looking up the icon with `NSImage.ImageNamed("NSComputer")`.
