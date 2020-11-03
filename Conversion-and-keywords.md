@@ -1,6 +1,6 @@
 Spec version: **0.1.1**
 
-**Note: This page explains what FigmaSharp does to turn your Figma document into usable code/views. This behaviour is best explained with examples, so for the purpose of this we'll use the Cocoa toolkit.**
+**Note: This page explains what FigmaSharp does to turn your Figma document into usable code/views. This behaviour is best explained with examples, so for the purpose of this we'll use the Cocoa toolkit. In the examples components are marked with a `❖` symbol and instances of a component with a `🔹`.**
 
 <br/>
 
