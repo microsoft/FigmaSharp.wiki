@@ -14,7 +14,8 @@ class MyButtonConverter: MyBaseConverter {}
 
 Create a list of names and native control types.
 
-When FigmaSharps walks a document's node tree, a check is done on each converter's `CanConvert()` method whether it should be used to convert the current node.
+When FigmaSharps walks through the layers of a Figma document, a check is done on each converter's `CanConvert()` method whether the converter be used to convert the current node.
+
 
 ```csharp
 public override Type GetControlType(FigmaNode currentNode) => typeof(NSBox);
