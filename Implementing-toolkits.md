@@ -10,22 +10,6 @@ class MyButtonConverter: MyBaseConverter {}
 ```
 
 
-It's a good idea to keep a list of constant strings for your toolkit's  layer names:
-
-```csharp
-static class ComponentString
-{
-	public const string TITLE = "Title";
-        ...
-
-	// States
-	public const string STATE_REGULAR = "State: Regular";
-	public const string STATE_DISABLED = "State: Disabled";
-        ...
-}
-```
-
-
 # Controls
 
 Create a list of names and native control types.
@@ -62,5 +46,22 @@ protected override StringBuilder OnConvertToCode(FigmaCodeNode currentNode, Figm
 {
     var code = new StringBuilder();
     return code;
+}
+```
+
+
+
+It's a good idea to keep a list of constant strings for your toolkit's  layer names:
+
+```csharp
+static class ComponentString
+{
+	public const string TITLE = "Title";
+        ...
+
+	// States
+	public const string STATE_REGULAR = "State: Regular";
+	public const string STATE_DISABLED = "State: Disabled";
+        ...
 }
 ```
