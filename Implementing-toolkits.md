@@ -1,12 +1,12 @@
 # Toolkits
 
-FigmaSharp uses Converter objects to translate Figma layers into views.
+FigmaSharp uses Converter objects to translate Figma layers into views. Converters take in a `FigmaNode`, and return a native view object (this can be a control) and code.
 
-Create a base control converter class based on `NativeControlConverter` with helper methods to base other controls on:
+`NativeControlConverter` is the base object to create new control converters with. Use this to derive a converter that can include logic that applies to all your other converters.
 
 ```
 class MyBaseConverter : NativeControlConverter {}
-class MyControlConverter: MyBaseConverter {}
+class MyButtonConverter: MyBaseConverter {}
 ```
 
 
