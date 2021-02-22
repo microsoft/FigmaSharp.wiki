@@ -10,6 +10,12 @@ When converting layers, FigmaSharp generally will try to retain all positions, s
 
 FigmaSharp can convert Figma documents directly into views, or generate code. Converting directly to views is straightforward: what you see is what you get. So in this article we'll talk mainly about what FigmaSharp does to generate useful code.
 
+
+## Best practices for layer names
+
+Use **CamelCase** for components (e.g. "```UpdateWindow```"). Use **lowerCamelCase** for instances (e.g. "```cancelButton```"). Use lowercase for layers that are decorative and don't have special meaning for conversion (e.g. "```chrome```").
+
+
 ### Keywords
 
 * [`#`](#skipping-layers) or [`//`](#skipping-layers)
