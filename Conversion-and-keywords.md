@@ -22,7 +22,6 @@ Use **CamelCase** for components (e.g. "```PreferencesWindow```"). Use **lowerCa
 * [`!placeholder`](#placeholders)
 * [`!content`](#content)
 * [`!image`](#Images-and-icons), [`!icon`](#Images-and-icons)
-* [`!options`](#specifying-options), [`!a11y`](#specifying-options)
 
 <br/>
 
