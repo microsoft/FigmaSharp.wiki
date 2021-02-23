@@ -13,7 +13,7 @@ FigmaSharp can convert Figma documents directly into views, or generate code. Co
 
 ### Best practices for layer names
 
-Use **CamelCase** for components (e.g. "```PreferencesWindow```"). Use **lowerCamelCase** for instances (e.g. "```cancelButton```"). Use lowercase for layers that are decorative and don't have special meaning for conversion (e.g. "```chrome```" or "```bg```).
+Use **CamelCase** for components (e.g. "```PreferencesWindow```"). Use **lowerCamelCase** for instances (e.g. "```cancelButton```"). Use lowercase for layers that are decorative and don't have special meaning for conversion (e.g. "```chrome```" or "```bg```").
 
 
 ### Keywords
