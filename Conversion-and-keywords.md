@@ -40,10 +40,9 @@ public class MyNamedView : NSView
 {
     private NSView myRectangle;
 }
+```
 
 As you can see the text layer isn't directly accessible to the developer, as it was not explicitly named using quotation marks.
-
-```
 
 <br/>
 
