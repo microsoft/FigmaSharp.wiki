@@ -25,28 +25,6 @@ Use **CamelCase** for components (e.g. "```PreferencesWindow```"). Use **lowerCa
 
 <br/>
 
-### Components
-
-Components will be converted into type classes that can be instantiated.
-
-```
-❖ MyComponent
-    - rectangle
-    - text
-```
-
-This Figma component will convert to the following class that can be instantiated by the developer:
-
-```
-public class MyComponent : NSView
-{
-    NSView rectangle;
-    NSTextField text;
-}
-```
-
-<br/>
-
 ### Naming layers
 
 Layers that are named are converted to private [fields](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/fields). Naming layers ensures that the converted object can be referenced by the developer. For this reason, always use valid [C# variable names](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/identifier-names) to name your layers. To name a layer, use quotation marks like this:
@@ -60,12 +38,34 @@ Layers that are named are converted to private [fields](https://docs.microsoft.c
 ```
 public class MyNamedView : NSView
 {
-    public NSView myRectangle;
-    NSTextField text;
+    private NSView myRectangle;
 }
+
+As you can see the text layer isn't directly accessible to the developer, as it was not explicitly named using quotation marks.
+
 ```
 
 <br/>
+
+### Components
+
+Components will be converted into type classes that can be instantiated.
+
+```
+❖ "MyComponent"
+    - "rectangle"
+    - "text"
+```
+
+This Figma component will convert to the following class that can be instantiated by the developer:
+
+```
+public class MyComponent : NSView
+{
+    private NSView rectangle;
+    private NSTextField text;
+}
+```
 
 ### Skipping layers
 
