@@ -10,11 +10,7 @@ When converting layers, FigmaSharp generally will try to retain all positions, s
 
 FigmaSharp can convert Figma documents directly into views, or generate code. Converting directly to views is straightforward: what you see is what you get. So in this article we'll talk mainly about what FigmaSharp does to generate useful code.
 
-
-### Best practices for layer names
-
-Use **CamelCase** for components (e.g. "```PreferencesWindow```"). Use **lowerCamelCase** for instances (e.g. "```cancelButton```"). Use lowercase for layers that are decorative and don't have special meaning for conversion (e.g. "```chrome```" or "```bg```").
-
+<br/>
 
 ### Keywords
 
@@ -46,6 +42,12 @@ As you can see the text layer isn't directly accessible to the developer, as it 
 
 <br/>
 
+### Best practices for layer names
+
+Use **CamelCase** for components (e.g. "```PreferencesWindow```"). Use **lowerCamelCase** for instances (e.g. "```cancelButton```"). Use lowercase for layers that are decorative and don't have special meaning for conversion (e.g. "```chrome```" or "```bg```").
+
+<br/>
+
 ### Components
 
 Components will be converted into type classes that can be instantiated.
@@ -65,6 +67,8 @@ public class MyComponent : NSView
     private NSTextField text;
 }
 ```
+
+<br/>
 
 ### Skipping layers
 
