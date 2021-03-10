@@ -3,7 +3,7 @@
   Design:
   * [Conversion and keywords](Conversion-and-keywords)
   * [Accessibility](Accessibility)
-  * [Localization](Localization)
+  * [Resources](Resources)
   * [Examples](Examples)
   * [App](Tool-–-App)
 
