@@ -145,20 +145,3 @@ It's possible to provide an identifier or name to an image or icon known to exis
 ```
 
 FigmaSharp will use the name of the layer as an ID to look up to correct icon resource. It is up to the toolkit converter to decide how to look up the image. For example in Cocoa it's done by looking up the icon with `NSImage.ImageNamed("NSComputer")`.
-
-<br>
-
-### Specifying options
-`!options` is a special group that components can have. Hiding/unhiding layers or renaming text layers in this group affect how this component is converted to native. Which options are available depends on the toolkit used. `!options` groups are provided in some components and you don't need to use this keyword yourself.
-
-For example in a Cocoa window, you can toggle the visibility of window buttons and whether it's resizable and enter text for the window title.
-
-```
-- ⬦ Window
-    - !options
-        - close   👁
-        - min     👁
-        - max     👁
-        - title    
-        - resize  👁
-```
