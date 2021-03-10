@@ -16,6 +16,6 @@
   * [WPF](Toolkit-–-WPF)
 
 * Development
-  * [Versions and Releases](Versions-and-releases)
+  * [Versions and releases](Versions-and-releases)
   * [Project structure](Project-structure)
   * [Implementing toolkits](Implementing-toolkits)
