@@ -14,7 +14,7 @@ FigmaSharp can convert Figma documents directly into views, or generate code. Co
 
 ### Keywords
 
-* [`#`](#skipping-layers) or [`//`](#skipping-layers)
+* [`#`](#skipping-layers) or [`//`](#skipping-layers), !skip
 * [`!placeholder`](#placeholders)
 * [`!content`](#content)
 * [`!image`](#Images-and-icons), [`!icon`](#Images-and-icons)
@@ -79,6 +79,9 @@ You can tell FigmaSharp to leave out certain layers or pages. "Comment out" a la
     - layer 
     - layer
 ```
+
+Use the `!skip` keyword to skip the layer during code generation (it still shows in the preview app).
+
 
 <br>
 
