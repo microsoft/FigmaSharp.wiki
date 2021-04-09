@@ -14,8 +14,7 @@ FigmaSharp can convert Figma documents directly into views, or generate code. Co
 
 ### Keywords
 
-* [`#`](#skipping-layers) or [`//`](#skipping-layers)
-* [`!skip`](#skipping-layers)
+* [`//`](#skipping-layers) and [`!skip`](#skipping-layers)
 * [`!placeholder`](#placeholders)
 * [`!content`](#content)
 * [`!image`](#Images-and-icons), [`!icon`](#Images-and-icons)
@@ -73,7 +72,7 @@ public class MyComponent : NSView
 
 ### Skipping layers
 
-You can tell FigmaSharp to leave out certain layers or pages. "Comment out" a layer or page by starting its name with `//` or `#` as if it were a line of code. This is useful when you have an "Experiments" or "Drafts" page in your document. Example:
+You can tell FigmaSharp to leave out certain layers or pages. "Comment out" a layer or page by starting its name with `//` as if it were a line of code. This is useful when you have an "Experiments" or "Drafts" page in your document. Example:
 
 ```
 - // group
@@ -81,7 +80,7 @@ You can tell FigmaSharp to leave out certain layers or pages. "Comment out" a la
     - layer
 ```
 
-Use the `!skip` keyword to skip the layer during code generation. The affected layer will still show up in the preview app. This is handy when you're working with mock content.
+Use the `!skip` keyword to skip the layer during code generation. The affected layer will still show up in the preview app. This is useful when you're working with mock content.
 
 <br>
 
