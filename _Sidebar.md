@@ -16,6 +16,6 @@
   * [WPF](Toolkit-–-WPF)
 
 * Development
-  * [Versions and releases](Versions-and-releases)
+  * [Versions and releases](https://github.com/microsoft/FigmaSharp/releases)
   * [Project structure](Project-structure)
   * [Implementing toolkits](Implementing-toolkits)
